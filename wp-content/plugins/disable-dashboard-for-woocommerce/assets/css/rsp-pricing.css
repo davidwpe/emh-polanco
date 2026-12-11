@@ -1,0 +1,813 @@
+/**
+ * Rock Solid Plugins: look of the in-plugin pricing page (Freemius's pricing app).
+ *
+ * Identical file in Bulletin, Easy Popups and Disable Bloat, loaded through the SDK's
+ * "pricing/css_path" filter. CSS only: the app keeps working as it does, it is only dressed
+ * like the pricing table on rocksolidplugins.com. Everything is scoped to the app's root,
+ * and the two ids in front outrank the styles the app injects itself.
+ *
+ * What it changes:
+ * - the Free plan is left out (people here are already on it)
+ * - white cards with black borders, as on the site: one wide card when Pro is a single plan with a
+ *   choice of site counts, a row of cards when each site count is its own plan
+ * - coral pill button, black segmented Annual/Lifetime switch
+ */
+
+#fs_pricing_wrapper,
+#fs_pricing_wrapper #fs_pricing_app {
+  --rsp-pricing-accent: #f77355;
+  --rsp-pricing-ink: #141414;
+  --rsp-pricing-text: #4a4a4a;
+  --rsp-pricing-line: #141414;
+  --rsp-pricing-paper: #fff;
+
+  /* The app's own theme tokens */
+  --fs-ds-theme-primary-accent-color: var(--rsp-pricing-ink);
+  --fs-ds-theme-primary-accent-color-hover: var(--rsp-pricing-ink);
+  --fs-ds-theme-text-color: var(--rsp-pricing-ink);
+  --fs-ds-theme-heading-text-color: var(--rsp-pricing-ink);
+  --fs-ds-theme-muted-text-color: var(--rsp-pricing-text);
+  --fs-ds-theme-border-color: var(--rsp-pricing-line);
+  --fs-ds-theme-button-border-color: var(--rsp-pricing-line);
+  --fs-ds-theme-button-primary-background-color: var(--rsp-pricing-accent);
+  --fs-ds-theme-button-primary-background-hover-color: var(--rsp-pricing-accent);
+  --fs-ds-theme-button-primary-border-color: var(--rsp-pricing-line);
+  --fs-ds-theme-button-primary-border-hover-color: var(--rsp-pricing-line);
+  --fs-ds-theme-button-primary-border-focus-color: var(--rsp-pricing-line);
+  --fs-ds-theme-button-primary-text-color: var(--rsp-pricing-ink);
+}
+
+#fs_pricing_wrapper #fs_pricing_app {
+  box-sizing: border-box;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 28px 20px 56px;
+  background: transparent;
+  color: var(--rsp-pricing-ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* ---------- Header ---------- */
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 26px;
+  text-align: center;
+}
+
+/* Plugin name as a small line above the title; the logo is left out */
+#fs_pricing_wrapper #fs_pricing_app .fs-app-header .fs-plugin-title-and-logo {
+  order: 1;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-header .fs-plugin-title-and-logo .fs-plugin-logo {
+  display: none;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-header .fs-plugin-title-and-logo h1 {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-header .fs-page-title {
+  order: 2;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-header .fs-page-title h1 {
+  font-size: clamp(30px, 2.4vw + 14px, 46px);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  line-height: 1.08;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-header .fs-page-title h3 {
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--rsp-pricing-text);
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+/* ---------- Annual / Lifetime and currency ---------- */
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section--plans-and-pricing {
+  padding: 0;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section--plans-and-pricing .fs-section--billing-cycles,
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section--plans-and-pricing .fs-section--currencies {
+  display: inline-block;
+  width: auto;
+  margin: 0 6px;
+  padding: 0;
+  vertical-align: middle;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section--plans-and-pricing .fs-section--billing-cycles .fs-billing-cycles {
+  display: inline-flex;
+  gap: 4px;
+  padding: 4px;
+  overflow: visible;
+  border: 2px solid var(--rsp-pricing-line);
+  border-radius: 999px;
+  background: var(--rsp-pricing-paper);
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section--plans-and-pricing .fs-section--billing-cycles .fs-billing-cycles li {
+  padding: 7px 18px;
+  border: 0;
+  border-radius: 999px;
+  color: var(--rsp-pricing-ink);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 20px;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section--plans-and-pricing .fs-section--billing-cycles .fs-billing-cycles li.fs-selected-billing-cycle {
+  background: var(--rsp-pricing-ink);
+  color: var(--rsp-pricing-paper);
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section--plans-and-pricing .fs-currencies {
+  height: 46px;
+  min-height: 0;
+  padding: 0 34px 0 16px;
+  border: 2px solid var(--rsp-pricing-line);
+  border-radius: 999px;
+  background-color: var(--rsp-pricing-paper);
+  color: var(--rsp-pricing-ink);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 20px;
+  box-shadow: none;
+}
+
+/* ---------- The plan card ---------- */
+
+#fs_pricing_wrapper #fs_pricing_app .fs-section--packages {
+  display: block;
+  margin-top: 26px;
+}
+
+/* One plan is shown, so the app's carousel pieces are not needed */
+#fs_pricing_wrapper #fs_pricing_app .fs-section--packages .fs-prev-package,
+#fs_pricing_wrapper #fs_pricing_app .fs-section--packages .fs-next-package,
+#fs_pricing_wrapper #fs_pricing_app .fs-section--packages .fs-packages-tab,
+#fs_pricing_wrapper #fs_pricing_app .fs-section--packages .fs-packages-menu,
+#fs_pricing_wrapper #fs_pricing_app .fs-section--packages .fs-packages-nav::before,
+#fs_pricing_wrapper #fs_pricing_app .fs-section--packages .fs-packages-nav::after,
+#fs_pricing_wrapper #fs_pricing_app .fs-section--packages .fs-package .fs-most-popular,
+#fs_pricing_wrapper #fs_pricing_app .fs-section--packages .fs-package .fs-placeholder,
+#fs_pricing_wrapper #fs_pricing_app .fs-section--packages .fs-package .fs-selected-pricing-license-quantity {
+  display: none !important;
+}
+
+/* The Free plan: everyone who sees this page already has it */
+#fs_pricing_wrapper #fs_pricing_app .fs-section--packages .fs-package.fs-free-plan {
+  display: none !important;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-section--packages .fs-packages-nav {
+  width: auto !important;
+  max-width: none;
+  overflow: visible;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-section--packages .fs-packages {
+  left: 0 !important;
+  right: auto !important;
+  width: auto !important;
+  margin: 0 auto 28px !important;
+  padding: 0;
+  gap: 24px;
+  justify-content: center;
+  border-radius: 0;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-section--packages .fs-packages {
+  flex-wrap: wrap;
+  align-items: stretch;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-section--packages .fs-packages .fs-package {
+  flex: 1 1 260px;
+  width: auto !important;
+  min-width: 0;
+  max-width: 960px;
+  border: 2px solid var(--rsp-pricing-line) !important;
+  border-radius: 0 !important;
+  background: var(--rsp-pricing-paper);
+  text-align: left;
+}
+
+/* A card is one column: price, choices, button, then what you get */
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-package-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  box-sizing: border-box;
+  height: 100%;
+  padding: 36px 28px 30px;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-package-content > * {
+  grid-column: 1;
+  min-width: 0;
+}
+
+/* No paid plan for this currency and billing period (the app then lists only Free): say so instead of
+   leaving a gap. The app itself is English only, so this line is too. */
+#fs_pricing_wrapper #fs_pricing_app .fs-section--packages .fs-packages:not(:has(.fs-package:not(.fs-free-plan)))::after {
+  content: "Pro isn't sold in this currency for this billing period. Pick another currency or switch between Annual and Lifetime.";
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 960px;
+  padding: 28px 32px;
+  border: 2px solid var(--rsp-pricing-line);
+  background: var(--rsp-pricing-paper);
+  color: var(--rsp-pricing-ink);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: center;
+}
+
+/* Left column, top to bottom */
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-plan-title { order: 1; }
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-plan-description { order: 2; }
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-undiscounted-price { order: 3; }
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-selected-pricing-amount { order: 4; }
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-selected-pricing-cycle { order: 5; }
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-license-quantities { order: 6; }
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-upgrade-button-container { order: 7; }
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-support-and-main-features { order: 8; }
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-plan-features {
+  order: 9;
+  margin: 24px 0 0;
+  padding: 18px 0 0;
+  border-top: 2px solid var(--rsp-pricing-line);
+  text-align: left;
+}
+
+/* When Pro is a single plan (Disable Bloat), the card is wide: price and site choices left, what you get right */
+@media (min-width: 901px) {
+  #fs_pricing_wrapper #fs_pricing_app .fs-section--packages .fs-packages:not(:has(.fs-package:not(.fs-free-plan) ~ .fs-package:not(.fs-free-plan))) .fs-package .fs-package-content {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 44px;
+    padding: 40px 40px 36px;
+  }
+
+  #fs_pricing_wrapper #fs_pricing_app .fs-section--packages .fs-packages:not(:has(.fs-package:not(.fs-free-plan) ~ .fs-package:not(.fs-free-plan))) .fs-package .fs-plan-features {
+    grid-column: 2;
+    grid-row: 1 / span 12;
+    align-self: stretch;
+    margin: 0;
+    padding: 4px 0 4px 44px;
+    border-top: 0;
+    border-left: 2px solid var(--rsp-pricing-line);
+  }
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-plan-title {
+  width: auto;
+  padding: 0;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: none !important;
+  color: var(--rsp-pricing-ink) !important;
+  font-size: 30px;
+  font-weight: 900;
+  letter-spacing: -0.01em;
+  line-height: 1.15;
+  text-align: left;
+  text-transform: none;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-plan-title strong {
+  font-weight: 900;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-plan-description {
+  margin: 8px 0 24px;
+  padding: 0;
+  color: var(--rsp-pricing-text);
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: left;
+  text-transform: none;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-plan-description strong {
+  font-weight: 400;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-undiscounted-price {
+  top: 0;
+  margin: 0 auto 4px 0;
+  justify-self: start;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Price: "$29" big, ".00 / yr" beside it */
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-selected-pricing-amount {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  margin: 0;
+  color: var(--rsp-pricing-ink);
+  line-height: 1;
+  text-align: left;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-selected-pricing-amount .fs-currency-symbol,
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-selected-pricing-amount .fs-selected-pricing-amount-integer {
+  position: static;
+  top: auto;
+  margin: 0;
+  font-size: clamp(48px, 1vw + 44px, 60px);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  vertical-align: baseline;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-selected-pricing-amount strong {
+  font-weight: 900;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-selected-pricing-amount .fs-selected-pricing-amount-fraction-container {
+  position: static;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  margin: 0 0 0 4px;
+  color: var(--rsp-pricing-ink);
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-selected-pricing-amount .fs-selected-pricing-amount-fraction,
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-selected-pricing-amount .fs-selected-pricing-amount-cycle {
+  position: static;
+  top: auto;
+  bottom: auto;
+  display: inline;
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1;
+  vertical-align: baseline;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-selected-pricing-amount .fs-selected-pricing-amount-cycle {
+  color: var(--rsp-pricing-text);
+  font-weight: 600;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-selected-pricing-amount-free {
+  font-size: 48px;
+  font-weight: 900;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-selected-pricing-cycle {
+  margin: 8px 0 22px;
+  color: var(--rsp-pricing-text);
+  font-size: 14px;
+  line-height: 20px;
+  text-align: left;
+  text-transform: none;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-selected-pricing-cycle strong {
+  font-weight: 400;
+}
+
+/* Number of sites: one bordered row per choice */
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-license-quantities,
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-license-quantities tbody {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-license-quantities .fs-license-quantity-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border: 2px solid var(--rsp-pricing-line) !important;
+  background: var(--rsp-pricing-paper);
+  color: var(--rsp-pricing-ink);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 22px;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-license-quantities .fs-license-quantity-container.fs-license-quantity-selected {
+  background: var(--rsp-pricing-ink);
+  color: var(--rsp-pricing-paper);
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-license-quantities .fs-license-quantity-container > td {
+  display: block;
+  padding: 0;
+  line-height: 22px;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-license-quantities .fs-license-quantity {
+  flex: 1 1 auto;
+  text-align: left;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-license-quantities .fs-license-quantity input {
+  margin: -2px 10px 0 0;
+  accent-color: var(--rsp-pricing-accent);
+}
+
+/* WordPress draws its own radio; give it the page's colours */
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-license-quantities .fs-license-quantity input[type="radio"] {
+  border: 2px solid var(--rsp-pricing-line);
+  box-shadow: none;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-license-quantities .fs-license-quantity-selected .fs-license-quantity input[type="radio"] {
+  border-color: var(--rsp-pricing-paper);
+  background: var(--rsp-pricing-ink);
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-license-quantities .fs-license-quantity input[type="radio"]:checked::before {
+  background-color: var(--rsp-pricing-accent);
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-license-quantities .fs-license-quantity-discount:empty {
+  display: none;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-license-quantities .fs-license-quantity-discount span {
+  display: inline-block;
+  padding: 1px 10px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--rsp-pricing-accent) !important;
+  color: var(--rsp-pricing-ink) !important;
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-license-quantities .fs-license-quantity-price {
+  margin: 0;
+  padding: 0;
+  font-weight: 800;
+}
+
+/* A plan with a single price has nothing to choose */
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-license-quantities:not(:has(.fs-license-quantity-container ~ .fs-license-quantity-container)) {
+  display: none;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-license-quantities:not(:has(.fs-license-quantity-container ~ .fs-license-quantity-container)) ~ .fs-upgrade-button-container {
+  margin-top: 4px;
+}
+
+/* The button */
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-upgrade-button-container {
+  margin-top: 22px;
+  padding: 0 0 5px;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-upgrade-button-container .fs-upgrade-button {
+  margin: 0;
+  padding: 14px 24px;
+  border: 2px solid var(--rsp-pricing-line) !important;
+  border-radius: 999px;
+  background: var(--rsp-pricing-accent) !important;
+  color: var(--rsp-pricing-ink) !important;
+  font-family: inherit;
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 24px;
+  text-transform: none;
+  box-shadow: 0 5px 0 var(--rsp-pricing-ink);
+  transition: transform 0.12s ease-out, box-shadow 0.12s ease-out;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-upgrade-button-container .fs-upgrade-button:hover:not(:disabled),
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-upgrade-button-container .fs-upgrade-button:focus:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 3px 0 var(--rsp-pricing-ink);
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-upgrade-button-container .fs-upgrade-button:disabled {
+  background: #e8e8e8 !important;
+  color: #6b6b6b !important;
+  box-shadow: none;
+  cursor: default;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-upgrade-button-container .fs-upgrade-button:focus-visible {
+  outline: 2px solid var(--rsp-pricing-ink);
+  outline-offset: 3px;
+}
+
+/* Support line under the button */
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-support-and-main-features {
+  margin: 16px 0 0;
+  padding: 0;
+  color: var(--rsp-pricing-text);
+  font-size: 14px;
+  line-height: 20px;
+  text-align: center;
+}
+
+/* The app prints the plan's support type as a bare bold word. Shown as a quiet "included" line with a tick,
+   so it does not read like a link that goes nowhere. */
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-support-and-main-features .fs-plan-support {
+  margin: 0;
+  color: #50575e;
+  font-size: 13px;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-support-and-main-features .fs-plan-support::before {
+  content: "\2713\00a0";
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-support-and-main-features .fs-plan-support strong {
+  font-weight: 400;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-support-and-main-features .fs-plan-features-with-value:empty {
+  display: none;
+}
+
+/* Feature list */
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-plan-features li {
+  align-items: flex-start;
+  gap: 10px;
+  margin: 0;
+  padding: 7px 0;
+  font-size: 15px;
+  line-height: 22px;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-plan-features li:not(:first-child) {
+  margin-top: 0;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-plan-features li > span,
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-plan-features li .fs-tooltip {
+  font-size: 15px;
+  line-height: 22px;
+  vertical-align: top;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-plan-features li > .fs-icon:first-child {
+  flex: 0 0 auto;
+  color: var(--rsp-pricing-ink);
+  font-size: 13px;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-plan-features li .fs-feature-title {
+  flex: 1 1 auto;
+  max-width: none;
+  margin: 0;
+  color: var(--rsp-pricing-ink);
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-package .fs-plan-features li .fs-tooltip {
+  flex: 0 0 auto;
+  color: #8a8a8a;
+  font-size: 13px;
+}
+
+/* ---------- Below the card ---------- */
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section--plans-and-pricing .fs-section--custom-implementation {
+  max-width: 960px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section--plans-and-pricing .fs-section--custom-implementation h2 {
+  margin: 0 0 4px;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 22px;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section--plans-and-pricing .fs-section--custom-implementation p {
+  color: var(--rsp-pricing-text);
+  font-size: 14px;
+  line-height: 20px;
+}
+
+#fs_pricing_wrapper #fs_pricing_app a {
+  color: var(--rsp-pricing-ink);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section--plans-and-pricing .fs-section--money-back-guarantee {
+  box-sizing: border-box;
+  max-width: 960px;
+  margin: 32px auto 0;
+  padding: 22px 150px 22px 28px;
+  border: 2px solid var(--rsp-pricing-line);
+  background: var(--rsp-pricing-paper);
+  text-align: left;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section--plans-and-pricing .fs-section--money-back-guarantee .fs-money-back-guarantee-title {
+  margin: 0 0 6px;
+  font-size: 20px;
+  font-weight: 900;
+  line-height: 26px;
+  text-align: left;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section--plans-and-pricing .fs-section--money-back-guarantee .fs-money-back-guarantee-message {
+  margin: 0 0 12px;
+  padding: 0;
+  color: var(--rsp-pricing-text);
+  font-size: 14px;
+  line-height: 21px;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section--plans-and-pricing .fs-section--money-back-guarantee img {
+  right: 28px;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-button.fs-button--size-small {
+  padding: 6px 16px;
+  border: 2px solid var(--rsp-pricing-line);
+  border-radius: 999px;
+  background: var(--rsp-pricing-paper);
+  color: var(--rsp-pricing-ink);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 20px;
+  text-transform: none;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-button.fs-button--size-small:hover:not(:disabled),
+#fs_pricing_wrapper #fs_pricing_app .fs-button.fs-button--size-small:focus:not(:disabled) {
+  background: var(--rsp-pricing-ink);
+  color: var(--rsp-pricing-paper);
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section--plans-and-pricing .fs-section--badges {
+  max-width: 960px;
+  margin-top: 20px;
+  padding: 0;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main > .fs-section {
+  margin-top: 56px;
+  padding: 0;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main > .fs-section.fs-section--plans-and-pricing {
+  margin-top: 0;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section .fs-section-header h2,
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section--faq > h2 {
+  margin-bottom: 20px;
+  font-size: 26px;
+  font-weight: 900;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+}
+
+/* Reviews */
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section--testimonials {
+  padding: 0 24px;
+  border: 0;
+  background: none;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section--testimonials .fs-testimonials-nav .fs-testimonials .fs-testimonial .fs-testimonial-header,
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section--testimonials .fs-testimonials-nav .fs-testimonials .fs-testimonial > section {
+  margin: 0 12px;
+  border-color: var(--rsp-pricing-line);
+  border-width: 2px;
+  border-radius: 0;
+  background: var(--rsp-pricing-paper);
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section--testimonials .fs-testimonials-nav .fs-testimonials .fs-testimonial .fs-testimonial-header {
+  border-bottom: 0;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section--testimonials .fs-testimonials-nav .fs-testimonials .fs-testimonial > section {
+  border-top: 0;
+  padding: 10px 18px 18px;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section--testimonials .fs-testimonials-nav .fs-testimonials .fs-testimonial .fs-testimonial-header .fs-testimonial-logo {
+  border: 2px solid var(--rsp-pricing-line);
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section--testimonials .fs-testimonials-nav .fs-testimonials .fs-testimonial h4 {
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 22px;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section--testimonials .fs-testimonials-nav .fs-testimonials .fs-testimonial .fs-testimonial-message {
+  color: var(--rsp-pricing-text);
+  font-size: 14px;
+  line-height: 21px;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section--testimonials .fs-testimonials-nav .fs-nav.fs-nav-prev,
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section--testimonials .fs-testimonials-nav .fs-nav.fs-nav-next {
+  border: 2px solid var(--rsp-pricing-line);
+  border-radius: 999px;
+  background: var(--rsp-pricing-paper);
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section--testimonials .fs-testimonials-nav .fs-nav .fs-icon {
+  color: var(--rsp-pricing-ink);
+}
+
+/* Questions */
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section--faq {
+  background: none;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section--faq .fs-section--faq-items {
+  max-width: 960px;
+  column-gap: 24px;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section--faq .fs-section--faq-items .fs-section--faq-item {
+  margin: 0 0 20px;
+  break-inside: avoid;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section--faq .fs-section--faq-items .fs-section--faq-item h3 {
+  padding: 16px 20px 6px;
+  border: 2px solid var(--rsp-pricing-line);
+  border-bottom: 0;
+  border-radius: 0;
+  background: var(--rsp-pricing-paper);
+  color: var(--rsp-pricing-ink);
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 22px;
+  text-align: left;
+}
+
+#fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section--faq .fs-section--faq-items .fs-section--faq-item p {
+  margin: 0;
+  padding: 0 20px 18px;
+  border: 2px solid var(--rsp-pricing-line);
+  border-top: 0;
+  border-radius: 0;
+  background: var(--rsp-pricing-paper);
+  color: var(--rsp-pricing-text);
+  font-size: 14px;
+  line-height: 21px;
+}
+
+/* ---------- Narrow screens ---------- */
+
+@media (max-width: 900px) {
+  #fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section--plans-and-pricing .fs-section--money-back-guarantee {
+    padding: 20px 22px;
+  }
+
+  #fs_pricing_wrapper #fs_pricing_app .fs-app-main .fs-section--plans-and-pricing .fs-section--money-back-guarantee img {
+    display: none;
+  }
+}

@@ -1,0 +1,7 @@
+.allergen_row {
+  display: flex;
+}
+
+.allergen_column {
+  flex: 50%;
+}

@@ -1,0 +1,4428 @@
+# Translation of Plugins - Disable Bloat for WordPress &amp; WooCommerce – Speed Up &amp; Clean Up Admin - Stable (latest release) in Dutch
+# This file is distributed under the same license as the Plugins - Disable Bloat for WordPress &amp; WooCommerce – Speed Up &amp; Clean Up Admin - Stable (latest release) package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Plugins - Disable Bloat for WordPress &amp; WooCommerce "
+"– Speed Up &amp; Clean Up Admin - Stable (latest release)\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/disable-dashboard-"
+"for-woocommerce\n"
+"POT-Creation-Date: 2026-12-03T06:49:01+00:00\n"
+"PO-Revision-Date: 2026-11-12\n"
+"Last-Translator: Rock Solid Plugins\n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+
+#. Plugin Name of the plugin
+#: disable-dashboard-for-woocommerce.php
+#: includes/settings/class-disable-bloat-settings.php:24
+msgid "Disable Bloat for WordPress & WooCommerce"
+msgstr "Disable Bloat for WordPress & WooCommerce"
+
+#. Plugin URI of the plugin
+#: disable-dashboard-for-woocommerce.php
+msgid "https://rocksolidplugins.com/plugins/disable-bloat/"
+msgstr ""
+
+#. Description of the plugin
+#: disable-dashboard-for-woocommerce.php
+msgid ""
+"All-in-One solution to speed up your WordPress & WooCommerce. Remove "
+"unnecessary features and make your site faster and cleaner."
+msgstr ""
+"Alles-in-één oplossing om je WordPress & WooCommerce sneller te maken. "
+"Verwijder overbodige functies en maak je site sneller en overzichtelijker."
+
+#. Author of the plugin
+#: disable-dashboard-for-woocommerce.php
+#: includes/settings/class-disable-bloat-settings.php:10
+#: includes/settings/class-disable-bloat-wizard.php:259
+msgid "Disable Bloat"
+msgstr "Disable Bloat"
+
+#. Author URI of the plugin
+#: disable-dashboard-for-woocommerce.php
+msgid "https://rocksolidplugins.com/"
+msgstr ""
+
+#: disable-dashboard-for-woocommerce.php:187
+msgid "Upgrade"
+msgstr "Upgraden"
+
+#: disable-dashboard-for-woocommerce.php:190
+msgid "My Account"
+msgstr "Mijn account"
+
+#: includes/functions/disable-bloat-ai-crawlers_pro__premium_only.php:282
+msgid "This site already has a robots.txt file from another tool."
+msgstr "Deze site heeft al een robots.txt-bestand van een andere tool."
+
+#: includes/functions/disable-bloat-ai-crawlers_pro__premium_only.php:283
+msgid ""
+"Visitors get that file, so the choices below are not added to it. Remove the "
+"file, or add the rules to it yourself."
+msgstr ""
+"Bezoekers krijgen dat bestand, dus de keuzes hieronder worden er niet aan "
+"toegevoegd. Verwijder het bestand of voeg de regels zelf toe."
+
+#. translators: %s: link to the llms.txt file
+#: includes/functions/disable-bloat-ai-crawlers_pro__premium_only.php:303
+#, php-format
+msgid "Your llms.txt is live: %s"
+msgstr "Je llms.txt staat online: %s"
+
+#: includes/functions/disable-bloat-ai-crawlers_pro__premium_only.php:307
+msgid ""
+"Your llms.txt is not available yet. Check that permalinks are not set to "
+"\"Plain\" and that the site is not hidden from search engines or in coming "
+"soon mode."
+msgstr ""
+"Je llms.txt is nog niet beschikbaar. Controleer of permalinks niet op "
+"\"Eenvoudig\" staan en of de site niet verborgen is voor zoekmachines of in "
+"de modus \"binnenkort beschikbaar\" staat."
+
+#. translators: %s: plugin name
+#: includes/functions/disable-bloat-ai-crawlers_pro__premium_only.php:316
+#, php-format
+msgid "This site already has an llms.txt file, made by %s."
+msgstr "Deze site heeft al een llms.txt-bestand, gemaakt door %s."
+
+#: includes/functions/disable-bloat-ai-crawlers_pro__premium_only.php:317
+msgid "This site already has an llms.txt file from another tool."
+msgstr "Deze site heeft al een llms.txt-bestand van een andere tool."
+
+#: includes/functions/disable-bloat-ai-crawlers_pro__premium_only.php:319
+msgid ""
+"That file stays in use. To use this one instead, switch llms.txt off in the "
+"other tool and delete its file."
+msgstr ""
+"Dat bestand blijft in gebruik. Wil je dit bestand gebruiken, zet llms.txt "
+"dan uit in de andere tool en verwijder het bestand ervan."
+
+#: includes/functions/disable-bloat-feature-registry.php:43
+msgid "WooCommerce admin"
+msgstr "WooCommerce beheer"
+
+#: includes/functions/disable-bloat-feature-registry.php:44
+msgid "WooCommerce storefront speed"
+msgstr "Snelheid van je WooCommerce-winkel"
+
+#: includes/functions/disable-bloat-feature-registry.php:45
+msgid "WordPress admin clean-up"
+msgstr "WordPress-beheer opruimen"
+
+#: includes/functions/disable-bloat-feature-registry.php:46
+msgid "Site speed"
+msgstr "Snelheid van de site"
+
+#: includes/functions/disable-bloat-feature-registry.php:47
+msgid "Security and updates"
+msgstr "Beveiliging en updates"
+
+#: includes/functions/disable-bloat-feature-registry.php:48
+msgid "Block editor"
+msgstr "Blok-editor"
+
+#: includes/functions/disable-bloat-feature-registry.php:49
+msgid "Other plugins"
+msgstr "Andere plugins"
+
+#: includes/functions/disable-bloat-feature-registry.php:65
+#: includes/settings/class-disable-bloat-settings-main.php:29
+#: includes/settings/class-disable-bloat-settings-main.php:37
+msgid "WooCommerce Admin"
+msgstr "WooCommerce beheer"
+
+#: includes/functions/disable-bloat-feature-registry.php:66
+msgid ""
+"Switches off the WooCommerce Home screen, Analytics and activity panel, so "
+"WooCommerce admin pages load much faster."
+msgstr ""
+"Schakelt het startscherm, Analyses en het activiteitenpaneel van WooCommerce "
+"uit, zodat de beheerpagina's van WooCommerce veel sneller laden."
+
+#: includes/functions/disable-bloat-feature-registry.php:74
+msgid "WooCommerce Analytics and the Home screen will no longer be available."
+msgstr ""
+"WooCommerce Analyses en het startscherm zijn dan niet meer beschikbaar."
+
+#: includes/functions/disable-bloat-feature-registry.php:77
+#: includes/settings/class-disable-bloat-settings-main.php:68
+msgid "Marketing Hub"
+msgstr "Marketing hub"
+
+#: includes/functions/disable-bloat-feature-registry.php:78
+msgid ""
+"Removes the WooCommerce Marketing menu and its promotions, while Coupons "
+"stay available under WooCommerce."
+msgstr ""
+"Verwijdert het menu Marketing van WooCommerce en de promoties daarin. "
+"Kortingsbonnen blijven beschikbaar onder WooCommerce."
+
+#: includes/functions/disable-bloat-feature-registry.php:88
+#: includes/settings/class-disable-bloat-settings-main.php:90
+msgid "WooCommerce.com notice"
+msgstr "WooCommerce.com bericht"
+
+#: includes/functions/disable-bloat-feature-registry.php:89
+msgid ""
+"Hides the recurring notice asking you to connect your store to "
+"WooCommerce.com."
+msgstr ""
+"Verbergt de terugkerende melding die vraagt om je winkel aan WooCommerce.com "
+"te koppelen."
+
+#: includes/functions/disable-bloat-feature-registry.php:96
+msgid ""
+"If you bought extensions on WooCommerce.com, keep your store connected so "
+"they still get updates."
+msgstr ""
+"Heb je extensies op WooCommerce.com gekocht, houd je winkel dan gekoppeld "
+"zodat ze updates blijven krijgen."
+
+#: includes/functions/disable-bloat-feature-registry.php:99
+#: includes/settings/class-disable-bloat-settings-main.php:104
+msgid "Marketplace Suggestions"
+msgstr "Marktplaatsaanbevelingen"
+
+#: includes/functions/disable-bloat-feature-registry.php:100
+msgid ""
+"Stops WooCommerce showing extension adverts on your product and order "
+"screens and fetching them from WooCommerce.com."
+msgstr ""
+"Voorkomt dat WooCommerce advertenties voor extensies ophaalt bij "
+"WooCommerce.com en ze toont op je product- en bestelschermen."
+
+#: includes/functions/disable-bloat-feature-registry.php:109
+#: includes/settings/class-disable-bloat-settings-main.php:118
+msgid "Extensions & My Subscriptions submenus"
+msgstr "Extensies & Mijn abonnementen submenu's"
+
+#: includes/functions/disable-bloat-feature-registry.php:110
+msgid ""
+"Removes the Extensions marketplace and My Subscriptions entries from the "
+"WooCommerce menu, so the menu only shows what you use."
+msgstr ""
+"Verwijdert de onderdelen Extensies en Mijn abonnementen uit het WooCommerce-"
+"menu, zodat het menu alleen toont wat je gebruikt."
+
+#: includes/functions/disable-bloat-feature-registry.php:117
+msgid ""
+"You need the My Subscriptions screen to connect paid WooCommerce.com "
+"extensions for updates."
+msgstr ""
+"Je hebt het scherm Mijn abonnementen nodig om betaalde extensies van "
+"WooCommerce.com te koppelen voor updates."
+
+#: includes/functions/disable-bloat-feature-registry.php:120
+#: includes/settings/class-disable-bloat-settings-main.php:132
+msgid "Recommended shipping solutions metabox"
+msgstr "Metabox met aanbevolen verzendoplossingen"
+
+#: includes/functions/disable-bloat-feature-registry.php:121
+msgid ""
+"Hides the box advertising shipping extensions on the WooCommerce shipping "
+"settings."
+msgstr ""
+"Verbergt het blok met advertenties voor verzendextensies in de "
+"verzendinstellingen van WooCommerce."
+
+#: includes/functions/disable-bloat-feature-registry.php:130
+#: includes/settings/class-disable-bloat-settings-main.php:146
+msgid "Recommended payments solutions metabox"
+msgstr "Metabox met aanbevolen betaaloplossingen"
+
+#: includes/functions/disable-bloat-feature-registry.php:131
+msgid ""
+"Hides the box advertising payment providers on the WooCommerce payment "
+"settings."
+msgstr ""
+"Verbergt het blok met advertenties voor betaalproviders in de "
+"betaalinstellingen van WooCommerce."
+
+#: includes/functions/disable-bloat-feature-registry.php:140
+#: includes/settings/class-disable-bloat-settings-main.php:160
+msgid "Hide marketplace link on the Payments Settings screen"
+msgstr "Marketplace-link verbergen op het scherm met betaalinstellingen"
+
+#: includes/functions/disable-bloat-feature-registry.php:141
+msgid ""
+"Hides the link to more paid payment extensions below your payment methods."
+msgstr ""
+"Verbergt de link naar meer betaalde betaalextensies onder je betaalmethoden."
+
+#: includes/functions/disable-bloat-feature-registry.php:150
+#: includes/settings/class-disable-bloat-settings-main.php:176
+msgid "Payments menu"
+msgstr "Menu Betalingen"
+
+#: includes/functions/disable-bloat-feature-registry.php:151
+msgid ""
+"Removes the extra Payments menu item that advertises WooPayments, while your "
+"payment settings stay where they are."
+msgstr ""
+"Verwijdert het extra menu-item Betalingen dat reclame maakt voor "
+"WooPayments. Je betaalinstellingen blijven gewoon op hun plek."
+
+#: includes/functions/disable-bloat-feature-registry.php:160
+#: includes/settings/class-disable-bloat-settings-main.php:192
+msgid "Disable WooCommerce guide emails"
+msgstr "Begeleidende e-mails van WooCommerce uitschakelen"
+
+#: includes/functions/disable-bloat-feature-registry.php:161
+msgid "Stops WooCommerce sending you emails with store setup tips."
+msgstr ""
+"Voorkomt dat WooCommerce je e-mails stuurt met tips voor het inrichten van "
+"je winkel."
+
+#: includes/functions/disable-bloat-feature-registry.php:171
+#: includes/settings/class-disable-bloat-settings-main.php:206
+msgid "Remove the \"Get the app\" footer from emails"
+msgstr "Voettekst \"Download de app\" uit e-mails verwijderen"
+
+#: includes/functions/disable-bloat-feature-registry.php:172
+msgid ""
+"Removes the WooCommerce mobile app advert from the bottom of your new order "
+"emails."
+msgstr ""
+"Verwijdert de advertentie voor de mobiele app van WooCommerce onderaan je e-"
+"mails over nieuwe bestellingen."
+
+#: includes/functions/disable-bloat-feature-registry.php:181
+#: includes/settings/class-disable-bloat-settings-main.php:228
+msgid "WooCommerce Status Meta Box"
+msgstr "WooCommerce status meta box"
+
+#: includes/functions/disable-bloat-feature-registry.php:182
+msgid ""
+"Removes the WooCommerce sales summary box from the WordPress dashboard, so "
+"the dashboard loads faster."
+msgstr ""
+"Verwijdert het blok met het verkoopoverzicht van WooCommerce uit het "
+"WordPress-dashboard, zodat het dashboard sneller laadt."
+
+#: includes/functions/disable-bloat-feature-registry.php:192
+#: includes/settings/class-disable-bloat-settings-main.php:242
+msgid "WooCommerce Dashboard Setup Widget"
+msgstr "WooCommerce Dashboard setup widget"
+
+#: includes/functions/disable-bloat-feature-registry.php:193
+msgid "Removes the WooCommerce setup checklist from the WordPress dashboard."
+msgstr ""
+"Verwijdert de installatiechecklist van WooCommerce uit het WordPress-"
+"dashboard."
+
+#: includes/functions/disable-bloat-feature-registry.php:202
+#: includes/settings/class-disable-bloat-settings-main.php:256
+#: includes/settings/class-disable-bloat-settings-main.php:739
+msgid "Disable new WooCommerce product editor"
+msgstr "Nieuwe WooCommerce-producteditor uitschakelen"
+
+#: includes/functions/disable-bloat-feature-registry.php:203
+msgid ""
+"Keeps the familiar product edit screen instead of the experimental block-"
+"based product editor."
+msgstr ""
+"Houdt het vertrouwde scherm voor het bewerken van producten aan in plaats "
+"van de experimentele producteditor met blokken."
+
+#: includes/functions/disable-bloat-feature-registry.php:213
+#: includes/settings/class-disable-bloat-settings-main.php:270
+#: includes/settings/class-disable-bloat-settings-main.php:284
+msgid "WooCommerce Blocks (back-end)"
+msgstr "WooCommerce Blocks (back-end)"
+
+#: includes/functions/disable-bloat-feature-registry.php:214
+msgid ""
+"Stops WooCommerce block files loading in the editor, so editing pages and "
+"posts is faster."
+msgstr ""
+"Voorkomt dat de blokbestanden van WooCommerce in de editor laden, zodat het "
+"bewerken van pagina's en berichten sneller gaat."
+
+#: includes/functions/disable-bloat-feature-registry.php:222
+msgid "WooCommerce blocks can no longer be added in the editor."
+msgstr "Je kunt dan geen WooCommerce-blokken meer toevoegen in de editor."
+
+#: includes/functions/disable-bloat-feature-registry.php:225
+#: includes/settings/class-disable-bloat-settings-main.php:300
+msgid "Usage tracking and remote logging"
+msgstr "Gebruiksgegevens en externe logging"
+
+#: includes/functions/disable-bloat-feature-registry.php:226
+msgid ""
+"Stops WooCommerce sending usage data and error logs about your store to "
+"WooCommerce.com."
+msgstr ""
+"Voorkomt dat WooCommerce gebruiksgegevens en foutlogs over je winkel naar "
+"WooCommerce.com stuurt."
+
+#: includes/functions/disable-bloat-feature-registry.php:235
+#: includes/settings/class-disable-bloat-settings-main.php:310
+msgid "Store visibility badge"
+msgstr "Badge voor zichtbaarheid van de winkel"
+
+#: includes/functions/disable-bloat-feature-registry.php:236
+msgid ""
+"Removes the \"Live\" or \"Coming soon\" label next to your site name in the "
+"admin bar."
+msgstr ""
+"Verwijdert het label \"Live\" of \"Binnenkort beschikbaar\" naast je "
+"sitenaam in de werkbalk."
+
+#: includes/functions/disable-bloat-feature-registry.php:243
+msgid ""
+"You will no longer see at a glance whether your store is in Coming soon mode."
+msgstr ""
+"Je ziet dan niet meer in één oogopslag of je winkel in de modus \"Binnenkort "
+"beschikbaar\" staat."
+
+#: includes/functions/disable-bloat-feature-registry.php:246
+#: includes/settings/class-disable-bloat-settings-main.php:320
+msgid "Shipping Label meta box"
+msgstr "Metabox voor verzendlabels"
+
+#: includes/functions/disable-bloat-feature-registry.php:247
+msgid "Removes the WooCommerce Shipping advert from the order edit screen."
+msgstr ""
+"Verwijdert de advertentie voor WooCommerce Shipping van het scherm waarop je "
+"een bestelling bewerkt."
+
+#: includes/functions/disable-bloat-feature-registry.php:259
+#: includes/settings/class-disable-bloat-settings-main.php:336
+msgid "WooCommerce Widgets"
+msgstr "WooCommerce widgets"
+
+#: includes/functions/disable-bloat-feature-registry.php:260
+msgid ""
+"Unloads the WooCommerce sidebar widgets you do not use, which takes some "
+"load off every page."
+msgstr ""
+"Laadt de WooCommerce-widgets voor de zijbalk die je niet gebruikt niet meer, "
+"wat elke pagina iets lichter maakt."
+
+#: includes/functions/disable-bloat-feature-registry.php:268
+msgid "WooCommerce widgets such as product filters disappear from sidebars."
+msgstr "WooCommerce-widgets zoals productfilters verdwijnen uit zijbalken."
+
+#: includes/functions/disable-bloat-feature-registry.php:271
+#: includes/settings/class-disable-bloat-settings-main.php:350
+msgid "WooCommerce scripts and styles"
+msgstr "WooCommerce scripts en stijlen"
+
+#: includes/functions/disable-bloat-feature-registry.php:272
+msgid ""
+"Loads WooCommerce files only on shop, product, cart, checkout and account "
+"pages, so your other pages are lighter."
+msgstr ""
+"Laadt de bestanden van WooCommerce alleen op winkel-, product-, "
+"winkelwagen-, afreken- en accountpagina's, zodat je andere pagina's lichter "
+"zijn."
+
+#: includes/functions/disable-bloat-feature-registry.php:279
+msgid ""
+"Products shown on other pages, such as your homepage, may lose their shop "
+"styling."
+msgstr ""
+"Producten op andere pagina's, zoals je homepage, kunnen hun winkelopmaak "
+"verliezen."
+
+#: includes/functions/disable-bloat-feature-registry.php:282
+#: includes/settings/class-disable-bloat-settings-main.php:364
+msgid "WooCommerce Cart Fragments"
+msgstr "WooCommerce winkelwagen fragmenten"
+
+#: includes/functions/disable-bloat-feature-registry.php:283
+msgid ""
+"Stops the cart checking for updates in the background on every page, which "
+"saves a server request per page view."
+msgstr ""
+"Voorkomt dat de winkelwagen op elke pagina op de achtergrond controleert of "
+"er iets veranderd is. Dat scheelt een serververzoek per paginaweergave."
+
+#: includes/functions/disable-bloat-feature-registry.php:290
+msgid ""
+"A mini cart in your header may show an outdated total until the page is "
+"reloaded."
+msgstr ""
+"Een mini-winkelwagen in je header kan een verouderd totaal tonen tot de "
+"pagina opnieuw wordt geladen."
+
+#: includes/functions/disable-bloat-feature-registry.php:293
+#: includes/settings/class-disable-bloat-settings-main.php:378
+msgid "WooCommerce Blocks (front-end)"
+msgstr "WooCommerce Blocks (front-end)"
+
+#: includes/functions/disable-bloat-feature-registry.php:294
+msgid ""
+"Stops about 200 KB of WooCommerce block styles loading on pages that do not "
+"use them, while cart and checkout keep theirs."
+msgstr ""
+"Voorkomt dat zo'n 200 KB aan blokstijlen van WooCommerce laadt op pagina's "
+"die ze niet gebruiken. Winkelwagen en afrekenen houden hun stijlen."
+
+#: includes/functions/disable-bloat-feature-registry.php:302
+msgid ""
+"WooCommerce blocks outside cart and checkout, such as a mini cart, will look "
+"broken."
+msgstr ""
+"WooCommerce-blokken buiten de winkelwagen en het afrekenen, zoals een mini-"
+"winkelwagen, zien er dan kapot uit."
+
+#: includes/functions/disable-bloat-feature-registry.php:305
+#: includes/settings/class-disable-bloat-settings-main.php:392
+msgid "Stripe scripts"
+msgstr "Stripe-scripts"
+
+#: includes/functions/disable-bloat-feature-registry.php:306
+msgid ""
+"Stops Stripe loading its payment button scripts on every product page, so "
+"product pages load faster."
+msgstr ""
+"Voorkomt dat Stripe de scripts voor zijn betaalknoppen op elke productpagina "
+"laadt, zodat productpagina's sneller laden."
+
+#: includes/functions/disable-bloat-feature-registry.php:313
+msgid ""
+"Apple Pay and Google Pay buttons no longer show on product pages, only in "
+"cart and checkout."
+msgstr ""
+"De knoppen voor Apple Pay en Google Pay staan dan niet meer op "
+"productpagina's, alleen nog in de winkelwagen en bij het afrekenen."
+
+#: includes/functions/disable-bloat-feature-registry.php:316
+#: includes/settings/class-disable-bloat-settings-main.php:408
+msgid "Order Attribution tracking"
+msgstr "Tracking van de herkomst van bestellingen"
+
+#: includes/functions/disable-bloat-feature-registry.php:317
+msgid ""
+"Removes two tracking scripts and their cookies from every page of your store."
+msgstr ""
+"Verwijdert twee trackingscripts en hun cookies van elke pagina van je winkel."
+
+#: includes/functions/disable-bloat-feature-registry.php:325
+msgid "New orders will no longer show where the customer came from."
+msgstr ""
+"Bij nieuwe bestellingen zie je dan niet meer waar de klant vandaan kwam."
+
+#: includes/functions/disable-bloat-feature-registry.php:328
+#: includes/settings/class-disable-bloat-settings-main.php:419
+msgid "Auto-inserted blocks"
+msgstr "Automatisch ingevoegde blokken"
+
+#: includes/functions/disable-bloat-feature-registry.php:329
+msgid ""
+"Stops WooCommerce adding a mini cart and account icon to your block theme "
+"header with their scripts."
+msgstr ""
+"Voorkomt dat WooCommerce een mini-winkelwagen en accounticoon met "
+"bijbehorende scripts aan de header van je blokthema toevoegt."
+
+#: includes/functions/disable-bloat-feature-registry.php:337
+msgid "If WooCommerce placed a mini cart in your header, it may disappear."
+msgstr ""
+"Als WooCommerce een mini-winkelwagen in je header heeft geplaatst, kan die "
+"verdwijnen."
+
+#: includes/functions/disable-bloat-feature-registry.php:342
+#: includes/settings/class-disable-bloat-settings-admin.php:38
+#: includes/settings/class-disable-bloat-settings-admin.php:226
+msgid "Hide update notice for non-admin users"
+msgstr "Updatemelding verbergen voor niet-beheerders"
+
+#: includes/functions/disable-bloat-feature-registry.php:343
+msgid ""
+"Hides WordPress update notices from editors and shop staff, who cannot "
+"install updates anyway."
+msgstr ""
+"Verbergt updatemeldingen van WordPress voor redacteuren en "
+"winkelmedewerkers, die toch geen updates kunnen installeren."
+
+#: includes/functions/disable-bloat-feature-registry.php:352
+#: includes/settings/class-disable-bloat-settings-admin.php:52
+msgid "Disable Autosave"
+msgstr "Automatisch opslaan uitschakelen"
+
+#: includes/functions/disable-bloat-feature-registry.php:353
+msgid ""
+"Stops the editor saving a draft every minute, which reduces server requests "
+"while you write."
+msgstr ""
+"Voorkomt dat de editor elke minuut een concept opslaat, wat minder "
+"serververzoeken oplevert terwijl je schrijft."
+
+#: includes/functions/disable-bloat-feature-registry.php:359
+msgid "Unsaved changes are lost if your browser or connection fails."
+msgstr ""
+"Niet-opgeslagen wijzigingen gaan verloren als je browser of verbinding "
+"uitvalt."
+
+#: includes/functions/disable-bloat-feature-registry.php:362
+#: includes/settings/class-disable-bloat-settings-admin.php:69
+msgid "Notices from other plugins"
+msgstr "Meldingen van andere plugins"
+
+#: includes/functions/disable-bloat-feature-registry.php:363
+msgid ""
+"Hides the banners and promotions other plugins and your theme add to the top "
+"of admin screens."
+msgstr ""
+"Verbergt de banners en promoties die andere plugins en je thema bovenaan "
+"beheerschermen toevoegen."
+
+#: includes/functions/disable-bloat-feature-registry.php:369
+msgid "Notices that mention words like payment, error or expired stay visible."
+msgstr ""
+"Meldingen met woorden als betaling, fout of verlopen blijven zichtbaar."
+
+#: includes/functions/disable-bloat-feature-registry.php:372
+#: includes/settings/class-disable-bloat-settings-admin.php:91
+msgid "Disable WordPress Dashboard widgets"
+msgstr "Dashboard-widgets van WordPress uitschakelen"
+
+#: includes/functions/disable-bloat-feature-registry.php:373
+msgid ""
+"Removes the Welcome panel, Quick Draft and the WordPress Events and News "
+"feed, so your dashboard loads faster."
+msgstr ""
+"Verwijdert het welkomstpaneel, Snel concept en het overzicht met WordPress-"
+"evenementen en -nieuws, zodat je dashboard sneller laadt."
+
+#: includes/functions/disable-bloat-feature-registry.php:382
+#: includes/settings/class-disable-bloat-settings-admin.php:105
+msgid "WordPress logo in the admin bar"
+msgstr "WordPress-logo in de werkbalk"
+
+#: includes/functions/disable-bloat-feature-registry.php:383
+msgid ""
+"Removes the WordPress logo and its menu from the admin bar, so the admin "
+"looks like your own."
+msgstr ""
+"Verwijdert het WordPress-logo en het bijbehorende menu uit de werkbalk, "
+"zodat het beheerpaneel meer als je eigen omgeving aanvoelt."
+
+#: includes/functions/disable-bloat-feature-registry.php:392
+#: includes/settings/class-disable-bloat-settings-admin.php:119
+msgid "Admin footer text"
+msgstr "Voettekst van het beheerpaneel"
+
+#: includes/functions/disable-bloat-feature-registry.php:393
+msgid ""
+"Removes the \"Thank you for creating with WordPress\" line and version "
+"number from the bottom of admin screens."
+msgstr ""
+"Verwijdert de regel \"Thank you for creating with WordPress\" en het "
+"versienummer onderaan beheerschermen."
+
+#: includes/functions/disable-bloat-feature-registry.php:402
+#: includes/settings/class-disable-bloat-settings-admin.php:141
+msgid "Hide WordPress logo on the Login Page"
+msgstr "WordPress-logo verbergen op de inlogpagina"
+
+#: includes/functions/disable-bloat-feature-registry.php:403
+msgid ""
+"Removes the WordPress logo from your login page, so your clients do not see "
+"WordPress branding."
+msgstr ""
+"Verwijdert het WordPress-logo van je inlogpagina, zodat je klanten geen "
+"WordPress-branding zien."
+
+#: includes/functions/disable-bloat-feature-registry.php:412
+#: includes/settings/class-disable-bloat-settings-admin.php:155
+msgid "Change the Logo Link"
+msgstr "Link van het logo wijzigen"
+
+#: includes/functions/disable-bloat-feature-registry.php:413
+msgid ""
+"Makes the logo on your login page link to your own homepage instead of "
+"WordPress.org."
+msgstr ""
+"Laat het logo op je inlogpagina naar je eigen homepage linken in plaats van "
+"naar WordPress.org."
+
+#: includes/functions/disable-bloat-feature-registry.php:422
+#: includes/settings/class-disable-bloat-settings-admin.php:169
+msgid "Change the Logo title parameter"
+msgstr "Title-attribuut van het logo wijzigen"
+
+#: includes/functions/disable-bloat-feature-registry.php:423
+msgid ""
+"Shows your site name instead of \"Powered by WordPress\" on the login page "
+"logo."
+msgstr ""
+"Toont je sitenaam in plaats van \"Powered by WordPress\" bij het logo op de "
+"inlogpagina."
+
+#: includes/functions/disable-bloat-feature-registry.php:432
+#: includes/settings/class-disable-bloat-settings-admin.php:183
+#: includes/settings/class-disable-bloat-settings-admin.php:391
+msgid "Disable WordPress Login Language Switcher"
+msgstr "Taalkeuze op de WordPress-inlogpagina uitschakelen"
+
+#: includes/functions/disable-bloat-feature-registry.php:433
+msgid ""
+"Removes the language dropdown from the login page for a simpler login screen."
+msgstr ""
+"Verwijdert de taalkeuze van de inlogpagina, zodat het inlogscherm "
+"eenvoudiger wordt."
+
+#: includes/functions/disable-bloat-feature-registry.php:439
+msgid "Users can still choose their language in their profile."
+msgstr "Gebruikers kunnen hun taal nog steeds in hun profiel kiezen."
+
+#: includes/functions/disable-bloat-feature-registry.php:444
+#: includes/settings/class-disable-bloat-settings-performance.php:38
+msgid "Password Strength Meter"
+msgstr "Wachtwoord sterkte meter"
+
+#: includes/functions/disable-bloat-feature-registry.php:445
+msgid ""
+"Stops a 400 KB password checker loading on pages where nobody sets a "
+"password."
+msgstr ""
+"Voorkomt dat een wachtwoordcontrole van 400 KB laadt op pagina's waar "
+"niemand een wachtwoord instelt."
+
+#: includes/functions/disable-bloat-feature-registry.php:453
+#: includes/settings/class-disable-bloat-settings-performance.php:52
+msgid "Comments scripts"
+msgstr "Reactiescripts"
+
+#: includes/functions/disable-bloat-feature-registry.php:454
+msgid ""
+"Loads the comment reply script only on pages that have comments, so other "
+"pages are lighter."
+msgstr ""
+"Laadt het script voor het beantwoorden van reacties alleen op pagina's met "
+"reacties, zodat andere pagina's lichter zijn."
+
+#: includes/functions/disable-bloat-feature-registry.php:462
+#: includes/settings/class-disable-bloat-settings-performance.php:66
+msgid "Auto-linking URLs in comments"
+msgstr "Automatisch linken van URL's in reacties"
+
+#: includes/functions/disable-bloat-feature-registry.php:463
+msgid ""
+"Shows web addresses in comments and reviews as plain text, which makes spam "
+"links worthless and saves work on every page view."
+msgstr ""
+"Toont webadressen in reacties en beoordelingen als gewone tekst. Zo hebben "
+"spamlinks geen zin meer en hoeft er bij elke paginaweergave minder te "
+"gebeuren."
+
+#: includes/functions/disable-bloat-feature-registry.php:472
+#: includes/settings/class-disable-bloat-settings-performance.php:80
+msgid "Disable Dashicons"
+msgstr "Dashicons uitschakelen"
+
+#: includes/functions/disable-bloat-feature-registry.php:473
+msgid ""
+"Stops the WordPress admin icon font loading for visitors, which saves a file "
+"on every page."
+msgstr ""
+"Voorkomt dat het icoonlettertype van het WordPress-beheer voor bezoekers "
+"laadt. Dat scheelt een bestand op elke pagina."
+
+#: includes/functions/disable-bloat-feature-registry.php:479
+msgid "If icons go missing on your site afterwards, switch this off again."
+msgstr "Verdwijnen er daarna iconen op je site, schakel dit dan weer uit."
+
+#: includes/functions/disable-bloat-feature-registry.php:482
+#: includes/settings/class-disable-bloat-settings-performance.php:94
+msgid "DNS prefetch to s.w.org"
+msgstr "DNS-prefetch naar s.w.org"
+
+#: includes/functions/disable-bloat-feature-registry.php:483
+msgid ""
+"Removes the hints that make browsers look up WordPress.org servers on every "
+"page."
+msgstr ""
+"Verwijdert de hints waardoor browsers op elke pagina de servers van "
+"WordPress.org opzoeken."
+
+#: includes/functions/disable-bloat-feature-registry.php:491
+#: includes/settings/class-disable-bloat-settings-performance.php:108
+#: includes/settings/class-disable-bloat-settings-performance.php:390
+msgid "Disable jQuery Migrate"
+msgstr "jQuery Migrate uitschakelen"
+
+#: includes/functions/disable-bloat-feature-registry.php:492
+msgid ""
+"Stops an old compatibility script loading on every page, so pages load a "
+"little faster."
+msgstr ""
+"Voorkomt dat een oud compatibiliteitsscript op elke pagina laadt, zodat "
+"pagina's iets sneller laden."
+
+#: includes/functions/disable-bloat-feature-registry.php:498
+msgid ""
+"Older themes or plugins may stop working properly, so check your site "
+"afterwards."
+msgstr ""
+"Oudere thema's of plugins werken dan mogelijk niet meer goed, dus controleer "
+"je site daarna."
+
+#: includes/functions/disable-bloat-feature-registry.php:501
+#: includes/settings/class-disable-bloat-settings-performance.php:136
+msgid "WordPress & WooCommerce Meta Generator Tag"
+msgstr "Meta generator-tag van WordPress & WooCommerce"
+
+#: includes/functions/disable-bloat-feature-registry.php:502
+msgid ""
+"Hides your WordPress and WooCommerce version numbers from your page source, "
+"so bots cannot read them there."
+msgstr ""
+"Verbergt de versienummers van WordPress en WooCommerce in je paginabron, "
+"zodat bots ze daar niet kunnen uitlezen."
+
+#: includes/functions/disable-bloat-feature-registry.php:510
+#: includes/settings/class-disable-bloat-settings-performance.php:150
+msgid "Emoji styles and scripts"
+msgstr "Emoji-stijlen en -scripts"
+
+#: includes/functions/disable-bloat-feature-registry.php:511
+msgid ""
+"Stops WordPress loading emoji scripts on every page, so pages are lighter, "
+"while emojis keep working in modern browsers."
+msgstr ""
+"Voorkomt dat WordPress op elke pagina emoji-scripts laadt, zodat pagina's "
+"lichter zijn. In moderne browsers blijven emoji's gewoon werken."
+
+#: includes/functions/disable-bloat-feature-registry.php:519
+#: includes/settings/class-disable-bloat-settings-performance.php:164
+#: includes/settings/class-disable-bloat-settings-performance.php:565
+msgid "Disable wp-embed"
+msgstr "wp-embed uitschakelen"
+
+#: includes/functions/disable-bloat-feature-registry.php:520
+msgid ""
+"Stops the embed script and embed checks loading on your pages, so pages load "
+"faster."
+msgstr ""
+"Voorkomt dat het embed-script en de embed-controles op je pagina's laden, "
+"zodat pagina's sneller laden."
+
+#: includes/functions/disable-bloat-feature-registry.php:529
+#: includes/settings/class-disable-bloat-settings-performance.php:180
+msgid "Speculative loading"
+msgstr "Speculatief laden"
+
+#: includes/functions/disable-bloat-feature-registry.php:530
+msgid ""
+"Stops browsers loading pages in advance that visitors never open, which "
+"lowers server load and keeps your statistics clean."
+msgstr ""
+"Voorkomt dat browsers alvast pagina's laden die bezoekers nooit openen. Dat "
+"ontlast je server en houdt je statistieken zuiver."
+
+#: includes/functions/disable-bloat-feature-registry.php:538
+#: includes/settings/class-disable-bloat-settings-performance.php:191
+msgid "Image auto-sizes CSS"
+msgstr "CSS voor auto-sizes van afbeeldingen"
+
+#: includes/functions/disable-bloat-feature-registry.php:539
+msgid "Removes a piece of inline CSS for lazy-loaded images from every page."
+msgstr ""
+"Verwijdert een stukje inline CSS voor lazy-loaded afbeeldingen van elke "
+"pagina."
+
+#: includes/functions/disable-bloat-feature-registry.php:545
+msgid ""
+"Only useful when your theme or an image plugin already sets image sizes."
+msgstr ""
+"Alleen zinvol als je thema of een afbeeldingsplugin de afmetingen van "
+"afbeeldingen al instelt."
+
+#: includes/functions/disable-bloat-feature-registry.php:548
+#: includes/settings/class-disable-bloat-settings-performance.php:202
+msgid "Global styles (classic themes)"
+msgstr "Globale stijlen (klassieke thema's)"
+
+#: includes/functions/disable-bloat-feature-registry.php:549
+msgid ""
+"Removes block editor styles that WordPress adds to every page of a classic "
+"theme, so pages are lighter."
+msgstr ""
+"Verwijdert stijlen van de blok-editor die WordPress bij een klassiek thema "
+"aan elke pagina toevoegt, zodat pagina's lichter zijn."
+
+#: includes/functions/disable-bloat-feature-registry.php:556
+msgid ""
+"Colors and button styles chosen in the block editor will no longer apply."
+msgstr ""
+"Kleuren en knopstijlen die je in de blok-editor hebt gekozen, worden dan "
+"niet meer toegepast."
+
+#: includes/functions/disable-bloat-feature-registry.php:559
+#: includes/settings/class-disable-bloat-settings-performance.php:219
+msgid "RSS Feed Links"
+msgstr "RSS-feedlinks"
+
+#: includes/functions/disable-bloat-feature-registry.php:560
+msgid ""
+"Removes the feed links from the head of every page, as your site has no blog "
+"to follow."
+msgstr ""
+"Verwijdert de feedlinks uit de head van elke pagina, omdat je site geen blog "
+"heeft om te volgen."
+
+#: includes/functions/disable-bloat-feature-registry.php:569
+#: includes/settings/class-disable-bloat-settings-performance.php:233
+msgid "RSS feeds"
+msgstr "RSS-feeds"
+
+#: includes/functions/disable-bloat-feature-registry.php:570
+msgid "Switches off all RSS feeds, so they cannot be scraped or crawled."
+msgstr ""
+"Schakelt alle RSS-feeds uit, zodat ze niet gescrapet of gecrawld kunnen "
+"worden."
+
+#: includes/functions/disable-bloat-feature-registry.php:576
+msgid ""
+"Newsletter tools and other services that read your feed will stop working."
+msgstr ""
+"Nieuwsbrieftools en andere diensten die je feed uitlezen, werken dan niet "
+"meer."
+
+#: includes/functions/disable-bloat-feature-registry.php:579
+#: includes/settings/class-disable-bloat-settings-performance.php:247
+msgid "Feed Generator Tag"
+msgstr "Generator-tag in feeds"
+
+#: includes/functions/disable-bloat-feature-registry.php:580
+msgid "Hides your WordPress version number from your RSS feeds."
+msgstr "Verbergt je WordPress-versienummer in je RSS-feeds."
+
+#: includes/functions/disable-bloat-feature-registry.php:588
+#: includes/settings/class-disable-bloat-settings-performance.php:261
+msgid "Windows Live Writer"
+msgstr "Windows Live Writer"
+
+#: includes/functions/disable-bloat-feature-registry.php:589
+msgid ""
+"Removes a link for a discontinued Windows blogging app from the head of "
+"every page."
+msgstr ""
+"Verwijdert een link voor een stopgezette blog-app voor Windows uit de head "
+"van elke pagina."
+
+#: includes/functions/disable-bloat-feature-registry.php:597
+#: includes/settings/class-disable-bloat-settings-performance.php:275
+#: includes/settings/class-disable-bloat-settings-performance.php:289
+msgid "RSD Link"
+msgstr "RSD-link"
+
+#: includes/functions/disable-bloat-feature-registry.php:598
+msgid "Removes a link for desktop blogging apps from the head of every page."
+msgstr ""
+"Verwijdert een link voor blog-apps op de computer uit de head van elke "
+"pagina."
+
+#: includes/functions/disable-bloat-feature-registry.php:606
+#: includes/settings/class-disable-bloat-settings-performance.php:303
+msgid "Shortlink"
+msgstr "Korte link"
+
+#: includes/functions/disable-bloat-feature-registry.php:607
+msgid ""
+"Removes the unused short link from the head of every page and from page "
+"headers."
+msgstr ""
+"Verwijdert de ongebruikte korte link uit de head van elke pagina en uit de "
+"HTTP-headers."
+
+#: includes/functions/disable-bloat-feature-registry.php:617
+#: includes/settings/class-disable-bloat-settings-wpcore.php:38
+msgid "Themes auto-updates"
+msgstr "Automatische updates voor thema's"
+
+#: includes/functions/disable-bloat-feature-registry.php:618
+msgid ""
+"Lets you decide when themes are updated, so an update never changes your "
+"site unexpectedly."
+msgstr ""
+"Je bepaalt zelf wanneer thema's worden bijgewerkt, zodat een update je site "
+"nooit onverwacht verandert."
+
+#: includes/functions/disable-bloat-feature-registry.php:624
+#: includes/functions/disable-bloat-feature-registry.php:634
+msgid "You will have to install security updates yourself."
+msgstr "Je moet beveiligingsupdates dan zelf installeren."
+
+#: includes/functions/disable-bloat-feature-registry.php:627
+#: includes/settings/class-disable-bloat-settings-wpcore.php:52
+msgid "Plugins auto-updates"
+msgstr "Automatische updates voor plugins"
+
+#: includes/functions/disable-bloat-feature-registry.php:628
+msgid ""
+"Lets you decide when plugins are updated, so an update never changes your "
+"site unexpectedly."
+msgstr ""
+"Je bepaalt zelf wanneer plugins worden bijgewerkt, zodat een update je site "
+"nooit onverwacht verandert."
+
+#: includes/functions/disable-bloat-feature-registry.php:637
+#: includes/settings/class-disable-bloat-settings-wpcore.php:66
+msgid "WordPress core updates"
+msgstr "Updates van WordPress core"
+
+#: includes/functions/disable-bloat-feature-registry.php:638
+msgid ""
+"Stops WordPress checking for and installing core updates, for sites where "
+"updates are handled by a developer or host."
+msgstr ""
+"Voorkomt dat WordPress zelf naar core-updates zoekt en ze installeert. "
+"Bedoeld voor sites waar een ontwikkelaar of hostingpartij de updates regelt."
+
+#: includes/functions/disable-bloat-feature-registry.php:644
+msgid ""
+"Your site will not get WordPress security updates unless someone installs "
+"them."
+msgstr ""
+"Je site krijgt dan geen beveiligingsupdates van WordPress, tenzij iemand ze "
+"installeert."
+
+#: includes/functions/disable-bloat-feature-registry.php:647
+#: includes/settings/class-disable-bloat-settings-wpcore.php:88
+msgid "File Editor"
+msgstr "Bestandseditor"
+
+#: includes/functions/disable-bloat-feature-registry.php:648
+msgid ""
+"Removes the theme and plugin code editors from the admin, so nobody can "
+"break or hack the site from there."
+msgstr ""
+"Verwijdert de code-editors voor thema's en plugins uit het beheerpaneel, "
+"zodat niemand de site daarvandaan kan breken of hacken."
+
+#: includes/functions/disable-bloat-feature-registry.php:656
+#: includes/settings/class-disable-bloat-settings-wpcore.php:102
+msgid "Post revisions"
+msgstr "Berichtrevisies"
+
+#: includes/functions/disable-bloat-feature-registry.php:657
+msgid ""
+"Stops WordPress storing a copy of every saved post and page, which keeps "
+"your database smaller."
+msgstr ""
+"Voorkomt dat WordPress van elk opgeslagen bericht en elke pagina een kopie "
+"bewaart, zodat je database kleiner blijft."
+
+#: includes/functions/disable-bloat-feature-registry.php:663
+msgid "You can no longer restore an earlier version of a post or page."
+msgstr ""
+"Je kunt dan geen eerdere versie van een bericht of pagina meer terugzetten."
+
+#: includes/functions/disable-bloat-feature-registry.php:666
+#: includes/settings/class-disable-bloat-settings-wpcore.php:116
+msgid "Application Passwords"
+msgstr "Applicatiewachtwoorden"
+
+#: includes/functions/disable-bloat-feature-registry.php:667
+msgid ""
+"Closes a way for outside apps to log in to your site, for when no app needs "
+"it."
+msgstr ""
+"Sluit een manier af waarop externe apps op je site kunnen inloggen, voor als "
+"geen enkele app dat nodig heeft."
+
+#: includes/functions/disable-bloat-feature-registry.php:679
+#: includes/settings/class-disable-bloat-settings-wpcore.php:130
+#: includes/settings/class-disable-bloat-settings-wpcore.php:314
+msgid "Remove script/style version parameter"
+msgstr "Versieparameter van scripts/stijlen verwijderen"
+
+#: includes/functions/disable-bloat-feature-registry.php:680
+msgid ""
+"Hides the version numbers of your themes and plugins from the file links in "
+"your pages."
+msgstr ""
+"Verbergt de versienummers van je thema's en plugins in de bestandslinks op "
+"je pagina's."
+
+#: includes/functions/disable-bloat-feature-registry.php:686
+msgid ""
+"After an update, visitors may keep seeing old cached files until their "
+"browser refreshes them."
+msgstr ""
+"Na een update zien bezoekers mogelijk nog oude bestanden uit de cache tot "
+"hun browser ze vernieuwt."
+
+#: includes/functions/disable-bloat-feature-registry.php:689
+#: includes/settings/class-disable-bloat-settings-wpcore.php:146
+msgid "AI features"
+msgstr "AI-functies"
+
+#: includes/functions/disable-bloat-feature-registry.php:690
+msgid ""
+"Switches off the built-in WordPress AI features and connectors that you do "
+"not use."
+msgstr ""
+"Schakelt de ingebouwde AI-functies en koppelingen van WordPress uit die je "
+"niet gebruikt."
+
+#: includes/functions/disable-bloat-feature-registry.php:696
+msgid "Plugins that use the WordPress AI features will stop offering them."
+msgstr ""
+"Plugins die de AI-functies van WordPress gebruiken, bieden die dan niet meer "
+"aan."
+
+#: includes/functions/disable-bloat-feature-registry.php:699
+#: includes/settings/class-disable-bloat-settings-wpcore.php:162
+msgid "XML-RPC API"
+msgstr "XML-RPC API"
+
+#: includes/functions/disable-bloat-feature-registry.php:700
+msgid ""
+"Closes an old remote access door that is a common target for password "
+"guessing attacks."
+msgstr ""
+"Sluit een oude achterdeur voor toegang op afstand af, die vaak wordt "
+"misbruikt om wachtwoorden te raden."
+
+#: includes/functions/disable-bloat-feature-registry.php:710
+msgid "Jetpack and some blogging apps need XML-RPC."
+msgstr "Jetpack en sommige blog-apps hebben XML-RPC nodig."
+
+#: includes/functions/disable-bloat-feature-registry.php:713
+#: includes/settings/class-disable-bloat-settings-wpcore.php:176
+msgid "WordPress Heartbeat API"
+msgstr "WordPress Heartbeat API"
+
+#: includes/functions/disable-bloat-feature-registry.php:714
+msgid ""
+"Stops the admin checking in with your server every minute, which lowers "
+"server load."
+msgstr ""
+"Voorkomt dat het beheerpaneel elke minuut contact zoekt met je server, wat "
+"de server ontlast."
+
+#: includes/functions/disable-bloat-feature-registry.php:721
+msgid ""
+"Login expiry warnings and the lock that stops two people editing the same "
+"post no longer work."
+msgstr ""
+"Waarschuwingen dat je sessie verloopt en de vergrendeling die voorkomt dat "
+"twee mensen tegelijk hetzelfde bericht bewerken, werken dan niet meer."
+
+#: includes/functions/disable-bloat-feature-registry.php:724
+#: includes/settings/class-disable-bloat-settings-wpcore.php:190
+msgid "REST API"
+msgstr "REST API"
+
+#: includes/functions/disable-bloat-feature-registry.php:725
+msgid ""
+"Blocks visitors who are not logged in from the WordPress REST API, which "
+"hides data such as user names."
+msgstr ""
+"Blokkeert de WordPress REST API voor bezoekers die niet zijn ingelogd, zodat "
+"gegevens zoals gebruikersnamen verborgen blijven."
+
+#: includes/functions/disable-bloat-feature-registry.php:731
+msgid "Contact forms and other features that visitors use may stop working."
+msgstr ""
+"Contactformulieren en andere functies die bezoekers gebruiken, werken dan "
+"mogelijk niet meer."
+
+#: includes/functions/disable-bloat-feature-registry.php:736
+#: includes/settings/class-disable-bloat-settings-block.php:30
+#: includes/settings/class-disable-bloat-settings-block.php:38
+#: includes/settings/class-disable-bloat-settings-block.php:171
+msgid "Disable Gutenberg"
+msgstr "Gutenberg uitschakelen"
+
+#: includes/functions/disable-bloat-feature-registry.php:737
+msgid ""
+"Brings back the classic editor for posts and pages and stops block styles "
+"loading on your site."
+msgstr ""
+"Brengt de klassieke editor terug voor berichten en pagina's en voorkomt dat "
+"blokstijlen op je site laden."
+
+#: includes/functions/disable-bloat-feature-registry.php:745
+msgid "Check your cart and checkout pages afterwards."
+msgstr "Controleer daarna je winkelwagen- en afrekenpagina."
+
+#: includes/functions/disable-bloat-feature-registry.php:748
+#: includes/settings/class-disable-bloat-settings-block.php:60
+#: includes/settings/class-disable-bloat-settings-block.php:188
+msgid "Disable Gutenberg Widget Block Editor"
+msgstr "Gutenberg blok-editor voor widgets uitschakelen"
+
+#: includes/functions/disable-bloat-feature-registry.php:749
+msgid ""
+"Brings back the simple classic widgets screen instead of the block-based one."
+msgstr ""
+"Brengt het eenvoudige klassieke widgetscherm terug in plaats van het scherm "
+"met blokken."
+
+#: includes/functions/disable-bloat-feature-registry.php:758
+#: includes/settings/class-disable-bloat-settings-block.php:74
+msgid "Welcome Guide"
+msgstr "Welkomstgids"
+
+#: includes/functions/disable-bloat-feature-registry.php:759
+msgid ""
+"Stops the block editor welcome popup appearing, while it stays available "
+"from the editor menu."
+msgstr ""
+"Voorkomt dat de welkomstpop-up van de blok-editor verschijnt. Via het menu "
+"van de editor kun je hem nog steeds openen."
+
+#: includes/functions/disable-bloat-feature-registry.php:768
+#: includes/settings/class-disable-bloat-settings-block.php:88
+msgid "WordPress Block Directory"
+msgstr "WordPress blokkenmap"
+
+#: includes/functions/disable-bloat-feature-registry.php:769
+msgid ""
+"Stops the editor offering to install unreviewed blocks from WordPress.org, "
+"which keeps unknown code off your site."
+msgstr ""
+"Voorkomt dat de editor aanbiedt om niet-gecontroleerde blokken van "
+"WordPress.org te installeren, zodat er geen onbekende code op je site komt."
+
+#: includes/functions/disable-bloat-feature-registry.php:777
+#: includes/settings/class-disable-bloat-settings-block.php:102
+#: includes/settings/class-disable-bloat-settings-block.php:226
+msgid "Remove the default block patterns"
+msgstr "Standaard blokpatronen verwijderen"
+
+#: includes/functions/disable-bloat-feature-registry.php:778
+msgid ""
+"Stops WordPress loading its built-in block patterns, so the editor opens "
+"with less to load."
+msgstr ""
+"Voorkomt dat WordPress zijn ingebouwde blokpatronen laadt, zodat de editor "
+"minder hoeft te laden."
+
+#: includes/functions/disable-bloat-feature-registry.php:787
+#: includes/settings/class-disable-bloat-settings-block.php:116
+#: includes/settings/class-disable-bloat-settings-block.php:239
+msgid "Auto-exit the Fullscreen Mode on editor load"
+msgstr "Volledig scherm automatisch verlaten bij het laden van de editor"
+
+#: includes/functions/disable-bloat-feature-registry.php:788
+msgid ""
+"Opens the block editor with the admin menu visible, which is less confusing "
+"for people who edit now and then."
+msgstr ""
+"Opent de blok-editor met het beheermenu in beeld, wat minder verwarrend is "
+"voor mensen die maar af en toe iets bewerken."
+
+#: includes/functions/disable-bloat-feature-registry.php:800
+#: includes/settings/class-disable-bloat-settings-block.php:130
+#: includes/settings/class-disable-bloat-settings-block.php:252
+msgid "Deactivate the Template Editor"
+msgstr "Sjablooneditor uitschakelen"
+
+#: includes/functions/disable-bloat-feature-registry.php:801
+msgid ""
+"Removes the option to edit theme templates from the editor, so nobody "
+"changes your page layouts by accident."
+msgstr ""
+"Verwijdert de mogelijkheid om themasjablonen in de editor te bewerken, zodat "
+"niemand per ongeluk de opmaak van je pagina's verandert."
+
+#: includes/functions/disable-bloat-feature-registry.php:812
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:38
+msgid "Jetpack installation notice"
+msgstr "Installatiemelding van Jetpack"
+
+#: includes/functions/disable-bloat-feature-registry.php:813
+msgid "Hides the notice asking you to install Jetpack."
+msgstr "Verbergt de melding die vraagt om Jetpack te installeren."
+
+#: includes/functions/disable-bloat-feature-registry.php:822
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:52
+msgid "Jetpack promotions"
+msgstr "Jetpack promoties"
+
+#: includes/functions/disable-bloat-feature-registry.php:823
+msgid "Hides Jetpack notices that advertise its paid services."
+msgstr ""
+"Verbergt meldingen van Jetpack die reclame maken voor betaalde diensten."
+
+#: includes/functions/disable-bloat-feature-registry.php:832
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:66
+msgid "Disable Jetpack Blaze"
+msgstr "Jetpack Blaze uitschakelen"
+
+#: includes/functions/disable-bloat-feature-registry.php:833
+msgid ""
+"Removes the Jetpack Blaze advertising tool and its prompts from your admin."
+msgstr ""
+"Verwijdert de advertentietool Jetpack Blaze en de bijbehorende meldingen uit "
+"je beheerpaneel."
+
+#: includes/functions/disable-bloat-feature-registry.php:842
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:88
+msgid "Elementor Dashboard widget"
+msgstr "Elementor dashboard widget"
+
+#: includes/functions/disable-bloat-feature-registry.php:843
+msgid "Removes the Elementor news box from your WordPress dashboard."
+msgstr "Verwijdert het nieuwsblok van Elementor uit je WordPress-dashboard."
+
+#: includes/functions/disable-bloat-feature-registry.php:852
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:102
+msgid "Elementor Google Fonts"
+msgstr "Google Fonts van Elementor"
+
+#: includes/functions/disable-bloat-feature-registry.php:853
+msgid ""
+"Stops Elementor loading fonts from Google servers, which makes pages faster "
+"and sends less visitor data to Google."
+msgstr ""
+"Voorkomt dat Elementor lettertypen van de servers van Google laadt. Pagina's "
+"worden daardoor sneller en er gaan minder bezoekersgegevens naar Google."
+
+#: includes/functions/disable-bloat-feature-registry.php:860
+msgid ""
+"Text set in a Google font will fall back to another font unless your theme "
+"loads it."
+msgstr ""
+"Tekst in een Google-lettertype wordt dan in een ander lettertype getoond, "
+"tenzij je thema het lettertype zelf laadt."
+
+#: includes/functions/disable-bloat-feature-registry.php:863
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:124
+msgid "SkyVerge Dashboard"
+msgstr "SkyVerge dashboard"
+
+#: includes/functions/disable-bloat-feature-registry.php:864
+msgid "Removes the extra SkyVerge menu and its stylesheet from your admin."
+msgstr ""
+"Verwijdert het extra menu van SkyVerge en het bijbehorende stylesheet uit je "
+"beheerpaneel."
+
+#: includes/functions/disable-bloat-feature-registry.php:873
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:146
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:160
+msgid "Ads, Premium nags, Premium menu"
+msgstr "Advertenties, Premium-herinneringen, Premium-menu"
+
+#: includes/functions/disable-bloat-feature-registry.php:874
+msgid ""
+"Hides Yoast SEO adverts and Premium upgrade prompts throughout your admin."
+msgstr ""
+"Verbergt advertenties van Yoast SEO en oproepen om naar Premium te upgraden "
+"in je hele beheerpaneel."
+
+#: includes/functions/disable-bloat-feature-registry.php:884
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:460
+msgid "Disable Yoast SEO Admin bar item"
+msgstr "Yoast SEO-item in de werkbalk uitschakelen"
+
+#: includes/functions/disable-bloat-feature-registry.php:885
+msgid "Removes the Yoast SEO menu from the admin bar, so it has more room."
+msgstr ""
+"Verwijdert het menu van Yoast SEO uit de werkbalk, zodat daar meer ruimte "
+"overblijft."
+
+#: includes/functions/disable-bloat-feature-registry.php:894
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:174
+msgid "Remove HTML Comments from the Front-end"
+msgstr "HTML-commentaar uit de front-end verwijderen"
+
+#: includes/functions/disable-bloat-feature-registry.php:895
+msgid ""
+"Removes the Yoast SEO comments from your page source, so pages are slightly "
+"smaller."
+msgstr ""
+"Verwijdert de commentaarregels van Yoast SEO uit je paginabron, zodat "
+"pagina's iets kleiner zijn."
+
+#: includes/functions/disable-bloat-feature-registry.php:904
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:188
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:486
+msgid "Remove Yoast SEO Dashboard widget"
+msgstr "Dashboard-widget van Yoast SEO verwijderen"
+
+#: includes/functions/disable-bloat-feature-registry.php:905
+msgid ""
+"Removes the Yoast SEO box from your WordPress dashboard, so it loads faster."
+msgstr ""
+"Verwijdert het blok van Yoast SEO uit je WordPress-dashboard, zodat het "
+"sneller laadt."
+
+#: includes/functions/disable-bloat-feature-registry.php:914
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:210
+msgid "Contact Form 7 JavaScript and CSS"
+msgstr "JavaScript en CSS van Contact Form 7"
+
+#: includes/functions/disable-bloat-feature-registry.php:915
+msgid ""
+"Stops Contact Form 7 loading its files on every page, so pages without a "
+"form are lighter."
+msgstr ""
+"Voorkomt dat Contact Form 7 zijn bestanden op elke pagina laadt, zodat "
+"pagina's zonder formulier lichter zijn."
+
+#: includes/functions/disable-bloat-feature-registry.php:922
+msgid ""
+"The files then have to be added to your contact page by hand, or the form "
+"loses its styling and checks."
+msgstr ""
+"De bestanden moeten dan handmatig aan je contactpagina worden toegevoegd, "
+"anders verliest het formulier zijn opmaak en controles."
+
+#: includes/functions/disable-bloat-feature-registry.php:925
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:232
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:525
+msgid "Hide \"UpdraftPlus\" on admin toolbar"
+msgstr "\"UpdraftPlus\" in de werkbalk verbergen"
+
+#: includes/functions/disable-bloat-feature-registry.php:926
+msgid ""
+"Removes the UpdraftPlus menu from the admin bar, while backups keep running "
+"as usual."
+msgstr ""
+"Verwijdert het menu van UpdraftPlus uit de werkbalk. Back-ups blijven gewoon "
+"draaien."
+
+#: includes/functions/disable-bloat-feature-registry.php:935
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:254
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:545
+msgid "Hide Advanced Custom Fields admin menu"
+msgstr "Beheermenu van Advanced Custom Fields verbergen"
+
+#: includes/functions/disable-bloat-feature-registry.php:936
+msgid ""
+"Hides the Custom Fields menu, so your clients cannot change field settings "
+"your site depends on."
+msgstr ""
+"Verbergt het menu Custom Fields, zodat je klanten geen veldinstellingen "
+"kunnen wijzigen waar je site van afhankelijk is."
+
+#: includes/functions/disable-bloat-feature-registry.php:944
+msgid "Switch it off again when you need to edit your field groups."
+msgstr "Schakel dit weer uit als je je veldgroepen wilt bewerken."
+
+#: includes/functions/disable-bloat-feature-registry.php:947
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:276
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:564
+msgid "Remove WPML Meta Generator Tag"
+msgstr "Meta generator-tag van WPML verwijderen"
+
+#: includes/functions/disable-bloat-feature-registry.php:948
+msgid "Hides the WPML version number from your page source."
+msgstr "Verbergt het versienummer van WPML in je paginabron."
+
+#: includes/functions/disable-bloat-feature-registry.php:957
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:298
+msgid "Disable WP Desk dashboard widget"
+msgstr "Dashboard-widget van WP Desk uitschakelen"
+
+#: includes/functions/disable-bloat-feature-registry.php:958
+msgid ""
+"Removes the \"Grow your business with WP Desk\" advert from your WordPress "
+"dashboard."
+msgstr ""
+"Verwijdert de advertentie \"Grow your business with WP Desk\" uit je "
+"WordPress-dashboard."
+
+#: includes/functions/disable-bloat-feature-registry.php:967
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:320
+msgid "\"Shipping Extensions\" menu entry"
+msgstr "Menu-item \"Shipping Extensions\""
+
+#: includes/functions/disable-bloat-feature-registry.php:968
+msgid ""
+"Removes the \"Shipping Extensions\" advert entry from the WooCommerce menu."
+msgstr ""
+"Verwijdert het reclame-item \"Shipping Extensions\" uit het WooCommerce-menu."
+
+#: includes/functions/disable-bloat-feature-registry.php:979
+#: includes/settings/class-disable-bloat-settings-ai.php:24
+msgid "Block AI crawlers"
+msgstr "AI-crawlers blokkeren"
+
+#: includes/functions/disable-bloat-feature-registry.php:980
+msgid ""
+"Choose which AI companies may read your site. Keep your content out of AI "
+"training and stay visible in AI search."
+msgstr ""
+"Kies welke AI-bedrijven je site mogen lezen. Houd je content buiten AI-"
+"training en blijf zichtbaar in AI-zoekresultaten."
+
+#: includes/functions/disable-bloat-feature-registry.php:988
+#: includes/settings/class-disable-bloat-settings-ai.php:59
+msgid "Refuse blocked crawlers"
+msgstr "Geblokkeerde crawlers weigeren"
+
+#: includes/functions/disable-bloat-feature-registry.php:989
+msgid "Turns away blocked AI crawlers that ignore your robots.txt."
+msgstr "Weigert geblokkeerde AI-crawlers die je robots.txt negeren."
+
+#: includes/functions/disable-bloat-feature-registry.php:998
+msgid ""
+"Gives AI tools a list of your pages, posts and products, and keeps it up to "
+"date."
+msgstr ""
+"Geeft AI-tools een lijst van je pagina's, berichten en producten en houdt "
+"die actueel."
+
+#: includes/functions/disable-bloat-feature-registry.php:1160
+msgid "Which WooCommerce features do you use?"
+msgstr "Welke functies van WooCommerce gebruik je?"
+
+#: includes/functions/disable-bloat-feature-registry.php:1161
+msgid ""
+"Tick everything you use. Anything you leave unticked can be switched off to "
+"make your store faster."
+msgstr ""
+"Vink alles aan wat je gebruikt. Wat je niet aanvinkt, kan worden "
+"uitgeschakeld om je winkel sneller te maken."
+
+#: includes/functions/disable-bloat-feature-registry.php:1168
+msgid "Analytics and reports"
+msgstr "Analyses en rapporten"
+
+#: includes/functions/disable-bloat-feature-registry.php:1169
+msgid "The WooCommerce Analytics menu and the sales charts on the Home screen."
+msgstr ""
+"Het menu Analyses van WooCommerce en de verkoopgrafieken op het startscherm."
+
+#: includes/functions/disable-bloat-feature-registry.php:1173
+msgid "The WooCommerce mobile app"
+msgstr "De mobiele app van WooCommerce"
+
+#: includes/functions/disable-bloat-feature-registry.php:1174
+msgid "You manage orders or check sales on your phone."
+msgstr "Je beheert bestellingen of bekijkt je verkopen op je telefoon."
+
+#: includes/functions/disable-bloat-feature-registry.php:1178
+msgid "WooPayments"
+msgstr "WooPayments"
+
+#: includes/functions/disable-bloat-feature-registry.php:1179
+msgid "You take card payments through WooPayments."
+msgstr "Je ontvangt kaartbetalingen via WooPayments."
+
+#: includes/functions/disable-bloat-feature-registry.php:1183
+msgid "The Marketing menu"
+msgstr "Het menu Marketing"
+
+#: includes/functions/disable-bloat-feature-registry.php:1184
+msgid ""
+"You run campaigns from WooCommerce > Marketing. Coupons work either way."
+msgstr ""
+"Je voert campagnes uit via WooCommerce > Marketing. Kortingsbonnen werken "
+"hoe dan ook."
+
+#: includes/functions/disable-bloat-feature-registry.php:1188
+msgid "WooCommerce Shipping labels"
+msgstr "Verzendlabels van WooCommerce Shipping"
+
+#: includes/functions/disable-bloat-feature-registry.php:1189
+msgid "You buy and print shipping labels from the order screen."
+msgstr "Je koopt en print verzendlabels vanuit het bestelscherm."
+
+#: includes/functions/disable-bloat-feature-registry.php:1193
+msgid "Order origin data"
+msgstr "Herkomstgegevens van bestellingen"
+
+#: includes/functions/disable-bloat-feature-registry.php:1194
+msgid ""
+"You look at where customers came from (the \"Origin\" column on orders)."
+msgstr ""
+"Je bekijkt waar klanten vandaan komen (de kolom \"Herkomst\" bij "
+"bestellingen)."
+
+#: includes/functions/disable-bloat-feature-registry.php:1198
+msgid "WooCommerce blocks in my pages"
+msgstr "WooCommerce-blokken op mijn pagina's"
+
+#: includes/functions/disable-bloat-feature-registry.php:1199
+msgid ""
+"For example a mini cart in the header or a product grid block, outside cart "
+"and checkout."
+msgstr ""
+"Bijvoorbeeld een mini-winkelwagen in de header of een productraster, buiten "
+"de winkelwagen en het afrekenen."
+
+#: includes/functions/disable-bloat-feature-registry.php:1205
+msgid "Who logs in to this site?"
+msgstr "Wie logt er in op deze site?"
+
+#: includes/functions/disable-bloat-feature-registry.php:1206
+msgid "This decides how far to tidy up and rebrand the admin."
+msgstr ""
+"Dit bepaalt hoe ver we het beheerpaneel opruimen en van je eigen branding "
+"voorzien."
+
+#: includes/functions/disable-bloat-feature-registry.php:1212
+msgid "Just me"
+msgstr "Alleen ik"
+
+#: includes/functions/disable-bloat-feature-registry.php:1213
+msgid "I am the only person who uses the admin."
+msgstr "Ik ben de enige die het beheerpaneel gebruikt."
+
+#: includes/functions/disable-bloat-feature-registry.php:1217
+msgid "Me and my team"
+msgstr "Ik en mijn team"
+
+#: includes/functions/disable-bloat-feature-registry.php:1218
+msgid "Staff or editors log in to handle orders or content."
+msgstr ""
+"Medewerkers of redacteuren loggen in om bestellingen of content te verwerken."
+
+#: includes/functions/disable-bloat-feature-registry.php:1222
+msgid "I build this site for a client"
+msgstr "Ik bouw deze site voor een klant"
+
+#: includes/functions/disable-bloat-feature-registry.php:1223
+msgid "Hide WordPress branding and tools the client should not touch."
+msgstr ""
+"Verberg WordPress-branding en tools waar de klant niet aan hoort te komen."
+
+#: includes/functions/disable-bloat-feature-registry.php:1229
+msgid "Which of these does your site use?"
+msgstr "Welke van deze gebruikt je site?"
+
+#: includes/functions/disable-bloat-feature-registry.php:1230
+msgid ""
+"Tick what your visitors or your tools rely on. Unticked features can be "
+"switched off."
+msgstr ""
+"Vink aan waar je bezoekers of je tools op vertrouwen. Functies die je niet "
+"aanvinkt, kunnen worden uitgeschakeld."
+
+#: includes/functions/disable-bloat-feature-registry.php:1236
+msgid "A blog or news section"
+msgstr "Een blog of nieuwsrubriek"
+
+#: includes/functions/disable-bloat-feature-registry.php:1237
+msgid "You publish posts that people may follow by RSS feed."
+msgstr "Je publiceert berichten die mensen via een RSS-feed kunnen volgen."
+
+#: includes/functions/disable-bloat-feature-registry.php:1241
+msgid "Comments or product reviews"
+msgstr "Reacties of productbeoordelingen"
+
+#: includes/functions/disable-bloat-feature-registry.php:1242
+msgid "Visitors can leave comments on posts or reviews on products."
+msgstr "Bezoekers kunnen reageren op berichten of producten beoordelen."
+
+#: includes/functions/disable-bloat-feature-registry.php:1246
+msgid "Widgets in a sidebar or footer"
+msgstr "Widgets in een zijbalk of footer"
+
+#: includes/functions/disable-bloat-feature-registry.php:1247
+msgid "For example product filters, a cart or a search box in a sidebar."
+msgstr ""
+"Bijvoorbeeld productfilters, een winkelwagen of een zoekveld in een zijbalk."
+
+#: includes/functions/disable-bloat-feature-registry.php:1251
+msgid "Embedded posts from other sites"
+msgstr "Ingesloten berichten van andere sites"
+
+#: includes/functions/disable-bloat-feature-registry.php:1252
+msgid ""
+"You paste links to other WordPress sites or social posts to show them in a "
+"page."
+msgstr ""
+"Je plakt links naar andere WordPress-sites of berichten op sociale media om "
+"ze op een pagina te tonen."
+
+#: includes/functions/disable-bloat-feature-registry.php:1256
+msgid "Outside apps that log in to the site"
+msgstr "Externe apps die op de site inloggen"
+
+#: includes/functions/disable-bloat-feature-registry.php:1257
+msgid "For example Jetpack, a blogging app, Zapier or a stock sync service."
+msgstr ""
+"Bijvoorbeeld Jetpack, een blog-app, Zapier of een dienst die je voorraad "
+"synchroniseert."
+
+#: includes/functions/disable-bloat-feature-registry.php:1263
+msgid "How do you edit your pages and posts?"
+msgstr "Hoe bewerk je je pagina's en berichten?"
+
+#: includes/functions/disable-bloat-feature-registry.php:1264
+msgid "Pick the one you use most."
+msgstr "Kies wat je het meest gebruikt."
+
+#: includes/functions/disable-bloat-feature-registry.php:1270
+msgid "The WordPress block editor"
+msgstr "De blok-editor van WordPress"
+
+#: includes/functions/disable-bloat-feature-registry.php:1271
+msgid "You build pages from blocks (also called Gutenberg)."
+msgstr "Je bouwt pagina's op met blokken (ook wel Gutenberg genoemd)."
+
+#: includes/functions/disable-bloat-feature-registry.php:1275
+msgid "The classic editor"
+msgstr "De klassieke editor"
+
+#: includes/functions/disable-bloat-feature-registry.php:1276
+msgid "You write in a single text box with a toolbar, like a word processor."
+msgstr ""
+"Je schrijft in één tekstvak met een werkbalk, zoals in een tekstverwerker."
+
+#: includes/functions/disable-bloat-feature-registry.php:1280
+msgid "A page builder"
+msgstr "Een paginabouwer"
+
+#: includes/functions/disable-bloat-feature-registry.php:1281
+msgid "For example Elementor, Divi, Beaver Builder or Bricks."
+msgstr "Bijvoorbeeld Elementor, Divi, Beaver Builder of Bricks."
+
+#: includes/functions/disable-bloat-feature-registry.php:1287
+msgid "How far should we go?"
+msgstr "Hoe ver moeten we gaan?"
+
+#: includes/functions/disable-bloat-feature-registry.php:1288
+msgid ""
+"You can review every change before it is made, and switch anything back "
+"later."
+msgstr ""
+"Je kunt elke wijziging bekijken voordat die wordt doorgevoerd, en alles "
+"later weer terugzetten."
+
+#: includes/functions/disable-bloat-feature-registry.php:1294
+msgid "Safe"
+msgstr "Veilig"
+
+#: includes/functions/disable-bloat-feature-registry.php:1295
+msgid "Only changes that cannot affect what you or your visitors use."
+msgstr ""
+"Alleen wijzigingen die geen invloed hebben op wat jij of je bezoekers "
+"gebruiken."
+
+#: includes/functions/disable-bloat-feature-registry.php:1299
+msgid "Balanced"
+msgstr "Gebalanceerd"
+
+#: includes/functions/disable-bloat-feature-registry.php:1300
+msgid "Recommended. A clear speed and clean-up gain that suits most sites."
+msgstr ""
+"Aanbevolen. Duidelijk sneller en overzichtelijker, en geschikt voor de "
+"meeste sites."
+
+#: includes/functions/disable-bloat-feature-registry.php:1304
+msgid "Maximum"
+msgstr "Maximaal"
+
+#: includes/functions/disable-bloat-feature-registry.php:1305
+msgid ""
+"Everything that fits your answers, including changes worth checking on your "
+"site afterwards."
+msgstr ""
+"Alles wat bij je antwoorden past, ook wijzigingen die je daarna beter even "
+"op je site kunt controleren."
+
+#. translators: link to plugin configuration screen
+#: includes/functions/disable-bloat-functions_free.php:119
+#, php-format
+msgid ""
+"The WooCommerce Admin module is turned off. The Stripe plugin needs the "
+"WooCommerce Admin module to be on when setting up API keys. To do this, "
+"please temporarily enable the WooCommerce Admin in the <a "
+"href=\"%s\">Disable Bloat plugin settings</a>. You can switch it back off "
+"after configuring Stripe API keys."
+msgstr ""
+"De module WooCommerce beheer is uitgeschakeld. De Stripe-plugin heeft deze "
+"module nodig om API-sleutels in te stellen. Schakel WooCommerce beheer "
+"daarom tijdelijk in via de <a href=\"%s\">instellingen van de Disable Bloat-"
+"plugin</a>. Nadat je de Stripe API-sleutels hebt ingesteld, kun je het weer "
+"uitschakelen."
+
+#: includes/functions/disable-bloat-optin-notice.php:36
+msgid "Want Disable Bloat news by email?"
+msgstr "Wil je nieuws over Disable Bloat per e-mail?"
+
+#: includes/functions/disable-bloat-optin-notice.php:37
+msgid ""
+"You can also share basic site info, which helps us decide what to test. The "
+"next screen shows exactly what is shared, and nothing is sent unless you "
+"allow it there."
+msgstr ""
+"Je kunt ook basisinformatie over je site delen. Dat helpt ons kiezen wat we "
+"testen. Het volgende scherm laat precies zien wat er wordt gedeeld, en er "
+"wordt niets verstuurd zolang je dat daar niet toestaat."
+
+#: includes/functions/disable-bloat-optin-notice.php:41
+msgid "See what is shared"
+msgstr "Bekijk wat er wordt gedeeld"
+
+#: includes/functions/disable-bloat-optin-notice.php:44
+msgid "No thanks"
+msgstr "Nee, bedankt"
+
+#: includes/functions/disable-bloat-optin-notice.php:66
+#: includes/functions/disable-bloat-review-notice.php:73
+#: includes/settings/class-disable-bloat-wizard.php:648
+#: includes/settings/class-disable-bloat-wizard.php:671
+#: includes/settings/class-disable-bloat-wizard.php:713
+msgid "Sorry, you are not allowed to do that."
+msgstr "Sorry, je hebt geen toestemming om dit te doen."
+
+#: includes/functions/disable-bloat-review-notice.php:40
+msgid "Enjoying Disable Bloat?"
+msgstr "Tevreden over Disable Bloat?"
+
+#: includes/functions/disable-bloat-review-notice.php:41
+msgid ""
+"A quick review on WordPress.org helps other site owners find it, and it "
+"really makes our day. Thank you!"
+msgstr ""
+"Een korte review op WordPress.org helpt andere site-eigenaren de plugin te "
+"vinden, en daar maak je ons echt blij mee. Bedankt!"
+
+#: includes/functions/disable-bloat-review-notice.php:45
+msgid "Leave a review"
+msgstr "Review schrijven"
+
+#: includes/functions/disable-bloat-review-notice.php:48
+msgid "Maybe later"
+msgstr "Misschien later"
+
+#: includes/functions/disable-bloat-review-notice.php:51
+msgid "I already did"
+msgstr "Heb ik al gedaan"
+
+#. translators: %d: number of PRO-only options
+#: includes/settings/class-disable-bloat-pro-upsell.php:37
+#, php-format
+msgid "%d extra option for WooCommerce, WordPress and other plugins"
+msgid_plural "%d extra options for WooCommerce, WordPress and other plugins"
+msgstr[0] "%d extra optie voor WooCommerce, WordPress en andere plugins"
+msgstr[1] "%d extra opties voor WooCommerce, WordPress en andere plugins"
+
+#: includes/settings/class-disable-bloat-pro-upsell.php:46
+msgid "Extra options for WooCommerce, WordPress and other plugins"
+msgstr "Extra opties voor WooCommerce, WordPress en andere plugins"
+
+#: includes/settings/class-disable-bloat-pro-upsell.php:49
+msgid "Up to 10 fewer scripts and stylesheets per store page in our tests"
+msgstr "In onze tests tot 10 scripts en stylesheets minder per winkelpagina"
+
+#: includes/settings/class-disable-bloat-pro-upsell.php:50
+msgid "Switch everything on right here on this page, no code needed"
+msgstr "Schakel alles hier op deze pagina in, zonder code"
+
+#: includes/settings/class-disable-bloat-pro-upsell.php:89
+#: includes/settings/class-disable-bloat-settings-performance.php:122
+msgid "Disable Sidebar WordPress Widgets"
+msgstr "WordPress-widgets voor de zijbalk uitschakelen"
+
+#: includes/settings/class-disable-bloat-pro-upsell.php:90
+msgid ""
+"Removes the built-in widgets you never use, so the widget screen is shorter "
+"and WordPress has less to load."
+msgstr ""
+"Verwijdert de ingebouwde widgets die je nooit gebruikt, zodat het "
+"widgetscherm korter is en WordPress minder hoeft te laden."
+
+#: includes/settings/class-disable-bloat-pro-upsell.php:93
+#: includes/settings/class-disable-bloat-settings-admin.php:77
+msgid "Always show notices containing"
+msgstr "Meldingen altijd tonen als ze dit bevatten"
+
+#: includes/settings/class-disable-bloat-pro-upsell.php:94
+msgid ""
+"Lets you choose which notices from other plugins stay visible, so you still "
+"see the important ones."
+msgstr ""
+"Hiermee kies je welke meldingen van andere plugins zichtbaar blijven, zodat "
+"je de belangrijke nog steeds ziet."
+
+#: includes/settings/class-disable-bloat-pro-upsell.php:110
+msgid "PRO option"
+msgstr "PRO-optie"
+
+#: includes/settings/class-disable-bloat-pro-upsell.php:111
+msgid "This option"
+msgstr "Deze optie"
+
+#: includes/settings/class-disable-bloat-pro-upsell.php:112
+msgid ""
+"This option is part of Disable Bloat PRO. Upgrade to switch it on from this "
+"page."
+msgstr ""
+"Deze optie hoort bij Disable Bloat PRO. Upgrade om hem op deze pagina in te "
+"schakelen."
+
+#: includes/settings/class-disable-bloat-pro-upsell.php:113
+msgid "With PRO you get"
+msgstr "Met PRO krijg je"
+
+#: includes/settings/class-disable-bloat-pro-upsell.php:114
+#: includes/settings/class-disable-bloat-pro-upsell.php:156
+msgid "Upgrade to PRO"
+msgstr "Upgraden naar PRO"
+
+#: includes/settings/class-disable-bloat-pro-upsell.php:115
+#: includes/settings/class-disable-bloat-pro-upsell.php:157
+#: includes/settings/class-disable-bloat-wizard.php:479
+#: includes/settings/class-disable-bloat-wizard.php:617
+msgid "(opens in a new tab)"
+msgstr "(opent in een nieuw tabblad)"
+
+#: includes/settings/class-disable-bloat-pro-upsell.php:116
+msgid "Not now"
+msgstr "Niet nu"
+
+#. translators: %s: name of a PRO-only option
+#: includes/settings/class-disable-bloat-pro-upsell.php:118
+#, php-format
+msgid "PRO option: %s. Show what it does"
+msgstr "PRO-optie: %s. Bekijk wat deze doet"
+
+#. translators: %d: number of PRO-only options
+#: includes/settings/class-disable-bloat-pro-upsell.php:135
+#, php-format
+msgid "PRO adds %d more option to clean up and speed up your site"
+msgid_plural "PRO adds %d more options to clean up and speed up your site"
+msgstr[0] ""
+"PRO voegt nog %d optie toe om je site op te ruimen en sneller te maken"
+msgstr[1] ""
+"PRO voegt nog %d opties toe om je site op te ruimen en sneller te maken"
+
+#: includes/settings/class-disable-bloat-pro-upsell.php:144
+msgid "PRO adds more options to clean up and speed up your site"
+msgstr "PRO voegt meer opties toe om je site op te ruimen en sneller te maken"
+
+#: includes/settings/class-disable-bloat-pro-upsell.php:147
+msgid ""
+"Options marked PRO are already on this page. Click one to see what it does "
+"for your store."
+msgstr ""
+"Opties met het label PRO staan al op deze pagina. Klik erop om te zien wat "
+"ze voor je winkel doen."
+
+#: includes/settings/class-disable-bloat-settings-admin.php:22
+#: includes/settings/class-disable-bloat-settings.php:49
+msgid "Admin panel optimization"
+msgstr "Optimalisatie van het beheerpaneel"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:30
+msgid "Clean admin interface"
+msgstr "Overzichtelijke beheeromgeving"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:70
+msgid "Hide admin notices from other plugins and themes"
+msgstr "Beheermeldingen van andere plugins en thema's verbergen"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:71
+msgid ""
+"Removes the banners, nags and promotions that other plugins and your theme "
+"add to the top of admin screens. Notices from WordPress itself (such as "
+"update and error messages), from WooCommerce and from Disable Bloat stay "
+"visible, and so do notices that contain one of the words below."
+msgstr ""
+"Verwijdert de banners, herinneringen en promoties die andere plugins en je "
+"thema bovenaan beheerschermen toevoegen. Meldingen van WordPress zelf (zoals "
+"update- en foutmeldingen), van WooCommerce en van Disable Bloat blijven "
+"zichtbaar, net als meldingen die een van de onderstaande woorden bevatten."
+
+#: includes/settings/class-disable-bloat-settings-admin.php:133
+msgid "WordPress login page"
+msgstr "WordPress-inlogpagina"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:210
+msgid ""
+"By default, the WordPress admin panel is cluttered with preinstalled "
+"elements that may distract you from your work. You can simplify your "
+"WordPress admin panel by hiding or turning them off."
+msgstr ""
+"Standaard staat het WordPress-beheerpaneel vol met vooraf geïnstalleerde "
+"elementen die je kunnen afleiden van je werk. Je kunt je beheerpaneel "
+"vereenvoudigen door ze te verbergen of uit te schakelen."
+
+#: includes/settings/class-disable-bloat-settings-admin.php:217
+msgid ""
+"If you love a simple and flexible interface, use the options below to "
+"maximize your performance while browsing through the WordPress admin panel. "
+"By removing unnecessary elements, you will be 100% focused on your tasks."
+msgstr ""
+"Houd je van een eenvoudige en flexibele interface? Gebruik dan de "
+"onderstaande opties om zo efficiënt mogelijk door het WordPress-beheerpaneel "
+"te werken. Door overbodige elementen te verwijderen, kun je je volledig op "
+"je taken richten."
+
+#: includes/settings/class-disable-bloat-settings-admin.php:227
+msgid ""
+"The next time any user with the Role set as Subscriber, Contributor, Author, "
+"or Editor access the WordPress back-end, they will not be prompted to update "
+"the WordPress core. The notification will continue to display for admin "
+"users."
+msgstr ""
+"Gebruikers met de rol Abonnee, Schrijver, Auteur of Redacteur krijgen "
+"voortaan geen melding meer om WordPress bij te werken wanneer ze de back-end "
+"bezoeken. Beheerders blijven de melding wel zien."
+
+#. translators: %s: default keyword list
+#: includes/settings/class-disable-bloat-settings-admin.php:240
+#, php-format
+msgid ""
+"Comma-separated words. A notice from another plugin stays visible when its "
+"text contains one of them (not case-sensitive, and part of a word counts: "
+"<code>payment</code> also matches \"WooPayments\"), so important messages "
+"such as \"Settings saved\" or a failed payment are not hidden. Default: "
+"<code>%s</code>. Leave empty to hide all notices from other plugins."
+msgstr ""
+"Woorden gescheiden door komma's. Een melding van een andere plugin blijft "
+"zichtbaar als de tekst een van deze woorden bevat (niet hoofdlettergevoelig, "
+"en een deel van een woord telt ook: <code>payment</code> komt ook overeen "
+"met \"WooPayments\"), zodat belangrijke berichten zoals \"Instellingen "
+"opgeslagen\" of een mislukte betaling niet worden verborgen. Standaard: "
+"<code>%s</code>. Laat leeg om alle meldingen van andere plugins te verbergen."
+
+#: includes/settings/class-disable-bloat-settings-admin.php:251
+msgid "Disable WordPress editor Autosave feature"
+msgstr "Automatisch opslaan in de WordPress-editor uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:252
+msgid ""
+"WordPress saves everything you write on the editor after an interval of 60 "
+"seconds. It can use excessive server resources and may cause performance "
+"issues. Enabling this option will turn off the autosave feature."
+msgstr ""
+"WordPress slaat alles wat je in de editor schrijft elke 60 seconden "
+"automatisch op. Dat kan veel serverbronnen kosten en prestatieproblemen "
+"veroorzaken. Met deze optie schakel je automatisch opslaan uit."
+
+#: includes/settings/class-disable-bloat-settings-admin.php:265
+#: includes/settings/class-disable-bloat-settings-main.php:560
+#: includes/settings/class-disable-bloat-settings-performance.php:418
+msgid "Select / Deselect All"
+msgstr "Alles selecteren / deselecteren"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:274
+msgid "Site Health Status"
+msgstr "Status van de sitediagnose"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:279
+msgid "At a Glance"
+msgstr "In een oogopslag"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:286
+msgid "Activity"
+msgstr "Activiteit"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:291
+msgid "Quick Draft"
+msgstr "Snel concept"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:298
+msgid "WordPress Events and News"
+msgstr "WordPress evenementen en nieuws"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:303
+msgid "Welcome panel"
+msgstr "Welkomstpaneel"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:308
+msgid ""
+"WordPress by default comes with a lot of Dashboard widgets installed. They "
+"often are not used at all, but can add backend load and front-end load. "
+"Choose which of the WordPress Dashboard Widgets should be disabled. The "
+"<strong>ones you choose will be disabled</strong>, and the <strong>ones that "
+"had not been selected</strong> will stay <strong>active</strong>."
+msgstr ""
+"WordPress wordt standaard geleverd met veel dashboard-widgets. Die worden "
+"vaak helemaal niet gebruikt, maar kunnen de back-end en front-end wel extra "
+"belasten. Kies welke dashboard-widgets van WordPress je wilt uitschakelen. "
+"De <strong>widgets die je selecteert worden uitgeschakeld</strong>, en de "
+"<strong>widgets die je niet selecteert</strong> blijven <strong>actief</"
+"strong>."
+
+#: includes/settings/class-disable-bloat-settings-admin.php:320
+msgid "Remove the WordPress logo (“W”) from the admin bar"
+msgstr "Het WordPress-logo (“W”) uit de werkbalk verwijderen"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:322
+msgid ""
+"This option will hide the WordPress logo in the upper left corner. The logo "
+"won't be visible in your admin panel and in your site (on the admin bar "
+"visible on the front-end after logging in)."
+msgstr ""
+"Deze optie verbergt het WordPress-logo in de linkerbovenhoek. Het logo is "
+"dan niet meer zichtbaar in je beheerpaneel en op je site (in de werkbalk die "
+"na het inloggen aan de front-end zichtbaar is)."
+
+#: includes/settings/class-disable-bloat-settings-admin.php:333
+msgid "Remove admin footer text"
+msgstr "Voettekst van het beheerpaneel verwijderen"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:335
+msgid ""
+"This option hides the text at the bottom of the WordPress admin: <code>Thank "
+"you for creating with WordPress</code> on the bottom left, and the WordPress "
+"version on the bottom right."
+msgstr ""
+"Deze optie verbergt de tekst onderaan het WordPress-beheer: <code>Thank you "
+"for creating with WordPress</code> linksonder en de WordPress-versie "
+"rechtsonder."
+
+#: includes/settings/class-disable-bloat-settings-admin.php:342
+msgid ""
+"There are situations when you may prefer to hide or change the standard "
+"WordPress branding on the Login Page."
+msgstr ""
+"Soms wil je de standaard WordPress-branding op de inlogpagina liever "
+"verbergen of aanpassen."
+
+#: includes/settings/class-disable-bloat-settings-admin.php:352
+msgid "Hide WordPress logo on the WordPress Login Page"
+msgstr "WordPress-logo verbergen op de WordPress-inlogpagina"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:354
+msgid "Hide standard WordPress Logo from Login Page"
+msgstr "Standaard WordPress-logo verbergen op de inlogpagina"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:365
+msgid "Change the Logo Link on the WordPress Login Page"
+msgstr "Link van het logo op de WordPress-inlogpagina wijzigen"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:367
+msgid ""
+"By default, the WordPress login page displays the WordPress logo which is "
+"linking to WordPress.org site. After activating this option, the logo on the "
+"login page will be linking to your site's homepage."
+msgstr ""
+"Standaard toont de WordPress-inlogpagina het WordPress-logo, dat naar "
+"WordPress.org linkt. Met deze optie linkt het logo op de inlogpagina naar de "
+"homepage van je site."
+
+#: includes/settings/class-disable-bloat-settings-admin.php:378
+msgid "Change the Logo title parameter on the WordPress Login Page"
+msgstr "Title-attribuut van het logo op de WordPress-inlogpagina wijzigen"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:380
+msgid ""
+"By default, the WordPress Logo displayed on the WordPress Login Page has a "
+"title parameter that says <code>Powered by WordPress</code>. After "
+"activating this option, it will match your Site Name."
+msgstr ""
+"Standaard heeft het WordPress-logo op de inlogpagina een title-attribuut met "
+"de tekst <code>Powered by WordPress</code>. Met deze optie wordt dit de naam "
+"van je site."
+
+#: includes/settings/class-disable-bloat-settings-admin.php:393
+msgid ""
+"This option will disable the language selector which allows users to switch "
+"languages from a dropdown on the login screen if more than one language is "
+"enabled on your WordPress installation."
+msgstr ""
+"Deze optie schakelt de taalkeuze uit waarmee gebruikers via een "
+"vervolgkeuzelijst op het inlogscherm van taal kunnen wisselen, als er meer "
+"dan één taal is ingeschakeld in je WordPress-installatie."
+
+#: includes/settings/class-disable-bloat-settings-ai.php:16
+#: includes/settings/class-disable-bloat-settings.php:54
+msgid "AI crawlers"
+msgstr "AI-crawlers"
+
+#: includes/settings/class-disable-bloat-settings-ai.php:30
+msgid "AI training"
+msgstr "AI-training"
+
+#: includes/settings/class-disable-bloat-settings-ai.php:31
+msgid ""
+"Collect your content to train AI models. Blocking Google-Extended does not "
+"affect Google Search."
+msgstr ""
+"Verzamelen je content om AI-modellen te trainen. Google-Extended blokkeren "
+"heeft geen invloed op Google Zoeken."
+
+#: includes/settings/class-disable-bloat-settings-ai.php:34
+msgid "AI search"
+msgstr "AI-zoeken"
+
+#: includes/settings/class-disable-bloat-settings-ai.php:35
+msgid ""
+"Let AI search tools find your pages and link to them. Block these and you "
+"may disappear from their answers."
+msgstr ""
+"Hiermee vinden AI-zoektools je pagina's en linken ze ernaar. Blokkeer je ze, "
+"dan kun je uit hun antwoorden verdwijnen."
+
+#: includes/settings/class-disable-bloat-settings-ai.php:38
+msgid "Visits for a user"
+msgstr "Bezoeken namens een gebruiker"
+
+#: includes/settings/class-disable-bloat-settings-ai.php:39
+msgid ""
+"Open a page when someone asks an AI assistant about it. Most of these ignore "
+"robots.txt."
+msgstr ""
+"Openen een pagina als iemand er een AI-assistent naar vraagt. De meeste "
+"negeren robots.txt."
+
+#: includes/settings/class-disable-bloat-settings-ai.php:58
+msgid "Crawlers that ignore robots.txt"
+msgstr "Crawlers die robots.txt negeren"
+
+#: includes/settings/class-disable-bloat-settings-ai.php:60
+msgid ""
+"Blocked crawlers get a \"403 Forbidden\" answer instead of your page. A page "
+"cache or CDN can still hand them a stored copy."
+msgstr ""
+"Geblokkeerde crawlers krijgen \"403 Forbidden\" in plaats van je pagina. Een "
+"paginacache of CDN kan ze nog wel een opgeslagen kopie geven."
+
+#: includes/settings/class-disable-bloat-settings-ai.php:72
+msgid "Create an llms.txt"
+msgstr "Een llms.txt maken"
+
+#: includes/settings/class-disable-bloat-settings-ai.php:73
+msgid ""
+"Updates by itself when you publish. Private, password-protected and noindex "
+"content is left out."
+msgstr ""
+"Werkt zichzelf bij als je publiceert. Privé-, met wachtwoord beveiligde en "
+"noindex-content wordt weggelaten."
+
+#: includes/settings/class-disable-bloat-settings-ai.php:79
+msgid "Introduction"
+msgstr "Introductie"
+
+#: includes/settings/class-disable-bloat-settings-ai.php:88
+msgid "Content to list"
+msgstr "Content in de lijst"
+
+#: includes/settings/class-disable-bloat-settings-ai.php:110
+msgid ""
+"Choose which AI companies may read your site, and give AI tools a short "
+"guide to your best pages."
+msgstr ""
+"Kies welke AI-bedrijven je site mogen lezen en geef AI-tools een korte gids "
+"naar je beste pagina's."
+
+#: includes/settings/class-disable-bloat-settings-ai.php:117
+msgid ""
+"Tick a crawler to block it through your robots.txt. Google, Bing and other "
+"search engines are never blocked."
+msgstr ""
+"Vink een crawler aan om hem via je robots.txt te blokkeren. Google, Bing en "
+"andere zoekmachines worden nooit geblokkeerd."
+
+#: includes/settings/class-disable-bloat-settings-ai.php:125
+msgid "Block AI training only"
+msgstr "Alleen AI-training blokkeren"
+
+#: includes/settings/class-disable-bloat-settings-ai.php:126
+msgid "Block all"
+msgstr "Alles blokkeren"
+
+#: includes/settings/class-disable-bloat-settings-ai.php:127
+msgid "Allow all"
+msgstr "Alles toestaan"
+
+#: includes/settings/class-disable-bloat-settings-ai.php:135
+msgid ""
+"A plain text list of your pages that AI tools can read. Not every AI tool "
+"uses it yet."
+msgstr ""
+"Een lijst van je pagina's in platte tekst die AI-tools kunnen lezen. Nog "
+"niet elke AI-tool gebruikt die."
+
+#: includes/settings/class-disable-bloat-settings-ai.php:164
+msgid "One or two sentences about what you do. Empty: your site tagline."
+msgstr "Een of twee zinnen over wat je doet. Leeg: de ondertitel van je site."
+
+#: includes/settings/class-disable-bloat-settings-ai.php:180
+msgid ""
+"Up to 200 items per type. Cart, checkout and account pages are left out."
+msgstr ""
+"Maximaal 200 items per type. Winkelwagen-, afreken- en accountpagina's "
+"worden weggelaten."
+
+#: includes/settings/class-disable-bloat-settings-block.php:22
+#: includes/settings/class-disable-bloat-settings.php:52
+msgid "Block Editor"
+msgstr "Blok-editor"
+
+#: includes/settings/class-disable-bloat-settings-block.php:52
+msgid "Disable Gutenberg features"
+msgstr "Gutenberg-functies uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-block.php:156
+msgid ""
+"Using Block Editor can significantly slow down your page during editing "
+"posts and while browsing through your site. You can decide to either turn "
+"Gutenberg (WordPress built-in Block Editor) off completely or keep it on and "
+"only disable unnecessary features.<hr>"
+msgstr ""
+"De blok-editor kan je pagina flink vertragen tijdens het bewerken van "
+"berichten en bij het browsen door je site. Je kunt Gutenberg (de ingebouwde "
+"blok-editor van WordPress) volledig uitschakelen, of hem aan laten en alleen "
+"overbodige functies uitschakelen.<hr>"
+
+#: includes/settings/class-disable-bloat-settings-block.php:162
+msgid ""
+"By enabling this option, you will turn off Gutenberg Block Editor for all "
+"supported post types (including pages). All Gutenberg action and filter "
+"hooks will be deactivated, and Gutenberg frontend scripts won’t load on your "
+"site too."
+msgstr ""
+"Met deze optie schakel je de Gutenberg blok-editor uit voor alle "
+"ondersteunde berichttypes (inclusief pagina's). Alle action- en filterhooks "
+"van Gutenberg worden gedeactiveerd en de front-end scripts van Gutenberg "
+"worden ook niet meer op je site geladen."
+
+#: includes/settings/class-disable-bloat-settings-block.php:172
+msgid ""
+"By enabling this option, you will turn off Gutenberg Block Editor for all "
+"supported post types (including pages). All Gutenberg action and filter "
+"hooks will be deactivated, and Gutenberg frontend scripts won't load on your "
+"site too."
+msgstr ""
+"Met deze optie schakel je de Gutenberg blok-editor uit voor alle "
+"ondersteunde berichttypes (inclusief pagina's). Alle action- en filterhooks "
+"van Gutenberg worden gedeactiveerd en de front-end scripts van Gutenberg "
+"worden ook niet meer op je site geladen."
+
+#: includes/settings/class-disable-bloat-settings-block.php:179
+msgid ""
+"If you decide to keep Gutenberg on, you can at least maximize your "
+"experience by tweaking its features to match your needs."
+msgstr ""
+"Wil je Gutenberg aan laten? Dan kun je de functies in elk geval afstemmen op "
+"je eigen wensen."
+
+#: includes/settings/class-disable-bloat-settings-block.php:189
+msgid ""
+"Check this option to disable the new widget block editor page. By doing so, "
+"you'll restore the familiar \"classic\" WordPress widgets screen and "
+"deactivate the block editor's widget management functionality. This allows "
+"you to continue managing widgets in the traditional way, providing a more "
+"familiar and comfortable experience for users used to the classic widget "
+"interface."
+msgstr ""
+"Vink deze optie aan om de nieuwe blok-editor voor widgets uit te schakelen. "
+"Daarmee herstel je het vertrouwde \"klassieke\" widgetscherm van WordPress "
+"en schakel je het widgetbeheer van de blok-editor uit. Zo kun je widgets op "
+"de traditionele manier blijven beheren, wat vertrouwder en prettiger werkt "
+"voor gebruikers die gewend zijn aan de klassieke widgetinterface."
+
+#: includes/settings/class-disable-bloat-settings-block.php:200
+msgid "Auto-close Welcome Guide"
+msgstr "Welkomstgids automatisch sluiten"
+
+#: includes/settings/class-disable-bloat-settings-block.php:202
+msgid ""
+"Turn off the annoying pop-up Welcome Guide Modal. Users will still be able "
+"to open it manually via the context menu."
+msgstr ""
+"Schakel de irritante pop-up met de welkomstgids uit. Gebruikers kunnen de "
+"gids nog steeds handmatig openen via het contextmenu."
+
+#: includes/settings/class-disable-bloat-settings-block.php:213
+msgid "Disable WordPress Block Directory"
+msgstr "WordPress blokkenmap uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-block.php:215
+msgid ""
+"As Blocks are in fact plugins, it's a potential security threat to use Block "
+"Directory. New Blocks are added to the Directory automatically, without "
+"human review."
+msgstr ""
+"Blokken zijn in feite plugins, dus het gebruik van de blokkenmap is een "
+"potentieel beveiligingsrisico. Nieuwe blokken worden automatisch aan de map "
+"toegevoegd, zonder handmatige controle."
+
+#: includes/settings/class-disable-bloat-settings-block.php:228
+msgid ""
+"Patterns is a feature in the Block editor that lets you save and reuse "
+"patterns of many blocks. It is similar to reusable blocks, but they are not "
+"global by default."
+msgstr ""
+"Patronen is een functie in de blok-editor waarmee je combinaties van "
+"meerdere blokken kunt opslaan en hergebruiken. Het lijkt op herbruikbare "
+"blokken, maar patronen zijn standaard niet globaal."
+
+#: includes/settings/class-disable-bloat-settings-block.php:241
+msgid "Users will still be able to enter it manually via the context menu."
+msgstr ""
+"Gebruikers kunnen deze modus nog steeds handmatig inschakelen via het "
+"contextmenu."
+
+#: includes/settings/class-disable-bloat-settings-block.php:254
+msgid ""
+"The Template Editor allows users to edit their theme's templates from within "
+"the Block Editor. Only applies to classic themes: block themes need the "
+"Template Editor to display your site, so this setting is ignored when a "
+"block theme is active."
+msgstr ""
+"Met de sjablooneditor kunnen gebruikers de sjablonen van hun thema bewerken "
+"in de blok-editor. Geldt alleen voor klassieke thema's: blokthema's hebben "
+"de sjablooneditor nodig om je site weer te geven, dus deze instelling wordt "
+"genegeerd als er een blokthema actief is."
+
+#: includes/settings/class-disable-bloat-settings-main.php:21
+msgid "Disable WooCommerce Bloat"
+msgstr "Disable WooCommerce Bloat"
+
+#: includes/settings/class-disable-bloat-settings-main.php:51
+msgid "Disable WooCommerce Admin features"
+msgstr "Functies van WooCommerce beheer uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-main.php:82
+msgid "WooCommerce promotions"
+msgstr "WooCommerce-promoties"
+
+#: includes/settings/class-disable-bloat-settings-main.php:177
+msgid "Remove the top-level \"Payments\" menu item"
+msgstr "Het menu-item \"Betalingen\" op het hoogste niveau verwijderen"
+
+#: includes/settings/class-disable-bloat-settings-main.php:178
+msgid ""
+"Recent WooCommerce versions add a \"Payments\" item to the main admin menu "
+"that promotes WooPayments, sometimes with a notification badge. It only "
+"links to WooCommerce > Settings > Payments, which stays available. When "
+"WooPayments is set up, its own Payments menu is kept."
+msgstr ""
+"Recente WooCommerce-versies voegen een item \"Betalingen\" toe aan het "
+"hoofdmenu van het beheer dat WooPayments promoot, soms met een "
+"meldingsbadge. Het linkt alleen naar WooCommerce > Instellingen > "
+"Betalingen, en die pagina blijft beschikbaar. Als WooPayments is ingesteld, "
+"blijft het eigen Betalingen-menu daarvan behouden."
+
+#: includes/settings/class-disable-bloat-settings-main.php:184
+msgid "WooCommerce emails"
+msgstr "WooCommerce-e-mails"
+
+#: includes/settings/class-disable-bloat-settings-main.php:220
+msgid "WooCommerce back-end scripts"
+msgstr "WooCommerce-scripts in de back-end"
+
+#: includes/settings/class-disable-bloat-settings-main.php:301
+msgid "Disable WooCommerce usage tracking and remote logging"
+msgstr ""
+"Verzamelen van gebruiksgegevens en externe logging door WooCommerce "
+"uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-main.php:302
+msgid ""
+"Stops WooCommerce from sending usage data, admin click tracking (Tracks), "
+"the weekly tracker report and error logs to WooCommerce.com. Fewer remote "
+"requests from your admin, and nothing is lost for your store."
+msgstr ""
+"Voorkomt dat WooCommerce gebruiksgegevens, klikgedrag in het beheer "
+"(Tracks), het wekelijkse trackerrapport en foutlogs naar WooCommerce.com "
+"stuurt. Minder externe verzoeken vanuit je beheer, en je winkel mist er "
+"niets door."
+
+#: includes/settings/class-disable-bloat-settings-main.php:311
+msgid "Hide the \"Live\" / \"Coming soon\" badge in the admin bar"
+msgstr ""
+"De badge \"Live\" / \"Binnenkort beschikbaar\" in de werkbalk verbergen"
+
+#: includes/settings/class-disable-bloat-settings-main.php:312
+msgid ""
+"Removes the store visibility badge WooCommerce adds next to your site name "
+"in the admin bar. Coming soon mode itself is not affected and can still be "
+"set in WooCommerce > Settings > Site visibility."
+msgstr ""
+"Verwijdert de zichtbaarheidsbadge die WooCommerce naast je sitenaam in de "
+"werkbalk toont. De modus \"Binnenkort beschikbaar\" zelf verandert niet en "
+"kun je nog steeds instellen via WooCommerce > Instellingen > Zichtbaarheid "
+"van site."
+
+#: includes/settings/class-disable-bloat-settings-main.php:321
+msgid "Remove the \"Shipping Label\" promo box from the order edit screen"
+msgstr ""
+"De promobox \"Verzendlabel\" verwijderen uit het scherm voor het bewerken "
+"van bestellingen"
+
+#: includes/settings/class-disable-bloat-settings-main.php:322
+msgid ""
+"Removes the box promoting WooCommerce Shipping on the order edit screen. "
+"Keep it if you print labels with WooCommerce Shipping."
+msgstr ""
+"Verwijdert de box die WooCommerce Shipping promoot op het scherm voor het "
+"bewerken van bestellingen. Laat deze staan als je labels print met "
+"WooCommerce Shipping."
+
+#: includes/settings/class-disable-bloat-settings-main.php:328
+msgid "Your Store's Front-end"
+msgstr "Front-end van je winkel"
+
+#: includes/settings/class-disable-bloat-settings-main.php:409
+msgid "Disable Order Attribution tracking"
+msgstr "Tracking van de herkomst van bestellingen uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-main.php:410
+msgid ""
+"WooCommerce loads two tracking scripts (sourcebuster.js and order-"
+"attribution.js) on every page of your site and sets sbjs_* cookies to record "
+"where each customer came from. Disabling it removes both scripts and the "
+"cookies. You lose the \"Origin\" column on orders, so keep it if you rely on "
+"that data."
+msgstr ""
+"WooCommerce laadt op elke pagina van je site twee trackingscripts "
+"(sourcebuster.js en order-attribution.js) en plaatst sbjs_*-cookies om bij "
+"te houden waar elke klant vandaan komt. Als je dit uitschakelt, verdwijnen "
+"beide scripts en de cookies. Je verliest dan de kolom \"Herkomst\" bij "
+"bestellingen, dus laat het aan als je die gegevens gebruikt."
+
+#: includes/settings/class-disable-bloat-settings-main.php:420
+msgid "Stop WooCommerce adding blocks to your block theme"
+msgstr "Voorkomen dat WooCommerce blokken aan je blokthema toevoegt"
+
+#: includes/settings/class-disable-bloat-settings-main.php:421
+msgid ""
+"On block themes, WooCommerce automatically inserts the Mini-Cart and "
+"Customer account blocks into your header (and Product details into product "
+"templates), together with their scripts. Enable this if you placed these "
+"blocks yourself or do not want them. Classic themes are not affected."
+msgstr ""
+"Bij blokthema's voegt WooCommerce automatisch de blokken Mini-winkelwagen en "
+"Klantaccount toe aan je header (en Productdetails aan productsjablonen), "
+"samen met de bijbehorende scripts. Schakel dit in als je deze blokken zelf "
+"hebt geplaatst of ze niet wilt gebruiken. Klassieke thema's worden niet "
+"beïnvloed."
+
+#: includes/settings/class-disable-bloat-settings-main.php:440
+msgid ""
+"Using options from this tab, you will be able to turn off general "
+"WooCommerce functionalities which are not required to run your store. These "
+"features cannot be disabled using standard WooCommerce configuration options."
+msgstr ""
+"Met de opties op dit tabblad kun je algemene WooCommerce-functies "
+"uitschakelen die niet nodig zijn om je winkel te laten draaien. Deze "
+"functies kun je niet uitschakelen via de standaardinstellingen van "
+"WooCommerce."
+
+#: includes/settings/class-disable-bloat-settings-main.php:447
+msgid ""
+"WooCommerce Admin is a built-in feature in WooCommerce. It is a javascript-"
+"driven dashboard. WooCommerce Admin's features continue to become "
+"increasingly blended into the merchant experience in WooCommerce. It can "
+"cause performance issues and slow down your website. Disabling the feature "
+"can help speed up your website and improve the user experience for your "
+"customers. Using the options below, you can effectively disable WooCommerce "
+"Admin, Analytics, Home screen and other features that are making your admin "
+"panel slower."
+msgstr ""
+"WooCommerce beheer is een ingebouwde functie van WooCommerce: een dashboard "
+"dat volledig op JavaScript draait. De functies van WooCommerce beheer raken "
+"steeds meer verweven met de ervaring van winkeliers in WooCommerce. Het kan "
+"prestatieproblemen veroorzaken en je website vertragen. Door de functie uit "
+"te schakelen, kun je je website sneller maken en de gebruikerservaring voor "
+"je klanten verbeteren. Met de onderstaande opties kun je WooCommerce beheer, "
+"Analyses, het startscherm en andere functies die je beheerpaneel vertragen "
+"effectief uitschakelen."
+
+#: includes/settings/class-disable-bloat-settings-main.php:457
+msgid "Disable WooCommerce Admin completely"
+msgstr "WooCommerce beheer volledig uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-main.php:458
+msgid "Choose which WooCommerce Admin features to disable"
+msgstr "Kiezen welke functies van WooCommerce beheer je wilt uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-main.php:459
+msgid "Keep WooCommerce Admin enabled (do nothing)"
+msgstr "WooCommerce beheer ingeschakeld laten (niets doen)"
+
+#: includes/settings/class-disable-bloat-settings-main.php:462
+msgid ""
+"You can either completely disable the whole WooCommerce Admin (Analytics "
+"menu, Notification bar, Home screen and more) or choose to keep it enabled, "
+"but disable its particular features. If you choose the third option, no "
+"changes will be applied."
+msgstr ""
+"Je kunt WooCommerce beheer in zijn geheel uitschakelen (menu Analyses, "
+"meldingsbalk, startscherm en meer) of het ingeschakeld laten en alleen "
+"bepaalde functies uitschakelen. Kies je de derde optie, dan wordt er niets "
+"gewijzigd."
+
+#: includes/settings/class-disable-bloat-settings-main.php:470
+msgid "Activity panels"
+msgstr "Activiteitenpanelen"
+
+#: includes/settings/class-disable-bloat-settings-main.php:471
+msgid "Analytics"
+msgstr "Analyses"
+
+#: includes/settings/class-disable-bloat-settings-main.php:472
+msgid "Analytics scheduled import"
+msgstr "Geplande import voor analyses"
+
+#: includes/settings/class-disable-bloat-settings-main.php:473
+msgid "Coming soon newsletter template"
+msgstr "Nieuwsbriefsjabloon voor \"Binnenkort beschikbaar\""
+
+#: includes/settings/class-disable-bloat-settings-main.php:474
+msgid "Core profiler (setup wizard)"
+msgstr "Core profiler (installatiewizard)"
+
+#: includes/settings/class-disable-bloat-settings-main.php:475
+msgid "Coupons"
+msgstr "Kortingsbonnen"
+
+#: includes/settings/class-disable-bloat-settings-main.php:476
+msgid "Customer Effort Score"
+msgstr "Customer Effort Score"
+
+#: includes/settings/class-disable-bloat-settings-main.php:477
+msgid "Customize your store"
+msgstr "Je winkel aanpassen"
+
+#: includes/settings/class-disable-bloat-settings-main.php:478
+msgid "Experimental blocks"
+msgstr "Experimentele blokken"
+
+#: includes/settings/class-disable-bloat-settings-main.php:479
+msgid "Use new sample products CSV file"
+msgstr "Nieuw CSV-bestand met voorbeeldproducten gebruiken"
+
+#: includes/settings/class-disable-bloat-settings-main.php:480
+msgid "Interactivity API mini cart"
+msgstr "Mini-winkelwagen met Interactivity API"
+
+#: includes/settings/class-disable-bloat-settings-main.php:481
+msgid "Homescreen"
+msgstr "Startscherm"
+
+#: includes/settings/class-disable-bloat-settings-main.php:482
+msgid "Import sample products"
+msgstr "Voorbeeldproducten importeren"
+
+#: includes/settings/class-disable-bloat-settings-main.php:483
+msgid "Launch your store"
+msgstr "Je winkel lanceren"
+
+#: includes/settings/class-disable-bloat-settings-main.php:484
+msgid "Marketing"
+msgstr "Marketing"
+
+#: includes/settings/class-disable-bloat-settings-main.php:485
+msgid "Minified JS"
+msgstr "Geminimaliseerde JS"
+
+#: includes/settings/class-disable-bloat-settings-main.php:486
+msgid "Mobile App Banner"
+msgstr "Banner voor de mobiele app"
+
+#: includes/settings/class-disable-bloat-settings-main.php:487
+msgid "Multichannel Marketing"
+msgstr "Multichannel marketing"
+
+#: includes/settings/class-disable-bloat-settings-main.php:488
+msgid "Navigation"
+msgstr "Navigatie"
+
+#: includes/settings/class-disable-bloat-settings-main.php:489
+msgid "New product editor"
+msgstr "Nieuwe producteditor"
+
+#: includes/settings/class-disable-bloat-settings-main.php:490
+msgid "Onboarding"
+msgstr "Onboarding"
+
+#: includes/settings/class-disable-bloat-settings-main.php:491
+msgid "Onboarding tasks"
+msgstr "Onboardingtaken"
+
+#: includes/settings/class-disable-bloat-settings-main.php:492
+msgid "Order details redesign"
+msgstr "Nieuw ontwerp van bestelgegevens"
+
+#: includes/settings/class-disable-bloat-settings-main.php:493
+msgid "Pattern toolkit full composability"
+msgstr "Pattern toolkit: volledige samenstelbaarheid"
+
+#: includes/settings/class-disable-bloat-settings-main.php:494
+msgid "Payment gateway suggestions"
+msgstr "Suggesties voor betaalmethoden"
+
+#: includes/settings/class-disable-bloat-settings-main.php:495
+msgid "Printful"
+msgstr "Printful"
+
+#: includes/settings/class-disable-bloat-settings-main.php:496
+msgid "New product editor (block-based)"
+msgstr "Nieuwe producteditor (op basis van blokken)"
+
+#: includes/settings/class-disable-bloat-settings-main.php:497
+msgid "Product custom fields"
+msgstr "Aangepaste productvelden"
+
+#: includes/settings/class-disable-bloat-settings-main.php:498
+msgid "Product data views"
+msgstr "Weergaven van productgegevens"
+
+#: includes/settings/class-disable-bloat-settings-main.php:499
+msgid "Product variation management"
+msgstr "Beheer van productvariaties"
+
+#: includes/settings/class-disable-bloat-settings-main.php:500
+msgid "Product variations classic redesign"
+msgstr "Nieuw klassiek ontwerp voor productvariaties"
+
+#: includes/settings/class-disable-bloat-settings-main.php:501
+msgid "Products catalog API"
+msgstr "Productcatalogus-API"
+
+#: includes/settings/class-disable-bloat-settings-main.php:502
+msgid "Remote free extensions"
+msgstr "Externe gratis extensies"
+
+#: includes/settings/class-disable-bloat-settings-main.php:503
+msgid "Remote inbox notifications"
+msgstr "Externe inboxmeldingen"
+
+#: includes/settings/class-disable-bloat-settings-main.php:504
+msgid "REST API v4"
+msgstr "REST API v4"
+
+#: includes/settings/class-disable-bloat-settings-main.php:505
+msgid "Settings"
+msgstr "Instellingen"
+
+#: includes/settings/class-disable-bloat-settings-main.php:506
+msgid "New settings UI"
+msgstr "Nieuwe instellingeninterface"
+
+#: includes/settings/class-disable-bloat-settings-main.php:507
+msgid "Shipping label banner"
+msgstr "Banner voor verzendlabels"
+
+#: includes/settings/class-disable-bloat-settings-main.php:508
+msgid "Shipping setting tour"
+msgstr "Rondleiding verzendinstellingen"
+
+#: includes/settings/class-disable-bloat-settings-main.php:509
+msgid "Shipping smart defaults"
+msgstr "Slimme standaardinstellingen voor verzending"
+
+#: includes/settings/class-disable-bloat-settings-main.php:510
+msgid "Store alerts"
+msgstr "Winkelmeldingen"
+
+#: includes/settings/class-disable-bloat-settings-main.php:511
+msgid "Subscriptions"
+msgstr "Abonnementen"
+
+#: includes/settings/class-disable-bloat-settings-main.php:512
+msgid "Transient notices"
+msgstr "Tijdelijke meldingen"
+
+#: includes/settings/class-disable-bloat-settings-main.php:513
+msgid "Use WP Horizon"
+msgstr "WP Horizon gebruiken"
+
+#: includes/settings/class-disable-bloat-settings-main.php:514
+msgid "WooCommerce Payments promotion"
+msgstr "Promotie van WooCommerce Payments"
+
+#: includes/settings/class-disable-bloat-settings-main.php:515
+msgid "WooCommerce Payments welcome page"
+msgstr "Welkomstpagina van WooCommerce Payments"
+
+#: includes/settings/class-disable-bloat-settings-main.php:516
+msgid "Woo mobile welcome"
+msgstr "Welkomstscherm Woo mobiel"
+
+#: includes/settings/class-disable-bloat-settings-main.php:584
+msgid ""
+"Choose which of the WooCommerce Admin features should be disabled. The ones "
+"you choose will be <strong>disabled</strong>, and the ones that had not been "
+"selected will stay <strong>active</strong>.<br />This list comes from "
+"WooCommerce itself. Since WooCommerce 11, WooCommerce only lets plugins "
+"switch off a few of its admin features this way (often just Store alerts), "
+"so the list may be short. WooCommerce Analytics can be turned off under "
+"WooCommerce > Settings > Advanced > Features, and the Marketing hub with the "
+"Marketing Hub option below."
+msgstr ""
+"Kies welke functies van WooCommerce beheer je wilt uitschakelen. De functies "
+"die je selecteert worden <strong>uitgeschakeld</strong>, en de functies die "
+"je niet selecteert blijven <strong>actief</strong>.<br />Deze lijst komt van "
+"WooCommerce zelf. Sinds WooCommerce 11 laat WooCommerce plugins nog maar een "
+"paar beheerfuncties op deze manier uitschakelen (vaak alleen "
+"Winkelmeldingen), dus de lijst kan kort zijn. WooCommerce Analyses kun je "
+"uitschakelen via WooCommerce > Instellingen > Geavanceerd > Functies, en de "
+"Marketing hub met de optie Marketing hub hieronder."
+
+#: includes/settings/class-disable-bloat-settings-main.php:595
+msgid "Disable Marketing"
+msgstr "Marketing uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-main.php:596
+msgid ""
+"This option will completely disable WooCommerce Marketing Hub. Coupon menu "
+"entry will stay accessible the old way (WooCommerce -> Coupons)."
+msgstr ""
+"Met deze optie wordt WooCommerce Marketing Hub volledig uitgeschakeld. Het "
+"couponmenu blijft toegankelijk op de oude manier (WooCommerce -> Coupons)."
+
+#: includes/settings/class-disable-bloat-settings-main.php:603
+msgid ""
+"WooCommerce is constantly trying to promote and advertise add-ons by adding "
+"nags to your admin panel. Now you can turn off or hide them."
+msgstr ""
+"WooCommerce probeert voortdurend add-ons te promoten en aan te prijzen met "
+"opdringerige meldingen in je beheerpaneel. Nu kun je die uitschakelen of "
+"verbergen."
+
+#: includes/settings/class-disable-bloat-settings-main.php:612
+msgid "Disable WooCommerce.com notice"
+msgstr "WooCommerce.com bericht uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-main.php:613
+msgid ""
+"Disables notice from WooCommerce.com plugins: <code>Connect your store to "
+"WooCommerce.com to receive extensions updates and support</code>."
+msgstr ""
+"Schakelt kennisgeving van WooCommerce.com plugins uit: <code>Verbind je "
+"winkel met WooCommerce.com om extensie-updates en ondersteuning te "
+"ontvangen</code>."
+
+#: includes/settings/class-disable-bloat-settings-main.php:623
+msgid "Disable WooCommerce Marketplace Suggestions"
+msgstr "Suggesties voor WooCommerce Marketplace uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-main.php:624
+msgid ""
+"This option will disable Marketplace Suggestions and promotions. Suggestions "
+"are visible on the product edit page and on the Orders pages. It also turns "
+"off the \"Show suggestions\" setting in WooCommerce > Settings > Advanced > "
+"WooCommerce.com, which stops payment, shipping and extension recommendations "
+"and remote inbox notes from being fetched."
+msgstr ""
+"Deze optie schakelt marktplaatsaanbevelingen en promoties uit. Aanbevelingen "
+"zijn zichtbaar op de pagina voor het bewerken van producten en op de "
+"bestellingspagina's. Ook wordt de instelling \"Suggesties tonen\" in "
+"WooCommerce > Instellingen > Geavanceerd > WooCommerce.com uitgeschakeld, "
+"waardoor aanbevelingen voor betalingen, verzending en extensies en externe "
+"inboxberichten niet meer worden opgehaald."
+
+#: includes/settings/class-disable-bloat-settings-main.php:634
+msgid "Disable Extensions & My Subscriptions submenus"
+msgstr "Submenu's Extensies & mijn abonnementen uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-main.php:635
+msgid ""
+"Hide Extensions & My Subscriptions submenus in the WooCommerce menu in your "
+"admin panel menu. <strong>Reload the page after saving changes to see the "
+"results.</strong>"
+msgstr ""
+"Verberg de submenu's Extensies en Mijn abonnementen in het WooCommerce menu "
+"in je beheerderspaneelmenu. <strong>Laad de pagina opnieuw na het opslaan "
+"van wijzigingen om de resultaten te zien.</strong>"
+
+#: includes/settings/class-disable-bloat-settings-main.php:645
+msgid "Disable Recommended shipping solutions metabox"
+msgstr "Metabox met aanbevolen verzendoplossingen uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-main.php:646
+msgid ""
+"Recommended shipping solutions metabox is appearing on Shipping "
+"configurations pages in WooCommerce and is primarily used for advertisement."
+msgstr ""
+"De metabox met aanbevolen verzendoplossingen verschijnt op de pagina's voor "
+"verzendinstellingen in WooCommerce en dient vooral als advertentie."
+
+#: includes/settings/class-disable-bloat-settings-main.php:656
+msgid "Disable Recommended payments solutions metabox"
+msgstr "Metabox met aanbevolen betaaloplossingen uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-main.php:657
+msgid ""
+"Recommended payments solutions metabox is appearing on Payments "
+"configurations pages in WooCommerce and is primarily used for advertisement."
+msgstr ""
+"De metabox met aanbevolen betaaloplossingen verschijnt op de pagina's voor "
+"betaalinstellingen in WooCommerce en dient vooral als advertentie."
+
+#: includes/settings/class-disable-bloat-settings-main.php:667
+msgid ""
+"Hide Discover other payment providers link on the Payments Settings screen\n"
+msgstr ""
+"Link \"Ontdek andere betaalproviders\" verbergen op het scherm met "
+"betaalinstellingen\n"
+
+#: includes/settings/class-disable-bloat-settings-main.php:669
+msgid ""
+"<i>Discover other payment providers</i> link is displayed below your payment "
+"gateways and directs the user to the external marketplace with paid "
+"extensions."
+msgstr ""
+"De link <i>Ontdek andere betaalproviders</i> staat onder je betaalmethoden "
+"en stuurt de gebruiker naar de externe marketplace met betaalde extensies."
+
+#: includes/settings/class-disable-bloat-settings-main.php:676
+msgid ""
+"The company behind WooCommerce actively promotes its add-ons, plugins, and "
+"extensions. They also affect the emails you receive from your webshop. This "
+"behavior can be seen as annoying or nagging by some users. Use the option "
+"below to stay balanced."
+msgstr ""
+"Het bedrijf achter WooCommerce promoot actief zijn add-ons, plugins en "
+"extensies. Dat merk je ook in de e-mails die je van je webshop ontvangt. "
+"Sommige gebruikers vinden dit irritant of opdringerig. Gebruik de "
+"onderstaande optie om het binnen de perken te houden."
+
+#: includes/settings/class-disable-bloat-settings-main.php:687
+msgid "Remove the \"Get the app\" from WooCommerce emails footer"
+msgstr ""
+"\"Download de app\" uit de voettekst van WooCommerce-e-mails verwijderen"
+
+#: includes/settings/class-disable-bloat-settings-main.php:689
+msgid ""
+"WooCommerce is adding its own prompts to the footer of emails sent to the "
+"shop's admin. Enable this option to get rid of the annoying text in your "
+"emails."
+msgstr ""
+"WooCommerce voegt eigen promoties toe aan de voettekst van e-mails die naar "
+"de beheerder van de winkel worden gestuurd. Schakel deze optie in om van die "
+"irritante tekst in je e-mails af te zijn."
+
+#: includes/settings/class-disable-bloat-settings-main.php:699
+msgid "Disable WooCommerce guide email notifications"
+msgstr "Begeleidende e-mailmeldingen van WooCommerce uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-main.php:700
+msgid ""
+"WooCommerce sends email notifications with additional guidance to complete "
+"the Store Setup. Enable this option to block this behavior and stop sending "
+"these emails."
+msgstr ""
+"WooCommerce stuurt e-mailmeldingen met extra uitleg om de installatie van je "
+"winkel af te ronden. Schakel deze optie in om dit te blokkeren en deze e-"
+"mails niet meer te versturen."
+
+#: includes/settings/class-disable-bloat-settings-main.php:707
+msgid ""
+"Speed up your site by turning off unwanted scripts that are being loaded in "
+"the background in admin panel."
+msgstr ""
+"Maak je site sneller door overbodige scripts uit te schakelen die op de "
+"achtergrond in het beheerpaneel worden geladen."
+
+#: includes/settings/class-disable-bloat-settings-main.php:716
+msgid "Disable WooCommerce Status Meta Box"
+msgstr "WooCommerce status meta box uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-main.php:717
+msgid ""
+"Enabling this option will remove WooCommerce Status Meta Box from WordPress "
+"Dashboard."
+msgstr ""
+"Als je deze optie inschakelt, wordt de WooCommerce Status Meta Box van het "
+"WordPress dashboard verwijderd."
+
+#: includes/settings/class-disable-bloat-settings-main.php:727
+msgid "Disable WooCommerce Dashboard Setup Widget"
+msgstr "WooCommerce Dashboard installatie widget uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-main.php:728
+msgid ""
+"Enabling this option will remove WooCommerce Dashboard Setup Widget from "
+"WordPress Dashboard."
+msgstr ""
+"Als je deze optie inschakelt, wordt de WooCommerce dashboard setup widget "
+"van WordPress dashboard verwijderd."
+
+#: includes/settings/class-disable-bloat-settings-main.php:740
+msgid ""
+"This option allows you to disable the new WooCommerce product editor, which "
+"is currently in beta and disabled by default (opt-in)."
+msgstr ""
+"Met deze optie kun je de nieuwe WooCommerce-producteditor uitschakelen. Deze "
+"is momenteel in bèta en standaard uitgeschakeld (opt-in)."
+
+#: includes/settings/class-disable-bloat-settings-main.php:751
+msgid "Disable WooCommerce Blocks (back-end)"
+msgstr "WooCommerce Blocks (back-end) uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-main.php:753
+msgid ""
+"Activating this option will disable WooCommerce Blocks scripts from loading "
+"in the admin panel. The WordPress Block Editor will load and run faster, but "
+"WooCommerce Blocks won't be available to add from the Block Editor level."
+msgstr ""
+"Met deze optie worden de scripts van WooCommerce Blocks niet meer in het "
+"beheerpaneel geladen. De WordPress blok-editor laadt en werkt dan sneller, "
+"maar je kunt WooCommerce Blocks niet meer toevoegen vanuit de blok-editor."
+
+#: includes/settings/class-disable-bloat-settings-main.php:760
+msgid ""
+"By default, quite a lot of scripts and styles are automatically loading "
+"while browsing the front-end of your shop. Use the options below to disable "
+"them."
+msgstr ""
+"Standaard worden er aan de front-end van je winkel behoorlijk wat scripts en "
+"stijlen automatisch geladen. Gebruik de onderstaande opties om ze uit te "
+"schakelen."
+
+#: includes/settings/class-disable-bloat-settings-main.php:769
+msgid "Disable WooCommerce Widgets"
+msgstr "WooCommerce widgets uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-main.php:770
+msgid ""
+"WooCommerce by default comes with a lot of widgets installed. They often are "
+"not used at all, but can add backend load and front-end load. Use this "
+"option to disable the WooCommerce widgets. <strong>Warning:</strong> Please "
+"make sure that you are not using any of WooCommerce Widgets anywhere in your "
+"site."
+msgstr ""
+"WooCommerce wordt standaard geleverd met veel geïnstalleerde widgets. Ze "
+"worden vaak helemaal niet gebruikt, maar kunnen zorgen voor belasting van de "
+"back-end en front-end. Gebruik deze optie om de WooCommerce widgets uit te "
+"schakelen. <strong>Waarschuwing:</strong> Zorg ervoor dat je geen gebruik "
+"maakt van een van de WooCommerce widgets op je site."
+
+#: includes/settings/class-disable-bloat-settings-main.php:780
+msgid "Disable WooCommerce scripts and styles"
+msgstr "WooCommerce scripts en stijlen uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-main.php:781
+msgid ""
+"Use this option to disable WooCommerce scripts (javascript) and styles (CSS) "
+"everywhere except on product, cart and checkout pages."
+msgstr ""
+"Gebruik deze optie om WooCommerce scripts (javascript) en stijlen (CSS) "
+"overal uit te schakelen, behalve op product-, winkelwagen- en "
+"afrekenpagina's."
+
+#: includes/settings/class-disable-bloat-settings-main.php:791
+msgid "Disable WooCommerce Cart Fragments"
+msgstr "WooCommerce winkelwagen fragmenten uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-main.php:792
+msgid ""
+"The cart fragments feature is used to update the cart total without "
+"refreshing the page. <strong>Warning:</strong> Disabling it will speed up "
+"your store, but may result in wrong calculations in mini cart. Use with "
+"caution."
+msgstr ""
+"De functie winkelwagen fragmenten wordt gebruikt om het winkelwagentotaal "
+"bij te werken zonder de pagina te vernieuwen. <strong>Waarschuwing:</strong> "
+"als je dit uitschakelt, wordt je winkel sneller, maar dit kan leiden tot "
+"verkeerde berekeningen in de mini winkelwagen. Voorzichtig gebruiken."
+
+#: includes/settings/class-disable-bloat-settings-main.php:803
+msgid "Disable WooCommerce Blocks (front-end)"
+msgstr "WooCommerce Blocks (front-end) uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-main.php:805
+msgid ""
+"WooCommerce Blocks module loads tons of CSS files (200 KB) in your site "
+"front-end. Activating this option will turn off loading the WooCommerce "
+"Blocks in your store and should improve page loading speed. If you are using "
+"any of the Blocks, they won't display correctly after enabling this option. "
+"The Cart and Checkout pages always keep their block styles, so your store "
+"can still take orders."
+msgstr ""
+"De WooCommerce Blocks-module laadt een flinke hoeveelheid CSS-bestanden (200 "
+"KB) aan de front-end van je site. Met deze optie worden de WooCommerce "
+"Blocks niet meer in je winkel geladen, wat de laadsnelheid van pagina's zou "
+"moeten verbeteren. Gebruik je een van de blokken, dan worden die na het "
+"inschakelen van deze optie niet meer goed weergegeven. De pagina's "
+"Winkelwagen en Afrekenen behouden altijd hun blokstijlen, zodat je winkel "
+"bestellingen kan blijven ontvangen."
+
+#: includes/settings/class-disable-bloat-settings-main.php:816
+msgid "Disable unnecessary Stripe scripts"
+msgstr "Overbodige Stripe-scripts uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-main.php:818
+msgid ""
+"Enabling this option will disable Stripe Payment Request Button on all "
+"product pages. The Stripe scripts won't be loaded on the product pages so "
+"the pages should be loading faster."
+msgstr ""
+"Met deze optie wordt de Stripe Payment Request Button op alle "
+"productpagina's uitgeschakeld. De Stripe-scripts worden dan niet op "
+"productpagina's geladen, waardoor die sneller zouden moeten laden."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:22
+#: includes/settings/class-disable-bloat-settings.php:50
+msgid "Site performance"
+msgstr "Site prestatie"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:30
+msgid "Speed up your site"
+msgstr "Maak je site sneller"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:181
+msgid "Disable speculative loading"
+msgstr "Speculatief laden uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:182
+msgid ""
+"Since WordPress 6.8, browsers are told to prefetch pages when a visitor "
+"hovers over a link. On a store this can mean extra requests to cart, account "
+"and product pages that are never opened, adding server load and noise in "
+"your analytics. This option removes the speculation rules script."
+msgstr ""
+"Sinds WordPress 6.8 krijgen browsers de instructie om pagina's alvast op te "
+"halen wanneer een bezoeker met de muis over een link beweegt. In een winkel "
+"kan dat extra verzoeken opleveren naar winkelwagen-, account- en "
+"productpagina's die nooit worden geopend, wat de server extra belast en ruis "
+"in je statistieken veroorzaakt. Deze optie verwijdert het script met "
+"speculatieregels."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:192
+msgid "Remove the image auto-sizes inline CSS"
+msgstr "De inline CSS voor auto-sizes van afbeeldingen verwijderen"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:193
+msgid ""
+"Since WordPress 6.7, every page gets an inline style for lazy-loaded images, "
+"and those images get sizes=\"auto\". Disable it if your theme or an image "
+"optimization plugin already handles image sizes."
+msgstr ""
+"Sinds WordPress 6.7 krijgt elke pagina een inline stijl voor lazy-loaded "
+"afbeeldingen, en krijgen die afbeeldingen sizes=\"auto\". Schakel dit uit "
+"als je thema of een plugin voor afbeeldingsoptimalisatie de "
+"afbeeldingsgroottes al regelt."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:203
+msgid "Remove global styles and classic theme styles"
+msgstr "Globale stijlen en stijlen voor klassieke thema's verwijderen"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:204
+msgid ""
+"Removes the global-styles and classic-theme-styles inline CSS that WordPress "
+"adds to every page. Only applies to classic (non-block) themes, block themes "
+"are left alone. Do not use it if your content uses block editor colors, font "
+"sizes or button styles."
+msgstr ""
+"Verwijdert de inline CSS global-styles en classic-theme-styles die WordPress "
+"aan elke pagina toevoegt. Geldt alleen voor klassieke thema's (geen "
+"blokthema's); blokthema's blijven ongemoeid. Gebruik dit niet als je content "
+"kleuren, lettergroottes of knopstijlen uit de blok-editor gebruikt."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:211
+msgid "Remove scripts from Header"
+msgstr "Scripts uit de header verwijderen"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:329
+msgid ""
+"Page load time is very important for your visitors. To improve page load "
+"time, try to disable scripts, features, and unnecessary queries:"
+msgstr ""
+"De laadtijd van pagina's is erg belangrijk voor je bezoekers. Om die te "
+"verbeteren, kun je scripts, functies en overbodige queries uitschakelen:"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:335
+msgid ""
+"Use the settings from this section to reduce page load time on the front-end "
+"of your WordPress site. Before disabling them, please make sure that you "
+"will not use any of these features - so they can be safely turned off."
+msgstr ""
+"Gebruik de instellingen in dit gedeelte om de laadtijd van de front-end van "
+"je WordPress-site te verkorten. Controleer voordat je ze uitschakelt of je "
+"deze functies echt niet gebruikt, zodat ze veilig uit kunnen."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:345
+msgid "Disable Password Strength Meter"
+msgstr "Meter wachtwoordsterkte uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:346
+msgid ""
+"Removes the WordPress and WooCommerce password strength meter scripts (over "
+"400 KB) from non-essential pages."
+msgstr ""
+"Verwijdert de WordPress en WooCommerce scripts voor wachtwoordsterktemeter "
+"(meer dan 400 KB) van niet-essentiële pagina's."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:356
+msgid "Load Comments script only when needed"
+msgstr "Reactiescript alleen laden wanneer nodig"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:357
+msgid ""
+"By default, WordPress Comments javascript files are loaded everywhere on "
+"your site. This option will load the Comments script only when needed (on "
+"single posts and pages with existing comments)."
+msgstr ""
+"Standaard worden de JavaScript-bestanden voor reacties van WordPress overal "
+"op je site geladen. Met deze optie wordt het reactiescript alleen geladen "
+"wanneer dat nodig is (op losse berichten en pagina's met bestaande reacties)."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:367
+msgid "Prevent auto-linking URLs in comments"
+msgstr "Automatisch linken van URL's in reacties voorkomen"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:368
+msgid ""
+"In a standard WordPress installation, adding clickable links to the comments "
+"is made on the fly while generating the page which may be time- and resource-"
+"consuming. This option will prevent auto-linking URLs in comments."
+msgstr ""
+"In een standaard WordPress-installatie worden links in reacties tijdens het "
+"genereren van de pagina klikbaar gemaakt, wat tijd en serverbronnen kan "
+"kosten. Deze optie voorkomt dat URL's in reacties automatisch worden omgezet "
+"in links."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:378
+msgid "Disable WordPress Dashicons on the front-end"
+msgstr "WordPress Dashicons uitschakelen aan de front-end"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:379
+msgid ""
+"Dashicons add additional overhead to your site, slowing it down, especially "
+"on slower computers or mobile devices. Disabling dashicons can help reduce "
+"the total size of your page and improve your site's performance."
+msgstr ""
+"Dashicons zorgen voor extra overhead op je site en vertragen die, vooral op "
+"langzamere computers of mobiele apparaten. Door Dashicons uit te schakelen, "
+"kun je de totale grootte van je pagina verkleinen en de prestaties van je "
+"site verbeteren."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:392
+msgid ""
+"The jQuery Migrate was introduced in WordPress to provide backward "
+"compatibility for older jQuery code. However, in recent versions of "
+"WordPress, many of the compatibility issues have been resolved, so it is no "
+"longer necessary in most cases. Disabling jQuery Migrate can improve the "
+"performance of your WordPress website by reducing the amount of JavaScript "
+"code that needs to be loaded, and by reducing the number of warnings and "
+"error messages that are output to the browser console. Additionally, by "
+"disabling the plugin, you can avoid potential security vulnerabilities that "
+"may arise from using outdated and unsupported code."
+msgstr ""
+"jQuery Migrate is in WordPress geïntroduceerd om achterwaartse "
+"compatibiliteit te bieden voor oudere jQuery-code. In recente versies van "
+"WordPress zijn veel compatibiliteitsproblemen echter opgelost, dus in de "
+"meeste gevallen is het niet meer nodig. Door jQuery Migrate uit te schakelen "
+"kun je de prestaties van je WordPress-website verbeteren, omdat er minder "
+"JavaScript-code geladen hoeft te worden en er minder waarschuwingen en "
+"foutmeldingen in de browserconsole verschijnen. Bovendien voorkom je zo "
+"mogelijke beveiligingsproblemen door verouderde en niet meer ondersteunde "
+"code."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:403
+msgid "Remove DNS prefetch to s.w.org"
+msgstr "DNS-prefetch naar s.w.org verwijderen"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:405
+msgid ""
+"DNS prefetching is an attempt to resolve domain names before a user tries to "
+"follow a link. Activating this option will remove DNS prefetch to s.w.org "
+"and may result in page load optimization."
+msgstr ""
+"Met DNS-prefetching worden domeinnamen alvast omgezet voordat een gebruiker "
+"een link volgt. Met deze optie verwijder je de DNS-prefetch naar s.w.org, "
+"wat de laadtijd van pagina's kan verbeteren."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:427
+msgid "Archives"
+msgstr "Archieven"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:432
+msgid "Audio"
+msgstr "Audio"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:437
+msgid "Block"
+msgstr "Blok"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:444
+msgid "Calendar"
+msgstr "Kalender"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:449
+msgid "Categories"
+msgstr "Categorieën"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:454
+msgid "Custom HTML"
+msgstr "Aangepaste HTML"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:461
+msgid "Gallery"
+msgstr "Galerij"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:466
+msgid "Image"
+msgstr "Afbeelding"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:471
+msgid "Meta"
+msgstr "Meta"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:478
+msgid "Navigation Menu"
+msgstr "Navigatiemenu"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:483
+msgid "Pages"
+msgstr "Pagina's"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:488
+msgid "RSS"
+msgstr "RSS"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:495
+msgid "Recent Comments"
+msgstr "Recente reacties"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:500
+msgid "Recent Posts"
+msgstr "Recente berichten"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:505
+msgid "Search"
+msgstr "Zoeken"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:512
+msgid "Tag Cloud"
+msgstr "Tagwolk"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:517
+msgid "Text"
+msgstr "Tekst"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:522
+msgid "Video"
+msgstr "Video"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:527
+msgid ""
+"WordPress by default comes with a lot of sidebar widgets installed. They "
+"often are not used at all, but can add backend load and front-end load. "
+"Choose which sidebar widgets you would like to disable for this site. The "
+"<strong>ones you choose will be disabled</strong>, and the <strong>ones that "
+"had not been selected will stay active</strong>."
+msgstr ""
+"WordPress wordt standaard geleverd met veel widgets. Die worden vaak "
+"helemaal niet gebruikt, maar kunnen de back-end en front-end wel extra "
+"belasten. Kies welke widgets je voor deze site wilt uitschakelen. De "
+"<strong>widgets die je selecteert worden uitgeschakeld</strong>, en de "
+"<strong>widgets die je niet selecteert blijven actief</strong>."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:539
+msgid "Remove WordPress & WooCommerce Meta Generator Tag"
+msgstr "Meta generator-tag van WordPress & WooCommerce verwijderen"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:541
+msgid ""
+"Meta Generator Tag displays the WordPress & WooCommerce version number. "
+"Removing the meta generator tag protects you against attacks and may reduce "
+"your web page's size. Use this option to disable the Meta Tag generated by "
+"WordPress, WooCommerce, and many other plugins that hook up with the "
+"wp_generator action."
+msgstr ""
+"De meta generator-tag toont het versienummer van WordPress & WooCommerce. "
+"Door deze tag te verwijderen bescherm je je site tegen aanvallen en kan je "
+"pagina iets kleiner worden. Gebruik deze optie om de meta-tag uit te "
+"schakelen die wordt gegenereerd door WordPress, WooCommerce en veel andere "
+"plugins die aanhaken op de action wp_generator."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:552
+msgid "Remove emoji styles and scripts"
+msgstr "Emoji-stijlen en -scripts verwijderen"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:554
+msgid ""
+"Remove the code bloat used to add support for emojis in older browsers. "
+"Emoticons and emojis will still work in browsers that have built-in support "
+"for them."
+msgstr ""
+"Verwijdert de overbodige code die emoji-ondersteuning toevoegt in oudere "
+"browsers. Emoticons en emoji blijven werken in browsers die ze zelf "
+"ondersteunen."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:567
+msgid ""
+"Prevents the WordPress core feature known as wp-embed from loading on your "
+"website. The wp-embed feature allows you to embed videos, images, tweets, "
+"and other types of content from various platforms by pasting a URL into the "
+"WordPress editor. While this feature can be useful, it can also slow down "
+"your site's loading times, increase your server resources usage, and pose "
+"potential security risks."
+msgstr ""
+"Voorkomt dat de WordPress-functie wp-embed op je website wordt geladen. Met "
+"wp-embed kun je video's, afbeeldingen, tweets en andere content van allerlei "
+"platforms insluiten door een URL in de WordPress-editor te plakken. Die "
+"functie kan handig zijn, maar kan ook de laadtijd van je site verlengen, "
+"meer serverbronnen gebruiken en beveiligingsrisico's met zich meebrengen."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:574
+msgid ""
+"Remove unwanted scripts from the Header section of your site. The header "
+"section is used on all of your subpages and in most cases you do not need to "
+"load all the default scripts. Use the option below to turn them off."
+msgstr ""
+"Verwijder overbodige scripts uit de header van je site. De header wordt op "
+"al je subpagina's gebruikt en meestal hoef je niet alle standaardscripts te "
+"laden. Gebruik de onderstaande optie om ze uit te schakelen."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:584
+msgid "Remove RSS Feed Links"
+msgstr "RSS-feedlinks verwijderen"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:586
+msgid ""
+"If you do not use RSS feeds, you can safely turn them off without losing any "
+"functionality. Links to RSS Feeds will be removed from the site header, but "
+"the process of generating RSS feeds will still be active."
+msgstr ""
+"Gebruik je geen RSS-feeds, dan kun je ze veilig uitschakelen zonder "
+"functionaliteit te verliezen. Links naar RSS-feeds worden uit de header "
+"verwijderd, maar de RSS-feeds zelf worden nog steeds gegenereerd."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:597
+msgid "Disable all RSS feeds"
+msgstr "Alle RSS-feeds uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:599
+msgid ""
+"You can also completely disable the RSS generation process by activating "
+"this option. If it is a feature that you do not plan to use, you can disable "
+"RSS Feeds."
+msgstr ""
+"Met deze optie kun je het genereren van RSS-feeds ook volledig uitschakelen. "
+"Ben je niet van plan deze functie te gebruiken, dan kun je RSS-feeds "
+"uitschakelen."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:610
+msgid "Remove the Generator Tag From RSS Feeds"
+msgstr "Generator-tag uit RSS-feeds verwijderen"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:612
+msgid "This option will Remove the Generator Tag From RSS Feeds"
+msgstr "Deze optie verwijdert de generator-tag uit RSS-feeds"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:623
+msgid "Remove Link to the Windows Live Writer Manifest File"
+msgstr "Link naar het Windows Live Writer-manifestbestand verwijderen"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:625
+msgid ""
+"If are not using software called Windows Live Writer, you can safely turn "
+"off this feature that is added to your header by default."
+msgstr ""
+"Gebruik je geen Windows Live Writer, dan kun je deze functie, die standaard "
+"aan je header wordt toegevoegd, veilig uitschakelen."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:636
+msgid "Remove RSD link"
+msgstr "RSD-link verwijderen"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:638
+msgid ""
+"RSD link is a tag that is added to your Header by default. The RSD link is "
+"used by software blog clients. If you access your site admin panel from the "
+"browser then it is safe for you to remove the RSD Link."
+msgstr ""
+"De RSD-link is een tag die standaard aan je header wordt toegevoegd. Hij "
+"wordt gebruikt door blogclients. Beheer je je site via de browser, dan kun "
+"je de RSD-link veilig verwijderen."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:649
+msgid "Remove Shortlink From HTTP Header"
+msgstr "Korte link uit de HTTP-header verwijderen"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:651
+msgid ""
+"Shortlink is the shorter version of the post or page URL. Shortlink (enabled "
+"in WordPress by default) creates a separate request on every page."
+msgstr ""
+"Een korte link is een kortere versie van de URL van een bericht of pagina. "
+"De korte link (standaard ingeschakeld in WordPress) zorgt voor een extra "
+"verzoek op elke pagina."
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:22
+#: includes/settings/class-disable-bloat-settings.php:55
+msgid "Plugin data"
+msgstr "Plugingegevens"
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:30
+msgid "Plugin data cleanup"
+msgstr "Plugingegevens opschonen"
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:38
+msgid "Plugin data cleanup during uninstallation"
+msgstr "Plugingegevens opschonen bij verwijderen"
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:52
+msgid "Export settings to file"
+msgstr "Instellingen exporteren naar bestand"
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:73
+msgid ""
+"Here you can manage your plugin settings. Import, export, or reset settings. "
+"Use it for backup or testing purposes."
+msgstr ""
+"Hier beheer je de instellingen van de plugin. Importeer, exporteer of reset "
+"je instellingen, bijvoorbeeld als back-up of om te testen."
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:79
+msgid ""
+"If you decide to uninstall the plugin using the standard WordPress <i>Delete "
+"plugin</i> option, you can automatically erase the plugin settings from the "
+"database."
+msgstr ""
+"Als je de plugin verwijdert met de standaard WordPress-optie <i>Plugin "
+"verwijderen</i>, kun je de plugininstellingen automatisch uit de database "
+"laten wissen."
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:89
+msgid "Clear plugin settings while deleting the plugin"
+msgstr "Plugininstellingen wissen bij het verwijderen van de plugin"
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:90
+msgid "Clear plugin data from the database during the uninstallation."
+msgstr "Plugingegevens uit de database wissen bij het verwijderen."
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:98
+msgid ""
+"With the Export feature, you can securely save your settings as a "
+"downloadable JSON file. Click the Export button, and your personalized "
+"settings will be ready for backup or future use. You can use the config file "
+"in other plugin installations."
+msgstr ""
+"Met de exportfunctie kun je je instellingen veilig opslaan als JSON-bestand "
+"om te downloaden. Klik op de knop Exporteren, en je persoonlijke "
+"instellingen zijn klaar als back-up of voor later gebruik. Je kunt het "
+"configuratiebestand ook in andere installaties van de plugin gebruiken."
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:110
+msgid "Export and download plugin configuration"
+msgstr "Pluginconfiguratie exporteren en downloaden"
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:121
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:245
+msgid "Invalid nonce. Please try again."
+msgstr "Ongeldige nonce. Probeer het opnieuw."
+
+#. translators: number of imported options
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:174
+#, php-format
+msgid "The import was successful. %d options were imported."
+msgstr "De import is gelukt. Er zijn %d opties geïmporteerd."
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:176
+msgid ""
+"No valid options found for update. Please check your JSON file and make sure "
+"it was correctly exported."
+msgstr ""
+"Geen geldige opties gevonden om bij te werken. Controleer je JSON-bestand en "
+"zorg dat het correct is geëxporteerd."
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:179
+msgid ""
+"Invalid JSON file format. Please make sure that you are uploading a right "
+"file."
+msgstr "Ongeldig JSON-bestandsformaat. Zorg dat je het juiste bestand uploadt."
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:182
+msgid "There is a problem with reading your file. Please try again."
+msgstr "Er is een probleem bij het lezen van je bestand. Probeer het opnieuw."
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:190
+msgid "Invalid file format or size."
+msgstr "Ongeldig bestandsformaat of ongeldige bestandsgrootte."
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:203
+msgid ""
+"Before you can upload your import file, you will need to fix the following "
+"error:"
+msgstr ""
+"Voordat je je importbestand kunt uploaden, moet je de volgende fout oplossen:"
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:208
+msgid "Import configuration file"
+msgstr "Configuratiebestand importeren"
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:209
+msgid ""
+"Import the configuration file in JSON format. All settings from the file "
+"will be saved in the database."
+msgstr ""
+"Importeer het configuratiebestand in JSON-formaat. Alle instellingen uit het "
+"bestand worden in de database opgeslagen."
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:212
+msgid "Import Settings"
+msgstr "Instellingen importeren"
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:214
+msgid ""
+"Import feature: browse, select your JSON file, and activate the import "
+"process by clicking a button below. Existing data will be overwritten."
+msgstr ""
+"Importeren: kies je JSON-bestand en start het importeren met de knop "
+"hieronder. Bestaande gegevens worden overschreven."
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:217
+msgid "Choose a JSON file from your computer:"
+msgstr "Kies een JSON-bestand op je computer:"
+
+#. translators: maximum upload size
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:221
+#, php-format
+msgid "Maximum size: %s"
+msgstr "Maximale grootte: %s"
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:227
+msgid "Upload file and import"
+msgstr "Bestand uploaden en importeren"
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:249
+msgid ""
+"Permission denied. Please contact your site administrator to run the export "
+"process."
+msgstr ""
+"Toegang geweigerd. Neem contact op met je sitebeheerder om de export uit te "
+"voeren."
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:273
+msgid ""
+"No options to export. You are probably using a fresh install of Disable "
+"Bloat plugin. Please save the plugin settings to write the configuration to "
+"the database"
+msgstr ""
+"Er zijn geen opties om te exporteren. Waarschijnlijk gebruik je een nieuwe "
+"installatie van de Disable Bloat-plugin. Sla de plugininstellingen op om de "
+"configuratie naar de database te schrijven"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:22
+#: includes/settings/class-disable-bloat-settings.php:53
+msgid "Third-party plugins bloat"
+msgstr "Plugins van derden bloat"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:30
+msgid "Jetpack"
+msgstr "Jetpack"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:80
+msgid "Elementor"
+msgstr "Elementor"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:116
+msgid "SkyVerge"
+msgstr "SkyVerge"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:138
+msgid "Yoast SEO"
+msgstr "Yoast SEO"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:202
+msgid "Contact Form 7"
+msgstr "Contact Form 7"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:224
+msgid "UpDraftPlus"
+msgstr "UpDraftPlus"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:246
+msgid "Advanced Custom Fields"
+msgstr "Advanced Custom Fields"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:268
+msgid "WPML"
+msgstr "WPML"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:290
+msgid "WP Desk"
+msgstr "WP Desk"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:312
+msgid "Flexible Shipping"
+msgstr "Flexible Shipping"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:346
+msgid ""
+"The plugin integrates with third-party plugins. Using the options from this "
+"section, you can hide or turn off unwanted User Interface elements that "
+"these plugins add to your admin panel by default. Options for the supported "
+"plugin will be always presented on this screen - the plugin does not detect "
+"if you have a specific plugin installed."
+msgstr ""
+"De plugin werkt samen met plugins van derden. Met de opties in dit gedeelte "
+"kun je overbodige interface-elementen verbergen of uitschakelen die deze "
+"plugins standaard aan je beheerpaneel toevoegen. De opties voor de "
+"ondersteunde plugins worden altijd op dit scherm getoond: de plugin "
+"controleert niet of je een bepaalde plugin hebt geïnstalleerd."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:352
+msgid ""
+"WordPress often encourages you to install Jetpack and connect your site to "
+"WordPress.com. If you do not want Jetpack, you can remove the installation "
+"notice. If you are using Jetpack, you can disable Jetpack promotions."
+msgstr ""
+"WordPress moedigt je vaak aan om Jetpack te installeren en je site met "
+"WordPress.com te verbinden. Wil je Jetpack niet, dan kun je de "
+"installatiemelding verwijderen. Gebruik je Jetpack wel, dan kun je de "
+"Jetpack-promoties uitschakelen."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:361
+msgid "Remove Jetpack installation notice"
+msgstr "Installatiemelding van Jetpack verwijderen"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:362
+msgid "This option will remove Jetpack installation notice."
+msgstr "Deze optie verwijdert de installatiemelding van Jetpack."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:372
+msgid "Disable Jetpack Blaze feature"
+msgstr "Jetpack Blaze-functie uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:373
+msgid ""
+"Use this option to disable the Jetpack Blaze feature. Blaze is a paid "
+"feature that helps you promote your content across WordPress.com and Tumblr "
+"networks."
+msgstr ""
+"Gebruik deze optie om de functie Jetpack Blaze uit te schakelen. Blaze is "
+"een betaalde functie waarmee je je content op de netwerken van WordPress.com "
+"en Tumblr kunt promoten."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:383
+msgid "Disable Jetpack promotions"
+msgstr "Jetpack promoties uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:384
+msgid ""
+"This option will disable Jetpack-related notices that promote services like "
+"the backup services VaultPress or WordPress Apps. Works only if you have "
+"Jetpack installed."
+msgstr ""
+"Deze optie schakelt Jetpack gerelateerde meldingen uit die services promoten "
+"zoals de back-up diensten VaultPress of WordPress Apps. Werkt alleen als je "
+"Jetpack hebt geïnstalleerd."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:391
+msgid ""
+"Elementor is a great tool, but it may also lead to cluttering your WordPress "
+"Dashboard. The options below will only be effective if you have Elementor "
+"installed and activated."
+msgstr ""
+"Elementor is een geweldige tool, maar kan je WordPress-dashboard ook "
+"rommelig maken. De onderstaande opties werken alleen als Elementor is "
+"geïnstalleerd en geactiveerd."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:400
+msgid "Disable Elementor Dashboard widget"
+msgstr "Elementor dashboard widget uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:401
+msgid ""
+"This option will disable Elementor overview widget shown in WordPress "
+"Dashboard."
+msgstr ""
+"Deze optie schakelt de overzichtswidget van Elementor op het WordPress-"
+"dashboard uit."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:411
+msgid "Disable Elementor Google Fonts package"
+msgstr "Google Fonts-pakket van Elementor uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:412
+msgid ""
+"Enable this option to prevent Elementor from loading Google Fonts on your "
+"website's frontend. This can help improve website speed and reduce external "
+"requests to Google's servers."
+msgstr ""
+"Schakel deze optie in om te voorkomen dat Elementor Google Fonts laadt aan "
+"de front-end van je website. Dat kan je website sneller maken en het aantal "
+"externe verzoeken naar de servers van Google verminderen."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:419
+msgid ""
+"SkyVerge plugins are adding their own top-level admin menu item with their "
+"Dashboard. You may not want to use it."
+msgstr ""
+"SkyVerge-plugins voegen een eigen menu-item op het hoogste niveau toe met "
+"hun dashboard. Misschien wil je dat niet gebruiken."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:428
+msgid "Disable SkyVerge Dashboard"
+msgstr "SkyVerge dashboard uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:429
+msgid ""
+"This option will disable SkyVerge Dashboard. Works only if you are using "
+"SkyVerge plugins."
+msgstr ""
+"Met deze optie wordt SkyVerge Dashboard uitgeschakeld. Werkt alleen als je "
+"SkyVerge plugins gebruikt."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:436
+msgid ""
+"Yoast is a very handy plugin, but it may add to your admin panel some "
+"elements that would not be your first choice."
+msgstr ""
+"Yoast is een erg handige plugin, maar kan elementen aan je beheerpaneel "
+"toevoegen waar je niet per se op zit te wachten."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:447
+msgid "Disable Ads, Premium nags, Premium menu"
+msgstr "Advertenties, Premium-herinneringen en Premium-menu uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:449
+msgid ""
+"If you do not want Yoast to scream about the premium version at all times, "
+"use this option. This option will disable Ads, Premium nags, Premium menu."
+msgstr ""
+"Wil je niet dat Yoast je voortdurend op de premiumversie wijst? Gebruik dan "
+"deze optie. Deze schakelt advertenties, Premium-herinneringen en het Premium-"
+"menu uit."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:462
+msgid "This option will hide Yoast SEO item from WordPress Admin bar."
+msgstr "Deze optie verbergt het Yoast SEO-item in de WordPress-werkbalk."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:473
+msgid "Remove Yoast HTML Comments from the Front-end"
+msgstr "HTML-commentaar van Yoast uit de front-end verwijderen"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:475
+msgid ""
+"Yoast SEO does include some HTML commented-out code on your site's front. It "
+"may lead to weaker page performance."
+msgstr ""
+"Yoast SEO voegt HTML-commentaar toe aan de front-end van je site. Dat kan de "
+"prestaties van je pagina's iets verminderen."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:488
+msgid ""
+"This option will Remove the Yoast SEO widget from your WordPress Dashboard."
+msgstr "Deze optie verwijdert de Yoast SEO-widget van je WordPress-dashboard."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:495
+msgid ""
+"We all love Contact Form 7 for flexibility, but loading tons of CSS and "
+"javascript on every subpage of your WordPress frontend may be frustrating "
+"for you and for your visitors. Why don't disable it globally and load it "
+"manually only where it is needed?"
+msgstr ""
+"We zijn allemaal fan van Contact Form 7 vanwege de flexibiliteit, maar het "
+"laden van een hoop CSS en JavaScript op elke subpagina van je WordPress-"
+"front-end kan frustrerend zijn, voor jou en voor je bezoekers. Waarom "
+"schakel je het niet globaal uit en laad je het handmatig alleen waar het "
+"nodig is?"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:505
+msgid "Disable Contact Form 7 JavaScript and CSS"
+msgstr "JavaScript en CSS van Contact Form 7 uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:507
+msgid ""
+"This option will disable Contact Form 7 JavaScript and CSS files from "
+"loading on every page. Works only if you are using Contact Form 7. Please "
+"remember to add the scripts manually to your contact page."
+msgstr ""
+"Deze optie voorkomt dat de JavaScript- en CSS-bestanden van Contact Form 7 "
+"op elke pagina worden geladen. Werkt alleen als je Contact Form 7 gebruikt. "
+"Vergeet niet de scripts handmatig aan je contactpagina toe te voegen."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:527
+msgid ""
+"This option will hide \"UpdraftPlus\" on admin toolbar. Works only if you "
+"are using “UpdraftPlus”."
+msgstr ""
+"Deze optie verbergt \"UpdraftPlus\" in de werkbalk. Werkt alleen als je "
+"“UpdraftPlus” gebruikt."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:547
+msgid ""
+"This option will hide Advanced Custom Fields admin interface. Custom Fields "
+"admin menu item won't be available."
+msgstr ""
+"Deze optie verbergt de beheerinterface van Advanced Custom Fields. Het menu-"
+"item Custom Fields is dan niet meer beschikbaar."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:554
+msgid ""
+"Some users of the WPML plugin have reported that it can cause bloat on their "
+"website, meaning that it can slow down the website's performance due to the "
+"increased amount of data and code that the plugin adds to the site. This can "
+"result in a slower page load time and decreased user experience. To reduce "
+"the effects of WPML bloat, you may want to disable certain features of the "
+"plugin:"
+msgstr ""
+"Sommige gebruikers van de WPML-plugin melden dat die hun website zwaarder "
+"maakt: door de extra gegevens en code die de plugin toevoegt, kan de website "
+"trager worden. Dat kan leiden tot langere laadtijden en een slechtere "
+"gebruikerservaring. Om de impact van WPML te beperken, kun je bepaalde "
+"functies van de plugin uitschakelen:"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:566
+msgid "This option will remove WPML Meta Generator Tag from WordPress Header."
+msgstr ""
+"Deze optie verwijdert de meta generator-tag van WPML uit de WordPress-header."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:573
+msgid ""
+"WP Desk plugins, such as Flexible Checkout Fields, Flexible Invoices, "
+"Shopmagic, and Flexible Product Fields add a \"Grow your business with WP "
+"Desk\" widget to the WordPress dashboard. Disabling an unwanted dashboard "
+"widget can help to improve the user experience by decluttering the dashboard "
+"and making it easier to navigate:"
+msgstr ""
+"Plugins van WP Desk, zoals Flexible Checkout Fields, Flexible Invoices, "
+"Shopmagic en Flexible Product Fields, voegen de widget \"Grow your business "
+"with WP Desk\" toe aan het WordPress-dashboard. Door een overbodige "
+"dashboard-widget uit te schakelen, maak je het dashboard overzichtelijker en "
+"makkelijker te gebruiken:"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:582
+msgid "Disable \"Grow your business with WP Desk\" dashboard widget"
+msgstr "Dashboard-widget \"Grow your business with WP Desk\" uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:583
+msgid ""
+"Check this option to disable \"Grow your business with WP Desk\" dashboard "
+"widget which comes with WP Desk plugins"
+msgstr ""
+"Vink deze optie aan om de dashboard-widget \"Grow your business with WP "
+"Desk\" uit te schakelen die met de plugins van WP Desk wordt meegeleverd"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:590
+msgid ""
+"Octolize plugins, such as Flexible Shipping, add a new WooCommerce menu "
+"entry."
+msgstr ""
+"Plugins van Octolize, zoals Flexible Shipping, voegen een nieuw menu-item "
+"toe aan het WooCommerce-menu."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:599
+msgid "Remove the \"Shipping Extensions\" WooCommerce menu entry"
+msgstr ""
+"Het menu-item \"Shipping Extensions\" uit het WooCommerce-menu verwijderen"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:600
+msgid ""
+"Tick this option to remove the annoying \"Shipping Extensions\" submenu from "
+"top-level WooCommerce menu. Enabling this option simplifies your menu by "
+"removing the unnecessary submenu, offering a simpler navigation experience"
+msgstr ""
+"Vink deze optie aan om het irritante submenu \"Shipping Extensions\" uit het "
+"WooCommerce-hoofdmenu te verwijderen. Zo wordt je menu eenvoudiger en "
+"navigeer je makkelijker"
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:22
+#: includes/settings/class-disable-bloat-settings.php:51
+msgid "WordPress Core"
+msgstr "WordPress core"
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:30
+msgid "Updates"
+msgstr "Updates"
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:80
+msgid "Speed and security"
+msgstr "Snelheid en beveiliging"
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:147
+msgid "Disable the built-in WordPress AI features"
+msgstr "De ingebouwde AI-functies van WordPress uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:148
+msgid ""
+"WordPress 7.0 added an AI client and AI provider connectors (Settings > "
+"Connectors). This option switches them off, for WordPress core and for "
+"plugins that use the core AI client. Other connectors, such as Akismet, keep "
+"working. Has no effect on older WordPress versions."
+msgstr ""
+"WordPress 7.0 heeft een AI-client en connectors voor AI-providers toegevoegd "
+"(Instellingen > Connectors). Deze optie schakelt ze uit, voor WordPress core "
+"en voor plugins die de AI-client van core gebruiken. Andere connectors, "
+"zoals Akismet, blijven werken. Heeft geen effect op oudere WordPress-versies."
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:154
+msgid "WordPress API"
+msgstr "WordPress API"
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:217
+msgid ""
+"WordPress by default comes with a lot of powerful features. In fact, you "
+"will probably never use some of them. Disabling them will not only improve "
+"performance but will also give your site a higher security level. Disabling "
+"them can prevent attacks and make your WordPress site and admin panel faster."
+msgstr ""
+"WordPress heeft standaard veel krachtige functies. Sommige daarvan zul je "
+"waarschijnlijk nooit gebruiken. Door ze uit te schakelen verbeter je niet "
+"alleen de prestaties, maar ook de beveiliging van je site. Het uitschakelen "
+"kan aanvallen voorkomen en je WordPress-site en beheerpaneel sneller maken."
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:223
+msgid ""
+"Keeping your website updated is important. But some people prefer to do it "
+"manually. In these cases, using a built-in update system is not recommended, "
+"as it is highly resource-consuming.\t"
+msgstr ""
+"Je website up-to-date houden is belangrijk, maar sommige mensen doen dat "
+"liever handmatig. In dat geval is het ingebouwde updatesysteem niet aan te "
+"raden, omdat het veel serverbronnen gebruikt.\t"
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:233
+msgid "Disable themes auto-updates"
+msgstr "Automatische updates voor thema's uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:234
+msgid ""
+"This option will disable the automatic updates feature for themes. You will "
+"still be able to update the themes by manually clicking the <code>Update</"
+"code> button on the Themes screen, but themes will never be updated "
+"automatically."
+msgstr ""
+"Deze optie schakelt automatische updates voor thema's uit. Je kunt thema's "
+"nog steeds handmatig bijwerken door op de knop <code>Update</code> te "
+"klikken, maar ze worden nooit meer automatisch bijgewerkt."
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:244
+msgid "Disable plugins auto-updates"
+msgstr "Automatische updates voor plugins uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:245
+msgid ""
+"This option will disable the automatic updates feature for plugins. You will "
+"still be able to update the plugins by manually clicking the <code>Update</"
+"code> button on the Plugins list, but plugins will never be updated "
+"automatically."
+msgstr ""
+"Deze optie schakelt automatische updates voor plugins uit. Je kunt plugins "
+"nog steeds handmatig bijwerken door op de knop <code>Update</code> in de "
+"lijst met plugins te klikken, maar ze worden nooit meer automatisch "
+"bijgewerkt."
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:256
+msgid "Disable all WordPress core updates"
+msgstr "Alle updates van WordPress core uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:258
+msgid ""
+"This allows you to disable all WordPress core updates, including automatic "
+"updates. WordPress will not check for core updates and will not notify the "
+"users about the update availability."
+msgstr ""
+"Hiermee schakel je alle updates van WordPress core uit, inclusief "
+"automatische updates. WordPress controleert dan niet meer op core-updates en "
+"laat gebruikers niet meer weten dat er een update beschikbaar is."
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:265
+msgid ""
+"If you leave some of the core WordPress features active, they may result in "
+"a bloated database, lower security level, and lack of website speed "
+"optimization. Use the options below to disable some of the core features "
+"that are enabled in the default WordPress installation."
+msgstr ""
+"Als je sommige core-functies van WordPress actief laat, kan dat leiden tot "
+"een opgeblazen database, een lager beveiligingsniveau en een minder snelle "
+"website. Gebruik de onderstaande opties om een aantal core-functies uit te "
+"schakelen die in een standaard WordPress-installatie zijn ingeschakeld."
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:275
+msgid "Disable File Editor"
+msgstr "Bestandseditor uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:277
+msgid ""
+"This option will disable the file editing tool in your WordPress admin "
+"panel. This disables the plugin and theme editors. Since editing plugin and "
+"theme files can be safely done manually over FTP and are not recommended to "
+"be done in the admin panel, you can safely disable this feature."
+msgstr ""
+"Deze optie schakelt de bestandseditor in je WordPress-beheerpaneel uit, en "
+"daarmee de plugin- en thema-editor. Omdat je plugin- en themabestanden "
+"veilig handmatig via FTP kunt bewerken en dat in het beheerpaneel niet wordt "
+"aangeraden, kun je deze functie veilig uitschakelen."
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:288
+msgid "Disable post revisions"
+msgstr "Berichtrevisies uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:290
+msgid ""
+"By default, WordPress uses post revisions to save each post revision in your "
+"database. It cannot be turned off using standard WordPress settings. You may "
+"want to disable revisions to reduce the WordPress database size."
+msgstr ""
+"WordPress slaat standaard elke revisie van een bericht op in je database. "
+"Dat kun je niet uitschakelen via de standaardinstellingen van WordPress. "
+"Door revisies uit te schakelen, houd je je WordPress-database kleiner."
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:301
+msgid "Disable Application Passwords"
+msgstr "Applicatiewachtwoorden uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:303
+msgid ""
+"Application Passwords feature allows external applications to request some "
+"permissions on your website. Not every website needs APIs, and granting "
+"permission for an external application can lead to security issues. "
+"Activating this option will turn the Application Passwords feature off."
+msgstr ""
+"Met applicatiewachtwoorden kunnen externe applicaties bepaalde rechten op je "
+"website aanvragen. Niet elke website heeft API's nodig, en rechten verlenen "
+"aan een externe applicatie kan tot beveiligingsproblemen leiden. Met deze "
+"optie schakel je applicatiewachtwoorden uit."
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:316
+msgid ""
+"Exposing your scripts' versions to the public may not be a good idea and may "
+"be a potential security threat. This option will remove the script/style "
+"version parameter for your site front-end."
+msgstr ""
+"Het is niet verstandig om de versies van je scripts openbaar te maken: dat "
+"kan een beveiligingsrisico zijn. Deze optie verwijdert de versieparameter "
+"van scripts en stijlen aan de front-end van je site."
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:323
+msgid ""
+"WordPress API refers to a set of functions and tools that allow developers "
+"to interact with the WordPress platform and its data. You may not need them "
+"at all and prefer to turn them off. The WordPress API includes a variety of "
+"different APIs:"
+msgstr ""
+"De WordPress API is een set functies en tools waarmee ontwikkelaars met het "
+"WordPress-platform en de gegevens ervan kunnen werken. Misschien heb je ze "
+"helemaal niet nodig en schakel je ze liever uit. De WordPress API bestaat "
+"uit verschillende API's:"
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:333
+msgid "Disable XML-RPC API"
+msgstr "XML-RPC API uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:335
+msgid ""
+"This option will disable the XML-RPC API functionality. XML-RPC is a "
+"specification that enables the communication between WordPress and other "
+"systems. If you disable XML-RPC, you will not be able to receive pingbacks "
+"and trackbacks."
+msgstr ""
+"Deze optie schakelt de XML-RPC API uit. XML-RPC is een specificatie die "
+"communicatie tussen WordPress en andere systemen mogelijk maakt. Als je XML-"
+"RPC uitschakelt, kun je geen pingbacks en trackbacks meer ontvangen."
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:346
+msgid "Disable WordPress Heartbeat API"
+msgstr "WordPress Heartbeat API uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:348
+msgid ""
+"The WordPress Heartbeat API is a feature that provides real-time "
+"communication between the server and the browser when you are logged into "
+"your admin panel. Unfortunately, the AJAX requests from the API can pile up "
+"and generate high CPU usage, leading to server performance issues."
+msgstr ""
+"De WordPress Heartbeat API zorgt voor realtime communicatie tussen de server "
+"en de browser wanneer je bent ingelogd in je beheerpaneel. Helaas kunnen de "
+"AJAX-verzoeken van de API zich opstapelen en een hoog CPU-gebruik "
+"veroorzaken, wat tot prestatieproblemen op de server leidt."
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:359
+msgid "Disable WordPress REST API"
+msgstr "WordPress REST API uitschakelen"
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:361
+msgid ""
+"Prevent access to the API endpoints that allow external applications to "
+"interact with a website. This can be done for security reasons, to prevent "
+"unauthorized access or protect sensitive data, or for performance reasons: "
+"to reduce server load. The REST API stays available to logged-in users (the "
+"block editor and WooCommerce admin need it) and for the WooCommerce Cart and "
+"Checkout blocks. <br /><strong>Note:</strong> Disabling the REST API can "
+"impact functionality of certain themes and plugins that rely on it, such as "
+"contact forms submitted by visitors."
+msgstr ""
+"Blokkeer de toegang tot de API-endpoints waarmee externe applicaties met een "
+"website kunnen communiceren. Dat kan om veiligheidsredenen, om "
+"ongeautoriseerde toegang te voorkomen of gevoelige gegevens te beschermen, "
+"of om prestatieredenen: om de serverbelasting te verminderen. De REST API "
+"blijft beschikbaar voor ingelogde gebruikers (de blok-editor en WooCommerce "
+"beheer hebben hem nodig) en voor de WooCommerce-blokken Winkelwagen en "
+"Afrekenen. <br /><strong>Let op:</strong> het uitschakelen van de REST API "
+"kan de werking beïnvloeden van thema's en plugins die ervan afhankelijk "
+"zijn, zoals contactformulieren die bezoekers versturen."
+
+#: includes/settings/class-disable-bloat-settings.php:38
+msgid "Dismiss"
+msgstr "Verbergen"
+
+#: includes/settings/class-disable-bloat-settings.php:39
+msgid "Copy"
+msgstr "Kopiëren"
+
+#: includes/settings/class-disable-bloat-settings.php:40
+msgid "Copied"
+msgstr "Gekopieerd"
+
+#: includes/settings/class-disable-bloat-settings.php:48
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#: includes/settings/class-disable-bloat-settings.php:167
+msgid ""
+"You need to <strong>activate WooCommerce</strong> to make the options below "
+"effective."
+msgstr ""
+"Je moet <strong>WooCommerce activeren</strong> om de onderstaande opties te "
+"laten werken."
+
+#: includes/settings/class-disable-bloat-wizard.php:135
+msgid "Setup wizard"
+msgstr "Installatiewizard"
+
+#. translators: 1: current step number, 2: total number of steps
+#: includes/settings/class-disable-bloat-wizard.php:213
+#, php-format
+msgid "Step %1$s of %2$s"
+msgstr "Stap %1$s van %2$s"
+
+#: includes/settings/class-disable-bloat-wizard.php:214
+msgid "Putting your suggestions together…"
+msgstr "Je suggesties worden samengesteld…"
+
+#: includes/settings/class-disable-bloat-wizard.php:215
+msgid ""
+"We could not load your suggestions. Check your connection and try again."
+msgstr ""
+"We konden je suggesties niet laden. Controleer je verbinding en probeer het "
+"opnieuw."
+
+#: includes/settings/class-disable-bloat-wizard.php:216
+msgid "Try again"
+msgstr "Opnieuw proberen"
+
+#: includes/settings/class-disable-bloat-wizard.php:217
+msgid "Applying…"
+msgstr "Bezig met toepassen…"
+
+#: includes/settings/class-disable-bloat-wizard.php:237
+msgid "Disable Bloat setup"
+msgstr "Disable Bloat instellen"
+
+#: includes/settings/class-disable-bloat-wizard.php:262
+msgid "Skip, I'll configure it myself"
+msgstr "Overslaan, ik stel het zelf in"
+
+#: includes/settings/class-disable-bloat-wizard.php:281
+msgid ""
+"The setup wizard needs JavaScript, which seems to be turned off in your "
+"browser. You can still choose every option yourself on the settings page."
+msgstr ""
+"De installatiewizard heeft JavaScript nodig, en dat lijkt in je browser "
+"uitgeschakeld te zijn. Je kunt alle opties nog steeds zelf kiezen op de "
+"instellingenpagina."
+
+#: includes/settings/class-disable-bloat-wizard.php:282
+msgid "Go to the settings"
+msgstr "Naar de instellingen"
+
+#: includes/settings/class-disable-bloat-wizard.php:296
+msgid "Let's make your site leaner"
+msgstr "Laten we je site lichter maken"
+
+#: includes/settings/class-disable-bloat-wizard.php:297
+msgid ""
+"Answer a few quick questions about your site and we will suggest which "
+"extras to switch off. It takes about a minute."
+msgstr ""
+"Beantwoord een paar korte vragen over je site, dan stellen we voor welke "
+"extra's je kunt uitschakelen. Het duurt ongeveer een minuut."
+
+#: includes/settings/class-disable-bloat-wizard.php:299
+msgid "You see every suggestion before anything changes."
+msgstr "Je ziet elke suggestie voordat er iets verandert."
+
+#: includes/settings/class-disable-bloat-wizard.php:300
+msgid "Nothing is deleted. You can switch any option back on later."
+msgstr "Er wordt niets verwijderd. Je kunt elke optie later weer inschakelen."
+
+#: includes/settings/class-disable-bloat-wizard.php:302
+msgid "Your answers from last time are already filled in."
+msgstr "Je antwoorden van de vorige keer zijn al ingevuld."
+
+#: includes/settings/class-disable-bloat-wizard.php:306
+msgid "Get started"
+msgstr "Aan de slag"
+
+#: includes/settings/class-disable-bloat-wizard.php:317
+msgid "Here is what we suggest"
+msgstr "Dit stellen we voor"
+
+#: includes/settings/class-disable-bloat-wizard.php:318
+msgid ""
+"Untick anything you want to keep as it is. You can change all of this later "
+"on the settings tabs."
+msgstr ""
+"Vink alles uit wat je wilt laten zoals het is. Je kunt dit later allemaal "
+"aanpassen op de tabbladen met instellingen."
+
+#: includes/settings/class-disable-bloat-wizard.php:321
+#: includes/settings/class-disable-bloat-wizard.php:376
+msgid "Back"
+msgstr "Terug"
+
+#: includes/settings/class-disable-bloat-wizard.php:322
+msgid "Apply"
+msgstr "Toepassen"
+
+#: includes/settings/class-disable-bloat-wizard.php:352
+msgid "Choose all that apply, or none."
+msgstr "Kies alles wat van toepassing is, of niets."
+
+#: includes/settings/class-disable-bloat-wizard.php:377
+msgid "Continue"
+msgstr "Doorgaan"
+
+#: includes/settings/class-disable-bloat-wizard.php:419
+msgid "Other"
+msgstr "Overig"
+
+#: includes/settings/class-disable-bloat-wizard.php:426
+msgid "There is nothing we would change for these answers."
+msgstr "Bij deze antwoorden zouden we niets veranderen."
+
+#: includes/settings/class-disable-bloat-wizard.php:427
+msgid ""
+"Your site can stay as it is. Go back to change your answers, or finish and "
+"look through the settings tabs yourself."
+msgstr ""
+"Je site kan blijven zoals hij is. Ga terug om je antwoorden aan te passen, "
+"of rond af en bekijk de tabbladen met instellingen zelf."
+
+#. translators: %s: number of suggested settings that can be switched on now
+#: includes/settings/class-disable-bloat-wizard.php:437
+#, php-format
+msgid "%s optimization ready to apply"
+msgid_plural "%s optimizations ready to apply"
+msgstr[0] "%s optimalisatie klaar om toe te passen"
+msgstr[1] "%s optimalisaties klaar om toe te passen"
+
+#: includes/settings/class-disable-bloat-wizard.php:439
+msgid "Everything we suggest is already switched on."
+msgstr "Alles wat we voorstellen staat al aan."
+
+#. translators: %s: number of suggested settings that need the PRO version
+#: includes/settings/class-disable-bloat-wizard.php:444
+#, php-format
+msgid "%s more with PRO"
+msgid_plural "%s more with PRO"
+msgstr[0] "Nog %s met PRO"
+msgstr[1] "Nog %s met PRO"
+
+#. translators: %s: number of suggested settings that are already switched on
+#: includes/settings/class-disable-bloat-wizard.php:460
+#, php-format
+msgid "%s suggestion is already switched on"
+msgid_plural "%s suggestions are already switched on"
+msgstr[0] "%s suggestie staat al aan"
+msgstr[1] "%s suggesties staan al aan"
+
+#. translators: %s: number of suggested settings that need the PRO version
+#: includes/settings/class-disable-bloat-wizard.php:474
+#, php-format
+msgid ""
+"%s of these suggestions is part of Disable Bloat PRO. Everything else works "
+"without it."
+msgid_plural ""
+"%s of these suggestions are part of Disable Bloat PRO. Everything else works "
+"without it."
+msgstr[0] ""
+"%s van deze suggesties hoort bij Disable Bloat PRO. Al het andere werkt ook "
+"zonder."
+msgstr[1] ""
+"%s van deze suggesties horen bij Disable Bloat PRO. Al het andere werkt ook "
+"zonder."
+
+#: includes/settings/class-disable-bloat-wizard.php:478
+msgid "See what PRO includes"
+msgstr "Bekijk wat PRO biedt"
+
+#: includes/settings/class-disable-bloat-wizard.php:538
+msgid "Already on"
+msgstr "Staat al aan"
+
+#: includes/settings/class-disable-bloat-wizard.php:540
+#: includes/settings/class-disable-bloat-wizard.php:608
+msgid "PRO"
+msgstr "PRO"
+
+#: includes/settings/class-disable-bloat-wizard.php:541
+msgid "Available in Disable Bloat PRO, not applied now."
+msgstr "Beschikbaar in Disable Bloat PRO, wordt nu niet toegepast."
+
+#: includes/settings/class-disable-bloat-wizard.php:560
+msgid "Finish"
+msgstr "Afronden"
+
+#: includes/settings/class-disable-bloat-wizard.php:560
+msgid "Finish without changes"
+msgstr "Afronden zonder wijzigingen"
+
+#. translators: %s: number of settings that will be switched on
+#: includes/settings/class-disable-bloat-wizard.php:564
+#, php-format
+msgid "Apply %s optimization"
+msgid_plural "Apply %s optimizations"
+msgstr[0] "%s optimalisatie toepassen"
+msgstr[1] "%s optimalisaties toepassen"
+
+#: includes/settings/class-disable-bloat-wizard.php:588
+msgid "Your site is set up"
+msgstr "Je site is ingesteld"
+
+#. translators: %s: number of settings that were switched on
+#: includes/settings/class-disable-bloat-wizard.php:593
+#, php-format
+msgid "We switched on %s optimization."
+msgid_plural "We switched on %s optimizations."
+msgstr[0] "We hebben %s optimalisatie ingeschakeld."
+msgstr[1] "We hebben %s optimalisaties ingeschakeld."
+
+#: includes/settings/class-disable-bloat-wizard.php:595
+msgid "No changes were needed this time."
+msgstr "Deze keer waren er geen wijzigingen nodig."
+
+#: includes/settings/class-disable-bloat-wizard.php:598
+msgid ""
+"You can change any setting at any time on the settings tabs, or run this "
+"wizard again."
+msgstr ""
+"Je kunt elke instelling altijd aanpassen op de tabbladen met instellingen, "
+"of deze wizard opnieuw doorlopen."
+
+#: includes/settings/class-disable-bloat-wizard.php:602
+msgid "Go to settings"
+msgstr "Naar instellingen"
+
+#. translators: %s: number of extra suggested settings available in PRO
+#: includes/settings/class-disable-bloat-wizard.php:611
+#, php-format
+msgid "%s more optimization fits your site"
+msgid_plural "%s more optimizations fit your site"
+msgstr[0] "Nog %s optimalisatie past bij je site"
+msgstr[1] "Nog %s optimalisaties passen bij je site"
+
+#: includes/settings/class-disable-bloat-wizard.php:614
+msgid ""
+"Based on your answers, Disable Bloat PRO can take things further. Have a "
+"look whenever it suits you."
+msgstr ""
+"Op basis van je antwoorden kan Disable Bloat PRO nog verder gaan. Kijk "
+"gerust eens wanneer het je uitkomt."
+
+#: includes/settings/class-disable-bloat-wizard.php:616
+msgid "Learn about PRO"
+msgstr "Meer over PRO"
+
+#: includes/settings/class-disable-bloat-wizard.php:645
+msgid "Your session has expired. Reload the page and try again."
+msgstr "Je sessie is verlopen. Laad de pagina opnieuw en probeer het nog eens."
+
+#~ msgid "https://disablebloat.com/"
+#~ msgstr "https://disablebloat.com/"
+
+#, php-format
+#~ msgid ""
+#~ "Get <a href=\"%s\" target=\"_blank\">Disable Bloat for WordPress & "
+#~ "WooCommerce PRO</a> to unlock the <span class=\"wcbloat-pro-label\">PRO</"
+#~ "span> options."
+#~ msgstr ""
+#~ "Upgrade naar <a href=\"%s\" target=\"_blank\">Disable Bloat for WordPress "
+#~ "& WooCommerce PRO</a> om de <span class=\"wcbloat-pro-label\">PRO</span> "
+#~ "opties te ontgrendelen."

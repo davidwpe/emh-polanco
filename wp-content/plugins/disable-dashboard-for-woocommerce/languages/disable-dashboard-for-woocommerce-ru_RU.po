@@ -1,0 +1,4450 @@
+# Translation of Plugins - Disable Bloat for WordPress &amp; WooCommerce – Speed Up &amp; Clean Up Admin - Stable (latest release) in Russian
+# This file is distributed under the same license as the Plugins - Disable Bloat for WordPress &amp; WooCommerce – Speed Up &amp; Clean Up Admin - Stable (latest release) package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Plugins - Disable Bloat for WordPress &amp; WooCommerce "
+"– Speed Up &amp; Clean Up Admin - Stable (latest release)\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/disable-dashboard-"
+"for-woocommerce\n"
+"POT-Creation-Date: 2026-12-03T06:49:01+00:00\n"
+"PO-Revision-Date: 2026-11-12\n"
+"Last-Translator: Rock Solid Plugins\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % "
+"10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.1.0\n"
+
+#. Plugin Name of the plugin
+#: disable-dashboard-for-woocommerce.php
+#: includes/settings/class-disable-bloat-settings.php:24
+msgid "Disable Bloat for WordPress & WooCommerce"
+msgstr "Disable Bloat for WordPress & WooCommerce"
+
+#. Plugin URI of the plugin
+#: disable-dashboard-for-woocommerce.php
+msgid "https://rocksolidplugins.com/plugins/disable-bloat/"
+msgstr ""
+
+#. Description of the plugin
+#: disable-dashboard-for-woocommerce.php
+msgid ""
+"All-in-One solution to speed up your WordPress & WooCommerce. Remove "
+"unnecessary features and make your site faster and cleaner."
+msgstr ""
+"Комплексное решение для ускорения WordPress и WooCommerce. Удалите ненужные "
+"функции и сделайте свой сайт быстрее и чище."
+
+#. Author of the plugin
+#: disable-dashboard-for-woocommerce.php
+#: includes/settings/class-disable-bloat-settings.php:10
+#: includes/settings/class-disable-bloat-wizard.php:259
+msgid "Disable Bloat"
+msgstr "Disable Bloat"
+
+#. Author URI of the plugin
+#: disable-dashboard-for-woocommerce.php
+msgid "https://rocksolidplugins.com/"
+msgstr ""
+
+#: disable-dashboard-for-woocommerce.php:187
+msgid "Upgrade"
+msgstr "Обновление"
+
+#: disable-dashboard-for-woocommerce.php:190
+msgid "My Account"
+msgstr "Мой аккаунт"
+
+#: includes/functions/disable-bloat-ai-crawlers_pro__premium_only.php:282
+msgid "This site already has a robots.txt file from another tool."
+msgstr "На этом сайте уже есть файл robots.txt от другого инструмента."
+
+#: includes/functions/disable-bloat-ai-crawlers_pro__premium_only.php:283
+msgid ""
+"Visitors get that file, so the choices below are not added to it. Remove the "
+"file, or add the rules to it yourself."
+msgstr ""
+"Посетители получают этот файл, поэтому выбранное ниже в него не добавляется. "
+"Удалите файл или добавьте правила в него сами."
+
+#. translators: %s: link to the llms.txt file
+#: includes/functions/disable-bloat-ai-crawlers_pro__premium_only.php:303
+#, php-format
+msgid "Your llms.txt is live: %s"
+msgstr "Ваш llms.txt доступен: %s"
+
+#: includes/functions/disable-bloat-ai-crawlers_pro__premium_only.php:307
+msgid ""
+"Your llms.txt is not available yet. Check that permalinks are not set to "
+"\"Plain\" and that the site is not hidden from search engines or in coming "
+"soon mode."
+msgstr ""
+"Ваш llms.txt пока недоступен. Проверьте, что постоянные ссылки не "
+"установлены в режим «Простые», а сайт не скрыт от поисковых систем и не "
+"находится в режиме «Скоро открытие»."
+
+#. translators: %s: plugin name
+#: includes/functions/disable-bloat-ai-crawlers_pro__premium_only.php:316
+#, php-format
+msgid "This site already has an llms.txt file, made by %s."
+msgstr "На этом сайте уже есть файл llms.txt, созданный %s."
+
+#: includes/functions/disable-bloat-ai-crawlers_pro__premium_only.php:317
+msgid "This site already has an llms.txt file from another tool."
+msgstr "На этом сайте уже есть файл llms.txt от другого инструмента."
+
+#: includes/functions/disable-bloat-ai-crawlers_pro__premium_only.php:319
+msgid ""
+"That file stays in use. To use this one instead, switch llms.txt off in the "
+"other tool and delete its file."
+msgstr ""
+"Этот файл продолжает использоваться. Чтобы использовать наш, отключите "
+"llms.txt в другом инструменте и удалите его файл."
+
+#: includes/functions/disable-bloat-feature-registry.php:43
+msgid "WooCommerce admin"
+msgstr "Админка WooCommerce"
+
+#: includes/functions/disable-bloat-feature-registry.php:44
+msgid "WooCommerce storefront speed"
+msgstr "Скорость витрины WooCommerce"
+
+#: includes/functions/disable-bloat-feature-registry.php:45
+msgid "WordPress admin clean-up"
+msgstr "Чистая админка WordPress"
+
+#: includes/functions/disable-bloat-feature-registry.php:46
+msgid "Site speed"
+msgstr "Скорость сайта"
+
+#: includes/functions/disable-bloat-feature-registry.php:47
+msgid "Security and updates"
+msgstr "Безопасность и обновления"
+
+#: includes/functions/disable-bloat-feature-registry.php:48
+msgid "Block editor"
+msgstr "Редактор блоков"
+
+#: includes/functions/disable-bloat-feature-registry.php:49
+msgid "Other plugins"
+msgstr "Другие плагины"
+
+#: includes/functions/disable-bloat-feature-registry.php:65
+#: includes/settings/class-disable-bloat-settings-main.php:29
+#: includes/settings/class-disable-bloat-settings-main.php:37
+msgid "WooCommerce Admin"
+msgstr "WooCommerce Admin"
+
+#: includes/functions/disable-bloat-feature-registry.php:66
+msgid ""
+"Switches off the WooCommerce Home screen, Analytics and activity panel, so "
+"WooCommerce admin pages load much faster."
+msgstr ""
+"Отключает главный экран, аналитику и панель активности WooCommerce, и "
+"страницы WooCommerce в админке загружаются намного быстрее."
+
+#: includes/functions/disable-bloat-feature-registry.php:74
+msgid "WooCommerce Analytics and the Home screen will no longer be available."
+msgstr "Аналитика и главный экран WooCommerce станут недоступны."
+
+#: includes/functions/disable-bloat-feature-registry.php:77
+#: includes/settings/class-disable-bloat-settings-main.php:68
+msgid "Marketing Hub"
+msgstr "Маркетинговый центр"
+
+#: includes/functions/disable-bloat-feature-registry.php:78
+msgid ""
+"Removes the WooCommerce Marketing menu and its promotions, while Coupons "
+"stay available under WooCommerce."
+msgstr ""
+"Убирает меню «Маркетинг» WooCommerce и его рекламу. Купоны остаются доступны "
+"в меню WooCommerce."
+
+#: includes/functions/disable-bloat-feature-registry.php:88
+#: includes/settings/class-disable-bloat-settings-main.php:90
+msgid "WooCommerce.com notice"
+msgstr "Уведомление WooCommerce.com"
+
+#: includes/functions/disable-bloat-feature-registry.php:89
+msgid ""
+"Hides the recurring notice asking you to connect your store to "
+"WooCommerce.com."
+msgstr ""
+"Скрывает повторяющееся уведомление с просьбой подключить магазин к "
+"WooCommerce.com."
+
+#: includes/functions/disable-bloat-feature-registry.php:96
+msgid ""
+"If you bought extensions on WooCommerce.com, keep your store connected so "
+"they still get updates."
+msgstr ""
+"Если вы покупали расширения на WooCommerce.com, оставьте магазин "
+"подключённым, чтобы они продолжали обновляться."
+
+#: includes/functions/disable-bloat-feature-registry.php:99
+#: includes/settings/class-disable-bloat-settings-main.php:104
+msgid "Marketplace Suggestions"
+msgstr "Предложения каталога"
+
+#: includes/functions/disable-bloat-feature-registry.php:100
+msgid ""
+"Stops WooCommerce showing extension adverts on your product and order "
+"screens and fetching them from WooCommerce.com."
+msgstr ""
+"WooCommerce перестаёт загружать с WooCommerce.com рекламу расширений и "
+"показывать её на экранах товаров и заказов."
+
+#: includes/functions/disable-bloat-feature-registry.php:109
+#: includes/settings/class-disable-bloat-settings-main.php:118
+msgid "Extensions & My Subscriptions submenus"
+msgstr "Разделы расширений и подпискок"
+
+#: includes/functions/disable-bloat-feature-registry.php:110
+msgid ""
+"Removes the Extensions marketplace and My Subscriptions entries from the "
+"WooCommerce menu, so the menu only shows what you use."
+msgstr ""
+"Убирает пункты «Расширения» и «Мои подписки» из меню WooCommerce, чтобы в "
+"нём осталось только то, чем вы пользуетесь."
+
+#: includes/functions/disable-bloat-feature-registry.php:117
+msgid ""
+"You need the My Subscriptions screen to connect paid WooCommerce.com "
+"extensions for updates."
+msgstr ""
+"Экран «Мои подписки» нужен, чтобы подключить платные расширения с "
+"WooCommerce.com для получения обновлений."
+
+#: includes/functions/disable-bloat-feature-registry.php:120
+#: includes/settings/class-disable-bloat-settings-main.php:132
+msgid "Recommended shipping solutions metabox"
+msgstr "Метабокс рекомендуемых решений для доставки"
+
+#: includes/functions/disable-bloat-feature-registry.php:121
+msgid ""
+"Hides the box advertising shipping extensions on the WooCommerce shipping "
+"settings."
+msgstr ""
+"Скрывает блок с рекламой расширений доставки в настройках доставки "
+"WooCommerce."
+
+#: includes/functions/disable-bloat-feature-registry.php:130
+#: includes/settings/class-disable-bloat-settings-main.php:146
+msgid "Recommended payments solutions metabox"
+msgstr "Метабокс рекомендуемых платежных решений"
+
+#: includes/functions/disable-bloat-feature-registry.php:131
+msgid ""
+"Hides the box advertising payment providers on the WooCommerce payment "
+"settings."
+msgstr ""
+"Скрывает блок с рекламой платёжных сервисов в настройках платежей "
+"WooCommerce."
+
+#: includes/functions/disable-bloat-feature-registry.php:140
+#: includes/settings/class-disable-bloat-settings-main.php:160
+msgid "Hide marketplace link on the Payments Settings screen"
+msgstr "Скрыть ссылку на каталог в разделе настроек платежей"
+
+#: includes/functions/disable-bloat-feature-registry.php:141
+msgid ""
+"Hides the link to more paid payment extensions below your payment methods."
+msgstr ""
+"Скрывает ссылку на другие платные платёжные расширения под списком способов "
+"оплаты."
+
+#: includes/functions/disable-bloat-feature-registry.php:150
+#: includes/settings/class-disable-bloat-settings-main.php:176
+msgid "Payments menu"
+msgstr "Меню «Платежи»"
+
+#: includes/functions/disable-bloat-feature-registry.php:151
+msgid ""
+"Removes the extra Payments menu item that advertises WooPayments, while your "
+"payment settings stay where they are."
+msgstr ""
+"Убирает лишний пункт меню «Платежи» с рекламой WooPayments. Настройки "
+"платежей остаются на своём месте."
+
+#: includes/functions/disable-bloat-feature-registry.php:160
+#: includes/settings/class-disable-bloat-settings-main.php:192
+msgid "Disable WooCommerce guide emails"
+msgstr "Отключение рассылки писем с инструкциями по WooCommerce"
+
+#: includes/functions/disable-bloat-feature-registry.php:161
+msgid "Stops WooCommerce sending you emails with store setup tips."
+msgstr ""
+"WooCommerce перестаёт присылать вам письма с советами по настройке магазина."
+
+#: includes/functions/disable-bloat-feature-registry.php:171
+#: includes/settings/class-disable-bloat-settings-main.php:206
+msgid "Remove the \"Get the app\" footer from emails"
+msgstr "Удаление ссылки «Получить приложение» из подвала электрописем"
+
+#: includes/functions/disable-bloat-feature-registry.php:172
+msgid ""
+"Removes the WooCommerce mobile app advert from the bottom of your new order "
+"emails."
+msgstr ""
+"Убирает рекламу мобильного приложения WooCommerce из нижней части писем о "
+"новых заказах."
+
+#: includes/functions/disable-bloat-feature-registry.php:181
+#: includes/settings/class-disable-bloat-settings-main.php:228
+msgid "WooCommerce Status Meta Box"
+msgstr "Мета-блок статуса WooCommerce"
+
+#: includes/functions/disable-bloat-feature-registry.php:182
+msgid ""
+"Removes the WooCommerce sales summary box from the WordPress dashboard, so "
+"the dashboard loads faster."
+msgstr ""
+"Убирает блок со сводкой продаж WooCommerce из консоли WordPress, и консоль "
+"загружается быстрее."
+
+#: includes/functions/disable-bloat-feature-registry.php:192
+#: includes/settings/class-disable-bloat-settings-main.php:242
+msgid "WooCommerce Dashboard Setup Widget"
+msgstr "Виджет настройки панели инструментов WooCommerce"
+
+#: includes/functions/disable-bloat-feature-registry.php:193
+msgid "Removes the WooCommerce setup checklist from the WordPress dashboard."
+msgstr "Убирает список шагов настройки WooCommerce из консоли WordPress."
+
+#: includes/functions/disable-bloat-feature-registry.php:202
+#: includes/settings/class-disable-bloat-settings-main.php:256
+#: includes/settings/class-disable-bloat-settings-main.php:739
+msgid "Disable new WooCommerce product editor"
+msgstr "Отключение нового редактора товаров WooCommerce"
+
+#: includes/functions/disable-bloat-feature-registry.php:203
+msgid ""
+"Keeps the familiar product edit screen instead of the experimental block-"
+"based product editor."
+msgstr ""
+"Оставляет привычный экран редактирования товара вместо экспериментального "
+"блочного редактора товаров."
+
+#: includes/functions/disable-bloat-feature-registry.php:213
+#: includes/settings/class-disable-bloat-settings-main.php:270
+#: includes/settings/class-disable-bloat-settings-main.php:284
+msgid "WooCommerce Blocks (back-end)"
+msgstr "Блоки WooCommerce (бэкэнд)"
+
+#: includes/functions/disable-bloat-feature-registry.php:214
+msgid ""
+"Stops WooCommerce block files loading in the editor, so editing pages and "
+"posts is faster."
+msgstr ""
+"Файлы блоков WooCommerce больше не загружаются в редакторе, и страницы и "
+"записи редактируются быстрее."
+
+#: includes/functions/disable-bloat-feature-registry.php:222
+msgid "WooCommerce blocks can no longer be added in the editor."
+msgstr "Блоки WooCommerce больше нельзя будет добавлять в редакторе."
+
+#: includes/functions/disable-bloat-feature-registry.php:225
+#: includes/settings/class-disable-bloat-settings-main.php:300
+msgid "Usage tracking and remote logging"
+msgstr "Отслеживание использования и удалённое журналирование"
+
+#: includes/functions/disable-bloat-feature-registry.php:226
+msgid ""
+"Stops WooCommerce sending usage data and error logs about your store to "
+"WooCommerce.com."
+msgstr ""
+"WooCommerce перестаёт отправлять на WooCommerce.com данные об использовании "
+"и журналы ошибок вашего магазина."
+
+#: includes/functions/disable-bloat-feature-registry.php:235
+#: includes/settings/class-disable-bloat-settings-main.php:310
+msgid "Store visibility badge"
+msgstr "Значок видимости магазина"
+
+#: includes/functions/disable-bloat-feature-registry.php:236
+msgid ""
+"Removes the \"Live\" or \"Coming soon\" label next to your site name in the "
+"admin bar."
+msgstr ""
+"Убирает метку «Live» или «Coming soon» рядом с названием сайта в панели "
+"администратора."
+
+#: includes/functions/disable-bloat-feature-registry.php:243
+msgid ""
+"You will no longer see at a glance whether your store is in Coming soon mode."
+msgstr ""
+"Вы больше не сможете сразу увидеть, включён ли в магазине режим «Скоро "
+"открытие»."
+
+#: includes/functions/disable-bloat-feature-registry.php:246
+#: includes/settings/class-disable-bloat-settings-main.php:320
+msgid "Shipping Label meta box"
+msgstr "Метабокс «Shipping Label»"
+
+#: includes/functions/disable-bloat-feature-registry.php:247
+msgid "Removes the WooCommerce Shipping advert from the order edit screen."
+msgstr "Убирает рекламу WooCommerce Shipping с экрана редактирования заказа."
+
+#: includes/functions/disable-bloat-feature-registry.php:259
+#: includes/settings/class-disable-bloat-settings-main.php:336
+msgid "WooCommerce Widgets"
+msgstr "Виджеты WooCommerce"
+
+#: includes/functions/disable-bloat-feature-registry.php:260
+msgid ""
+"Unloads the WooCommerce sidebar widgets you do not use, which takes some "
+"load off every page."
+msgstr ""
+"Отключает неиспользуемые виджеты WooCommerce для боковой панели, что немного "
+"разгружает каждую страницу."
+
+#: includes/functions/disable-bloat-feature-registry.php:268
+msgid "WooCommerce widgets such as product filters disappear from sidebars."
+msgstr ""
+"Виджеты WooCommerce, например фильтры товаров, исчезнут из боковых панелей."
+
+#: includes/functions/disable-bloat-feature-registry.php:271
+#: includes/settings/class-disable-bloat-settings-main.php:350
+msgid "WooCommerce scripts and styles"
+msgstr "Скрипты и стили WooCommerce"
+
+#: includes/functions/disable-bloat-feature-registry.php:272
+msgid ""
+"Loads WooCommerce files only on shop, product, cart, checkout and account "
+"pages, so your other pages are lighter."
+msgstr ""
+"Загружает файлы WooCommerce только на страницах магазина, товаров, корзины, "
+"оформления заказа и аккаунта, поэтому остальные страницы становятся легче."
+
+#: includes/functions/disable-bloat-feature-registry.php:279
+msgid ""
+"Products shown on other pages, such as your homepage, may lose their shop "
+"styling."
+msgstr ""
+"Товары на других страницах, например на главной, могут потерять оформление "
+"магазина."
+
+#: includes/functions/disable-bloat-feature-registry.php:282
+#: includes/settings/class-disable-bloat-settings-main.php:364
+msgid "WooCommerce Cart Fragments"
+msgstr "Фрагменты корзины"
+
+#: includes/functions/disable-bloat-feature-registry.php:283
+msgid ""
+"Stops the cart checking for updates in the background on every page, which "
+"saves a server request per page view."
+msgstr ""
+"Корзина больше не проверяет обновления в фоне на каждой странице, что "
+"экономит один запрос к серверу при каждом просмотре."
+
+#: includes/functions/disable-bloat-feature-registry.php:290
+msgid ""
+"A mini cart in your header may show an outdated total until the page is "
+"reloaded."
+msgstr ""
+"Мини-корзина в шапке сайта может показывать устаревшую сумму, пока страница "
+"не будет перезагружена."
+
+#: includes/functions/disable-bloat-feature-registry.php:293
+#: includes/settings/class-disable-bloat-settings-main.php:378
+msgid "WooCommerce Blocks (front-end)"
+msgstr "Блоки во фронтенде"
+
+#: includes/functions/disable-bloat-feature-registry.php:294
+msgid ""
+"Stops about 200 KB of WooCommerce block styles loading on pages that do not "
+"use them, while cart and checkout keep theirs."
+msgstr ""
+"Около 200 КБ стилей блоков WooCommerce больше не загружаются на страницах, "
+"где они не нужны. Корзина и оформление заказа свои стили сохраняют."
+
+#: includes/functions/disable-bloat-feature-registry.php:302
+msgid ""
+"WooCommerce blocks outside cart and checkout, such as a mini cart, will look "
+"broken."
+msgstr ""
+"Блоки WooCommerce вне корзины и оформления заказа, например мини-корзина, "
+"будут отображаться неправильно."
+
+#: includes/functions/disable-bloat-feature-registry.php:305
+#: includes/settings/class-disable-bloat-settings-main.php:392
+msgid "Stripe scripts"
+msgstr "Скрипты Stripe"
+
+#: includes/functions/disable-bloat-feature-registry.php:306
+msgid ""
+"Stops Stripe loading its payment button scripts on every product page, so "
+"product pages load faster."
+msgstr ""
+"Stripe больше не загружает скрипты платёжных кнопок на каждой странице "
+"товара, и страницы товаров открываются быстрее."
+
+#: includes/functions/disable-bloat-feature-registry.php:313
+msgid ""
+"Apple Pay and Google Pay buttons no longer show on product pages, only in "
+"cart and checkout."
+msgstr ""
+"Кнопки Apple Pay и Google Pay будут показываться только в корзине и при "
+"оформлении заказа, а не на страницах товаров."
+
+#: includes/functions/disable-bloat-feature-registry.php:316
+#: includes/settings/class-disable-bloat-settings-main.php:408
+msgid "Order Attribution tracking"
+msgstr "Отслеживание атрибуции заказов"
+
+#: includes/functions/disable-bloat-feature-registry.php:317
+msgid ""
+"Removes two tracking scripts and their cookies from every page of your store."
+msgstr ""
+"Убирает два скрипта отслеживания и их файлы cookie со всех страниц магазина."
+
+#: includes/functions/disable-bloat-feature-registry.php:325
+msgid "New orders will no longer show where the customer came from."
+msgstr "В новых заказах больше не будет видно, откуда пришёл покупатель."
+
+#: includes/functions/disable-bloat-feature-registry.php:328
+#: includes/settings/class-disable-bloat-settings-main.php:419
+msgid "Auto-inserted blocks"
+msgstr "Автоматически вставляемые блоки"
+
+#: includes/functions/disable-bloat-feature-registry.php:329
+msgid ""
+"Stops WooCommerce adding a mini cart and account icon to your block theme "
+"header with their scripts."
+msgstr ""
+"WooCommerce больше не добавляет в шапку блочной темы мини-корзину и значок "
+"аккаунта вместе с их скриптами."
+
+#: includes/functions/disable-bloat-feature-registry.php:337
+msgid "If WooCommerce placed a mini cart in your header, it may disappear."
+msgstr "Если WooCommerce добавил мини-корзину в шапку, она может исчезнуть."
+
+#: includes/functions/disable-bloat-feature-registry.php:342
+#: includes/settings/class-disable-bloat-settings-admin.php:38
+#: includes/settings/class-disable-bloat-settings-admin.php:226
+msgid "Hide update notice for non-admin users"
+msgstr ""
+"Скрыть уведомление об обновлении для пользователей без прав администратора"
+
+#: includes/functions/disable-bloat-feature-registry.php:343
+msgid ""
+"Hides WordPress update notices from editors and shop staff, who cannot "
+"install updates anyway."
+msgstr ""
+"Скрывает уведомления об обновлениях WordPress от редакторов и менеджеров "
+"магазина, которые всё равно не могут устанавливать обновления."
+
+#: includes/functions/disable-bloat-feature-registry.php:352
+#: includes/settings/class-disable-bloat-settings-admin.php:52
+msgid "Disable Autosave"
+msgstr "Отключение автосохранения"
+
+#: includes/functions/disable-bloat-feature-registry.php:353
+msgid ""
+"Stops the editor saving a draft every minute, which reduces server requests "
+"while you write."
+msgstr ""
+"Редактор больше не сохраняет черновик каждую минуту, и во время работы к "
+"серверу уходит меньше запросов."
+
+#: includes/functions/disable-bloat-feature-registry.php:359
+msgid "Unsaved changes are lost if your browser or connection fails."
+msgstr ""
+"Несохранённые изменения пропадут, если браузер или подключение к интернету "
+"даст сбой."
+
+#: includes/functions/disable-bloat-feature-registry.php:362
+#: includes/settings/class-disable-bloat-settings-admin.php:69
+msgid "Notices from other plugins"
+msgstr "Уведомления других плагинов"
+
+#: includes/functions/disable-bloat-feature-registry.php:363
+msgid ""
+"Hides the banners and promotions other plugins and your theme add to the top "
+"of admin screens."
+msgstr ""
+"Скрывает баннеры и рекламу, которые другие плагины и ваша тема добавляют "
+"вверху экранов админки."
+
+#: includes/functions/disable-bloat-feature-registry.php:369
+msgid "Notices that mention words like payment, error or expired stay visible."
+msgstr ""
+"Уведомления, в которых упоминаются оплата, ошибки или истёкший срок, "
+"остаются видимыми."
+
+#: includes/functions/disable-bloat-feature-registry.php:372
+#: includes/settings/class-disable-bloat-settings-admin.php:91
+msgid "Disable WordPress Dashboard widgets"
+msgstr "Отключение виджетов панели управления WordPress"
+
+#: includes/functions/disable-bloat-feature-registry.php:373
+msgid ""
+"Removes the Welcome panel, Quick Draft and the WordPress Events and News "
+"feed, so your dashboard loads faster."
+msgstr ""
+"Убирает панель приветствия, «Быстрый черновик» и ленту «Новости и "
+"мероприятия WordPress», и консоль загружается быстрее."
+
+#: includes/functions/disable-bloat-feature-registry.php:382
+#: includes/settings/class-disable-bloat-settings-admin.php:105
+msgid "WordPress logo in the admin bar"
+msgstr "Логотип WordPress в панели администратора"
+
+#: includes/functions/disable-bloat-feature-registry.php:383
+msgid ""
+"Removes the WordPress logo and its menu from the admin bar, so the admin "
+"looks like your own."
+msgstr ""
+"Убирает логотип WordPress и его меню из панели администратора, чтобы админка "
+"выглядела как ваша собственная."
+
+#: includes/functions/disable-bloat-feature-registry.php:392
+#: includes/settings/class-disable-bloat-settings-admin.php:119
+msgid "Admin footer text"
+msgstr "Текст подвала администратора"
+
+#: includes/functions/disable-bloat-feature-registry.php:393
+msgid ""
+"Removes the \"Thank you for creating with WordPress\" line and version "
+"number from the bottom of admin screens."
+msgstr ""
+"Убирает строку «Спасибо вам за творчество с WordPress» и номер версии внизу "
+"экранов админки."
+
+#: includes/functions/disable-bloat-feature-registry.php:402
+#: includes/settings/class-disable-bloat-settings-admin.php:141
+msgid "Hide WordPress logo on the Login Page"
+msgstr "Скрыть логотип WordPress на странице входа в систему"
+
+#: includes/functions/disable-bloat-feature-registry.php:403
+msgid ""
+"Removes the WordPress logo from your login page, so your clients do not see "
+"WordPress branding."
+msgstr ""
+"Убирает логотип WordPress со страницы входа, чтобы ваши клиенты не видели "
+"символику WordPress."
+
+#: includes/functions/disable-bloat-feature-registry.php:412
+#: includes/settings/class-disable-bloat-settings-admin.php:155
+msgid "Change the Logo Link"
+msgstr "Изменить ссылку на логотип"
+
+#: includes/functions/disable-bloat-feature-registry.php:413
+msgid ""
+"Makes the logo on your login page link to your own homepage instead of "
+"WordPress.org."
+msgstr ""
+"Логотип на странице входа будет вести на главную страницу вашего сайта, а не "
+"на WordPress.org."
+
+#: includes/functions/disable-bloat-feature-registry.php:422
+#: includes/settings/class-disable-bloat-settings-admin.php:169
+msgid "Change the Logo title parameter"
+msgstr "Изменение параметра названия логотипа"
+
+#: includes/functions/disable-bloat-feature-registry.php:423
+msgid ""
+"Shows your site name instead of \"Powered by WordPress\" on the login page "
+"logo."
+msgstr ""
+"Показывает название вашего сайта вместо «Работает на WordPress» у логотипа "
+"на странице входа."
+
+#: includes/functions/disable-bloat-feature-registry.php:432
+#: includes/settings/class-disable-bloat-settings-admin.php:183
+#: includes/settings/class-disable-bloat-settings-admin.php:391
+msgid "Disable WordPress Login Language Switcher"
+msgstr "Отключение переключателя языка формы входа в WordPress"
+
+#: includes/functions/disable-bloat-feature-registry.php:433
+msgid ""
+"Removes the language dropdown from the login page for a simpler login screen."
+msgstr "Убирает выбор языка со страницы входа, чтобы она выглядела проще."
+
+#: includes/functions/disable-bloat-feature-registry.php:439
+msgid "Users can still choose their language in their profile."
+msgstr "Пользователи по-прежнему могут выбрать язык в своём профиле."
+
+#: includes/functions/disable-bloat-feature-registry.php:444
+#: includes/settings/class-disable-bloat-settings-performance.php:38
+msgid "Password Strength Meter"
+msgstr "Надежность пароля"
+
+#: includes/functions/disable-bloat-feature-registry.php:445
+msgid ""
+"Stops a 400 KB password checker loading on pages where nobody sets a "
+"password."
+msgstr ""
+"Проверка надёжности пароля размером 400 КБ больше не загружается на "
+"страницах, где никто не задаёт пароль."
+
+#: includes/functions/disable-bloat-feature-registry.php:453
+#: includes/settings/class-disable-bloat-settings-performance.php:52
+msgid "Comments scripts"
+msgstr "Скрипты комментариев"
+
+#: includes/functions/disable-bloat-feature-registry.php:454
+msgid ""
+"Loads the comment reply script only on pages that have comments, so other "
+"pages are lighter."
+msgstr ""
+"Загружает скрипт ответов на комментарии только на страницах с комментариями, "
+"поэтому остальные страницы становятся легче."
+
+#: includes/functions/disable-bloat-feature-registry.php:462
+#: includes/settings/class-disable-bloat-settings-performance.php:66
+msgid "Auto-linking URLs in comments"
+msgstr "Автоматические ссылки на URL-адреса в комментариях"
+
+#: includes/functions/disable-bloat-feature-registry.php:463
+msgid ""
+"Shows web addresses in comments and reviews as plain text, which makes spam "
+"links worthless and saves work on every page view."
+msgstr ""
+"Показывает веб-адреса в комментариях и отзывах обычным текстом. Спам-ссылки "
+"становятся бесполезными, а сервер делает меньше работы при каждом просмотре."
+
+#: includes/functions/disable-bloat-feature-registry.php:472
+#: includes/settings/class-disable-bloat-settings-performance.php:80
+msgid "Disable Dashicons"
+msgstr "Отключение значков панели"
+
+#: includes/functions/disable-bloat-feature-registry.php:473
+msgid ""
+"Stops the WordPress admin icon font loading for visitors, which saves a file "
+"on every page."
+msgstr ""
+"Шрифт значков админки WordPress больше не загружается для посетителей, и на "
+"каждой странице становится на один файл меньше."
+
+#: includes/functions/disable-bloat-feature-registry.php:479
+msgid "If icons go missing on your site afterwards, switch this off again."
+msgstr "Если после этого на сайте пропадут значки, выключите эту опцию."
+
+#: includes/functions/disable-bloat-feature-registry.php:482
+#: includes/settings/class-disable-bloat-settings-performance.php:94
+msgid "DNS prefetch to s.w.org"
+msgstr "Предварительное разрешение DNS для s.w.org"
+
+#: includes/functions/disable-bloat-feature-registry.php:483
+msgid ""
+"Removes the hints that make browsers look up WordPress.org servers on every "
+"page."
+msgstr ""
+"Убирает подсказки, из-за которых браузеры на каждой странице заранее ищут "
+"серверы WordPress.org."
+
+#: includes/functions/disable-bloat-feature-registry.php:491
+#: includes/settings/class-disable-bloat-settings-performance.php:108
+#: includes/settings/class-disable-bloat-settings-performance.php:390
+msgid "Disable jQuery Migrate"
+msgstr "Отключение миграции jQuery"
+
+#: includes/functions/disable-bloat-feature-registry.php:492
+msgid ""
+"Stops an old compatibility script loading on every page, so pages load a "
+"little faster."
+msgstr ""
+"Старый скрипт совместимости больше не загружается на каждой странице, и "
+"страницы открываются немного быстрее."
+
+#: includes/functions/disable-bloat-feature-registry.php:498
+msgid ""
+"Older themes or plugins may stop working properly, so check your site "
+"afterwards."
+msgstr ""
+"Старые темы или плагины могут начать работать неправильно, поэтому после "
+"включения проверьте сайт."
+
+#: includes/functions/disable-bloat-feature-registry.php:501
+#: includes/settings/class-disable-bloat-settings-performance.php:136
+msgid "WordPress & WooCommerce Meta Generator Tag"
+msgstr "Мета-генератор тегов WordPress и WooCommerce"
+
+#: includes/functions/disable-bloat-feature-registry.php:502
+msgid ""
+"Hides your WordPress and WooCommerce version numbers from your page source, "
+"so bots cannot read them there."
+msgstr ""
+"Скрывает номера версий WordPress и WooCommerce в исходном коде страниц, "
+"чтобы боты не могли их там прочитать."
+
+#: includes/functions/disable-bloat-feature-registry.php:510
+#: includes/settings/class-disable-bloat-settings-performance.php:150
+msgid "Emoji styles and scripts"
+msgstr "Стили и сценарии Emoji"
+
+#: includes/functions/disable-bloat-feature-registry.php:511
+msgid ""
+"Stops WordPress loading emoji scripts on every page, so pages are lighter, "
+"while emojis keep working in modern browsers."
+msgstr ""
+"WordPress больше не загружает скрипты эмодзи на каждой странице, и страницы "
+"становятся легче. В современных браузерах эмодзи продолжают работать."
+
+#: includes/functions/disable-bloat-feature-registry.php:519
+#: includes/settings/class-disable-bloat-settings-performance.php:164
+#: includes/settings/class-disable-bloat-settings-performance.php:565
+msgid "Disable wp-embed"
+msgstr "Отключение wp-embed"
+
+#: includes/functions/disable-bloat-feature-registry.php:520
+msgid ""
+"Stops the embed script and embed checks loading on your pages, so pages load "
+"faster."
+msgstr ""
+"Скрипт встраивания и проверки встраиваний больше не загружаются на "
+"страницах, и страницы открываются быстрее."
+
+#: includes/functions/disable-bloat-feature-registry.php:529
+#: includes/settings/class-disable-bloat-settings-performance.php:180
+msgid "Speculative loading"
+msgstr "Спекулятивная загрузка"
+
+#: includes/functions/disable-bloat-feature-registry.php:530
+msgid ""
+"Stops browsers loading pages in advance that visitors never open, which "
+"lowers server load and keeps your statistics clean."
+msgstr ""
+"Браузеры больше не загружают заранее страницы, которые посетители так и не "
+"открывают. Это снижает нагрузку на сервер и не искажает статистику."
+
+#: includes/functions/disable-bloat-feature-registry.php:538
+#: includes/settings/class-disable-bloat-settings-performance.php:191
+msgid "Image auto-sizes CSS"
+msgstr "CSS для auto-sizes изображений"
+
+#: includes/functions/disable-bloat-feature-registry.php:539
+msgid "Removes a piece of inline CSS for lazy-loaded images from every page."
+msgstr ""
+"Убирает со всех страниц встроенный фрагмент CSS для изображений с отложенной "
+"загрузкой."
+
+#: includes/functions/disable-bloat-feature-registry.php:545
+msgid ""
+"Only useful when your theme or an image plugin already sets image sizes."
+msgstr ""
+"Имеет смысл, только если ваша тема или плагин для изображений уже задаёт их "
+"размеры."
+
+#: includes/functions/disable-bloat-feature-registry.php:548
+#: includes/settings/class-disable-bloat-settings-performance.php:202
+msgid "Global styles (classic themes)"
+msgstr "Глобальные стили (классические темы)"
+
+#: includes/functions/disable-bloat-feature-registry.php:549
+msgid ""
+"Removes block editor styles that WordPress adds to every page of a classic "
+"theme, so pages are lighter."
+msgstr ""
+"Убирает стили редактора блоков, которые WordPress добавляет на каждую "
+"страницу классической темы, и страницы становятся легче."
+
+#: includes/functions/disable-bloat-feature-registry.php:556
+msgid ""
+"Colors and button styles chosen in the block editor will no longer apply."
+msgstr ""
+"Цвета и стили кнопок, выбранные в редакторе блоков, перестанут применяться."
+
+#: includes/functions/disable-bloat-feature-registry.php:559
+#: includes/settings/class-disable-bloat-settings-performance.php:219
+msgid "RSS Feed Links"
+msgstr "Ссылки на RSS-канал"
+
+#: includes/functions/disable-bloat-feature-registry.php:560
+msgid ""
+"Removes the feed links from the head of every page, as your site has no blog "
+"to follow."
+msgstr ""
+"Убирает ссылки на RSS-каналы из раздела head каждой страницы, ведь на вашем "
+"сайте нет блога, на который можно подписаться."
+
+#: includes/functions/disable-bloat-feature-registry.php:569
+#: includes/settings/class-disable-bloat-settings-performance.php:233
+msgid "RSS feeds"
+msgstr "RSS-каналы"
+
+#: includes/functions/disable-bloat-feature-registry.php:570
+msgid "Switches off all RSS feeds, so they cannot be scraped or crawled."
+msgstr ""
+"Отключает все RSS-каналы, чтобы их нельзя было копировать или сканировать."
+
+#: includes/functions/disable-bloat-feature-registry.php:576
+msgid ""
+"Newsletter tools and other services that read your feed will stop working."
+msgstr ""
+"Сервисы рассылок и другие сервисы, которые читают ваш канал, перестанут "
+"работать."
+
+#: includes/functions/disable-bloat-feature-registry.php:579
+#: includes/settings/class-disable-bloat-settings-performance.php:247
+msgid "Feed Generator Tag"
+msgstr "Тэг генератора ленты"
+
+#: includes/functions/disable-bloat-feature-registry.php:580
+msgid "Hides your WordPress version number from your RSS feeds."
+msgstr "Скрывает номер версии WordPress в ваших RSS-каналах."
+
+#: includes/functions/disable-bloat-feature-registry.php:588
+#: includes/settings/class-disable-bloat-settings-performance.php:261
+msgid "Windows Live Writer"
+msgstr "Windows Live Writer"
+
+#: includes/functions/disable-bloat-feature-registry.php:589
+msgid ""
+"Removes a link for a discontinued Windows blogging app from the head of "
+"every page."
+msgstr ""
+"Убирает из раздела head каждой страницы ссылку для давно закрытого "
+"приложения для блогов под Windows."
+
+#: includes/functions/disable-bloat-feature-registry.php:597
+#: includes/settings/class-disable-bloat-settings-performance.php:275
+#: includes/settings/class-disable-bloat-settings-performance.php:289
+msgid "RSD Link"
+msgstr "RSD ссылка"
+
+#: includes/functions/disable-bloat-feature-registry.php:598
+msgid "Removes a link for desktop blogging apps from the head of every page."
+msgstr ""
+"Убирает из раздела head каждой страницы ссылку для настольных приложений для "
+"блогов."
+
+#: includes/functions/disable-bloat-feature-registry.php:606
+#: includes/settings/class-disable-bloat-settings-performance.php:303
+msgid "Shortlink"
+msgstr "Короткая ссылка"
+
+#: includes/functions/disable-bloat-feature-registry.php:607
+msgid ""
+"Removes the unused short link from the head of every page and from page "
+"headers."
+msgstr ""
+"Убирает неиспользуемую короткую ссылку из раздела head и из HTTP-заголовков "
+"каждой страницы."
+
+#: includes/functions/disable-bloat-feature-registry.php:617
+#: includes/settings/class-disable-bloat-settings-wpcore.php:38
+msgid "Themes auto-updates"
+msgstr "Автообновление тем"
+
+#: includes/functions/disable-bloat-feature-registry.php:618
+msgid ""
+"Lets you decide when themes are updated, so an update never changes your "
+"site unexpectedly."
+msgstr ""
+"Вы сами решаете, когда обновлять темы, и обновление никогда не изменит сайт "
+"неожиданно."
+
+#: includes/functions/disable-bloat-feature-registry.php:624
+#: includes/functions/disable-bloat-feature-registry.php:634
+msgid "You will have to install security updates yourself."
+msgstr "Обновления безопасности придётся устанавливать самостоятельно."
+
+#: includes/functions/disable-bloat-feature-registry.php:627
+#: includes/settings/class-disable-bloat-settings-wpcore.php:52
+msgid "Plugins auto-updates"
+msgstr "Автообновление плагинов"
+
+#: includes/functions/disable-bloat-feature-registry.php:628
+msgid ""
+"Lets you decide when plugins are updated, so an update never changes your "
+"site unexpectedly."
+msgstr ""
+"Вы сами решаете, когда обновлять плагины, и обновление никогда не изменит "
+"сайт неожиданно."
+
+#: includes/functions/disable-bloat-feature-registry.php:637
+#: includes/settings/class-disable-bloat-settings-wpcore.php:66
+msgid "WordPress core updates"
+msgstr "Обновления ядра WordPress"
+
+#: includes/functions/disable-bloat-feature-registry.php:638
+msgid ""
+"Stops WordPress checking for and installing core updates, for sites where "
+"updates are handled by a developer or host."
+msgstr ""
+"WordPress перестаёт проверять и устанавливать обновления ядра. Подходит для "
+"сайтов, которые обновляет разработчик или хостинг."
+
+#: includes/functions/disable-bloat-feature-registry.php:644
+msgid ""
+"Your site will not get WordPress security updates unless someone installs "
+"them."
+msgstr ""
+"Сайт не будет получать обновления безопасности WordPress, пока их кто-нибудь "
+"не установит."
+
+#: includes/functions/disable-bloat-feature-registry.php:647
+#: includes/settings/class-disable-bloat-settings-wpcore.php:88
+msgid "File Editor"
+msgstr "Редактор файлов"
+
+#: includes/functions/disable-bloat-feature-registry.php:648
+msgid ""
+"Removes the theme and plugin code editors from the admin, so nobody can "
+"break or hack the site from there."
+msgstr ""
+"Убирает из админки редакторы кода тем и плагинов, чтобы через них никто не "
+"смог сломать или взломать сайт."
+
+#: includes/functions/disable-bloat-feature-registry.php:656
+#: includes/settings/class-disable-bloat-settings-wpcore.php:102
+msgid "Post revisions"
+msgstr "Редакции записей"
+
+#: includes/functions/disable-bloat-feature-registry.php:657
+msgid ""
+"Stops WordPress storing a copy of every saved post and page, which keeps "
+"your database smaller."
+msgstr ""
+"WordPress больше не хранит копию каждой сохранённой записи и страницы, и "
+"база данных остаётся меньше."
+
+#: includes/functions/disable-bloat-feature-registry.php:663
+msgid "You can no longer restore an earlier version of a post or page."
+msgstr "Восстановить предыдущую версию записи или страницы будет нельзя."
+
+#: includes/functions/disable-bloat-feature-registry.php:666
+#: includes/settings/class-disable-bloat-settings-wpcore.php:116
+msgid "Application Passwords"
+msgstr "Пароли приложений"
+
+#: includes/functions/disable-bloat-feature-registry.php:667
+msgid ""
+"Closes a way for outside apps to log in to your site, for when no app needs "
+"it."
+msgstr ""
+"Закрывает внешним приложениям один из способов входа на сайт, если ни одному "
+"приложению он не нужен."
+
+#: includes/functions/disable-bloat-feature-registry.php:679
+#: includes/settings/class-disable-bloat-settings-wpcore.php:130
+#: includes/settings/class-disable-bloat-settings-wpcore.php:314
+msgid "Remove script/style version parameter"
+msgstr "Удаление параметра версии скрипта/стиля"
+
+#: includes/functions/disable-bloat-feature-registry.php:680
+msgid ""
+"Hides the version numbers of your themes and plugins from the file links in "
+"your pages."
+msgstr ""
+"Скрывает номера версий тем и плагинов в ссылках на файлы на ваших страницах."
+
+#: includes/functions/disable-bloat-feature-registry.php:686
+msgid ""
+"After an update, visitors may keep seeing old cached files until their "
+"browser refreshes them."
+msgstr ""
+"После обновления посетители могут видеть старые файлы из кеша, пока браузер "
+"их не обновит."
+
+#: includes/functions/disable-bloat-feature-registry.php:689
+#: includes/settings/class-disable-bloat-settings-wpcore.php:146
+msgid "AI features"
+msgstr "Функции ИИ"
+
+#: includes/functions/disable-bloat-feature-registry.php:690
+msgid ""
+"Switches off the built-in WordPress AI features and connectors that you do "
+"not use."
+msgstr ""
+"Отключает встроенные функции ИИ и коннекторы WordPress, которыми вы не "
+"пользуетесь."
+
+#: includes/functions/disable-bloat-feature-registry.php:696
+msgid "Plugins that use the WordPress AI features will stop offering them."
+msgstr ""
+"Плагины, которые используют функции ИИ WordPress, перестанут их предлагать."
+
+#: includes/functions/disable-bloat-feature-registry.php:699
+#: includes/settings/class-disable-bloat-settings-wpcore.php:162
+msgid "XML-RPC API"
+msgstr "API XML-RPC"
+
+#: includes/functions/disable-bloat-feature-registry.php:700
+msgid ""
+"Closes an old remote access door that is a common target for password "
+"guessing attacks."
+msgstr ""
+"Закрывает старый канал удалённого доступа, через который часто пытаются "
+"подобрать пароли."
+
+#: includes/functions/disable-bloat-feature-registry.php:710
+msgid "Jetpack and some blogging apps need XML-RPC."
+msgstr "XML-RPC нужен для Jetpack и некоторых приложений для блогов."
+
+#: includes/functions/disable-bloat-feature-registry.php:713
+#: includes/settings/class-disable-bloat-settings-wpcore.php:176
+msgid "WordPress Heartbeat API"
+msgstr "WordPress Heartbeat API"
+
+#: includes/functions/disable-bloat-feature-registry.php:714
+msgid ""
+"Stops the admin checking in with your server every minute, which lowers "
+"server load."
+msgstr ""
+"Админка больше не обращается к серверу каждую минуту, и нагрузка на сервер "
+"снижается."
+
+#: includes/functions/disable-bloat-feature-registry.php:721
+msgid ""
+"Login expiry warnings and the lock that stops two people editing the same "
+"post no longer work."
+msgstr ""
+"Перестанут работать предупреждения об истечении сеанса и блокировка, которая "
+"не даёт двум людям одновременно редактировать одну запись."
+
+#: includes/functions/disable-bloat-feature-registry.php:724
+#: includes/settings/class-disable-bloat-settings-wpcore.php:190
+msgid "REST API"
+msgstr "REST API"
+
+#: includes/functions/disable-bloat-feature-registry.php:725
+msgid ""
+"Blocks visitors who are not logged in from the WordPress REST API, which "
+"hides data such as user names."
+msgstr ""
+"Закрывает доступ к REST API WordPress для посетителей, которые не вошли на "
+"сайт, и скрывает такие данные, как имена пользователей."
+
+#: includes/functions/disable-bloat-feature-registry.php:731
+msgid "Contact forms and other features that visitors use may stop working."
+msgstr ""
+"Контактные формы и другие функции для посетителей могут перестать работать."
+
+#: includes/functions/disable-bloat-feature-registry.php:736
+#: includes/settings/class-disable-bloat-settings-block.php:30
+#: includes/settings/class-disable-bloat-settings-block.php:38
+#: includes/settings/class-disable-bloat-settings-block.php:171
+msgid "Disable Gutenberg"
+msgstr "Выключить Гутенберг"
+
+#: includes/functions/disable-bloat-feature-registry.php:737
+msgid ""
+"Brings back the classic editor for posts and pages and stops block styles "
+"loading on your site."
+msgstr ""
+"Возвращает классический редактор для записей и страниц и отключает загрузку "
+"стилей блоков на сайте."
+
+#: includes/functions/disable-bloat-feature-registry.php:745
+msgid "Check your cart and checkout pages afterwards."
+msgstr "После этого проверьте страницы корзины и оформления заказа."
+
+#: includes/functions/disable-bloat-feature-registry.php:748
+#: includes/settings/class-disable-bloat-settings-block.php:60
+#: includes/settings/class-disable-bloat-settings-block.php:188
+msgid "Disable Gutenberg Widget Block Editor"
+msgstr "Отключение редактора блоков виджетов Gutenberg"
+
+#: includes/functions/disable-bloat-feature-registry.php:749
+msgid ""
+"Brings back the simple classic widgets screen instead of the block-based one."
+msgstr "Возвращает простой классический экран виджетов вместо блочного."
+
+#: includes/functions/disable-bloat-feature-registry.php:758
+#: includes/settings/class-disable-bloat-settings-block.php:74
+msgid "Welcome Guide"
+msgstr "Начальная инструкция"
+
+#: includes/functions/disable-bloat-feature-registry.php:759
+msgid ""
+"Stops the block editor welcome popup appearing, while it stays available "
+"from the editor menu."
+msgstr ""
+"Окно приветствия редактора блоков больше не появляется само, но его можно "
+"открыть из меню редактора."
+
+#: includes/functions/disable-bloat-feature-registry.php:768
+#: includes/settings/class-disable-bloat-settings-block.php:88
+msgid "WordPress Block Directory"
+msgstr "Каталог блоков WordPress"
+
+#: includes/functions/disable-bloat-feature-registry.php:769
+msgid ""
+"Stops the editor offering to install unreviewed blocks from WordPress.org, "
+"which keeps unknown code off your site."
+msgstr ""
+"Редактор больше не предлагает устанавливать непроверенные блоки с "
+"WordPress.org, и незнакомый код не попадёт на сайт."
+
+#: includes/functions/disable-bloat-feature-registry.php:777
+#: includes/settings/class-disable-bloat-settings-block.php:102
+#: includes/settings/class-disable-bloat-settings-block.php:226
+msgid "Remove the default block patterns"
+msgstr "Удаление стандартных паттернов блоков"
+
+#: includes/functions/disable-bloat-feature-registry.php:778
+msgid ""
+"Stops WordPress loading its built-in block patterns, so the editor opens "
+"with less to load."
+msgstr ""
+"WordPress больше не загружает встроенные паттерны блоков, и редактору нужно "
+"загружать меньше."
+
+#: includes/functions/disable-bloat-feature-registry.php:787
+#: includes/settings/class-disable-bloat-settings-block.php:116
+#: includes/settings/class-disable-bloat-settings-block.php:239
+msgid "Auto-exit the Fullscreen Mode on editor load"
+msgstr "Автоматический выход из полноэкранного режима при загрузке редактора"
+
+#: includes/functions/disable-bloat-feature-registry.php:788
+msgid ""
+"Opens the block editor with the admin menu visible, which is less confusing "
+"for people who edit now and then."
+msgstr ""
+"Редактор блоков открывается с видимым меню админки. Так проще тем, кто "
+"редактирует сайт лишь время от времени."
+
+#: includes/functions/disable-bloat-feature-registry.php:800
+#: includes/settings/class-disable-bloat-settings-block.php:130
+#: includes/settings/class-disable-bloat-settings-block.php:252
+msgid "Deactivate the Template Editor"
+msgstr "Деактивировать редактор шаблонов"
+
+#: includes/functions/disable-bloat-feature-registry.php:801
+msgid ""
+"Removes the option to edit theme templates from the editor, so nobody "
+"changes your page layouts by accident."
+msgstr ""
+"Убирает из редактора возможность менять шаблоны темы, чтобы никто случайно "
+"не изменил макеты страниц."
+
+#: includes/functions/disable-bloat-feature-registry.php:812
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:38
+msgid "Jetpack installation notice"
+msgstr "Уведомление об установке Jetpack"
+
+#: includes/functions/disable-bloat-feature-registry.php:813
+msgid "Hides the notice asking you to install Jetpack."
+msgstr "Скрывает уведомление с предложением установить Jetpack."
+
+#: includes/functions/disable-bloat-feature-registry.php:822
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:52
+msgid "Jetpack promotions"
+msgstr "Акции Jetpack"
+
+#: includes/functions/disable-bloat-feature-registry.php:823
+msgid "Hides Jetpack notices that advertise its paid services."
+msgstr "Скрывает уведомления Jetpack с рекламой его платных услуг."
+
+#: includes/functions/disable-bloat-feature-registry.php:832
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:66
+msgid "Disable Jetpack Blaze"
+msgstr "Отключение Jetpack Blaze"
+
+#: includes/functions/disable-bloat-feature-registry.php:833
+msgid ""
+"Removes the Jetpack Blaze advertising tool and its prompts from your admin."
+msgstr "Убирает из админки рекламный инструмент Jetpack Blaze и его подсказки."
+
+#: includes/functions/disable-bloat-feature-registry.php:842
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:88
+msgid "Elementor Dashboard widget"
+msgstr "Виджет панели инструментов Elementor"
+
+#: includes/functions/disable-bloat-feature-registry.php:843
+msgid "Removes the Elementor news box from your WordPress dashboard."
+msgstr "Убирает блок новостей Elementor из консоли WordPress."
+
+#: includes/functions/disable-bloat-feature-registry.php:852
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:102
+msgid "Elementor Google Fonts"
+msgstr "Шрифты Elementor Google Fonts"
+
+#: includes/functions/disable-bloat-feature-registry.php:853
+msgid ""
+"Stops Elementor loading fonts from Google servers, which makes pages faster "
+"and sends less visitor data to Google."
+msgstr ""
+"Elementor больше не загружает шрифты с серверов Google. Страницы открываются "
+"быстрее, а Google получает меньше данных о посетителях."
+
+#: includes/functions/disable-bloat-feature-registry.php:860
+msgid ""
+"Text set in a Google font will fall back to another font unless your theme "
+"loads it."
+msgstr ""
+"Текст со шрифтом Google будет показан другим шрифтом, если ваша тема сама "
+"его не загружает."
+
+#: includes/functions/disable-bloat-feature-registry.php:863
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:124
+msgid "SkyVerge Dashboard"
+msgstr "Приборная панель SkyVerge"
+
+#: includes/functions/disable-bloat-feature-registry.php:864
+msgid "Removes the extra SkyVerge menu and its stylesheet from your admin."
+msgstr "Убирает из админки лишнее меню SkyVerge и его таблицу стилей."
+
+#: includes/functions/disable-bloat-feature-registry.php:873
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:146
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:160
+msgid "Ads, Premium nags, Premium menu"
+msgstr "Объявления, Премиальные придирки, Премиальное меню"
+
+#: includes/functions/disable-bloat-feature-registry.php:874
+msgid ""
+"Hides Yoast SEO adverts and Premium upgrade prompts throughout your admin."
+msgstr ""
+"Скрывает рекламу Yoast SEO и предложения перейти на Premium по всей админке."
+
+#: includes/functions/disable-bloat-feature-registry.php:884
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:460
+msgid "Disable Yoast SEO Admin bar item"
+msgstr "Отключение элемента Yoast SEO панели администратора"
+
+#: includes/functions/disable-bloat-feature-registry.php:885
+msgid "Removes the Yoast SEO menu from the admin bar, so it has more room."
+msgstr ""
+"Убирает меню Yoast SEO из панели администратора, чтобы в ней было больше "
+"места."
+
+#: includes/functions/disable-bloat-feature-registry.php:894
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:174
+msgid "Remove HTML Comments from the Front-end"
+msgstr "Удаление HTML-комментариев из фронт-энда"
+
+#: includes/functions/disable-bloat-feature-registry.php:895
+msgid ""
+"Removes the Yoast SEO comments from your page source, so pages are slightly "
+"smaller."
+msgstr ""
+"Убирает комментарии Yoast SEO из исходного кода страниц, и страницы "
+"становятся чуть меньше."
+
+#: includes/functions/disable-bloat-feature-registry.php:904
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:188
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:486
+msgid "Remove Yoast SEO Dashboard widget"
+msgstr "Удаление виджета панели управления Yoast SEO"
+
+#: includes/functions/disable-bloat-feature-registry.php:905
+msgid ""
+"Removes the Yoast SEO box from your WordPress dashboard, so it loads faster."
+msgstr ""
+"Убирает блок Yoast SEO из консоли WordPress, и она загружается быстрее."
+
+#: includes/functions/disable-bloat-feature-registry.php:914
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:210
+msgid "Contact Form 7 JavaScript and CSS"
+msgstr "Contact Form 7 JavaScript и CSS"
+
+#: includes/functions/disable-bloat-feature-registry.php:915
+msgid ""
+"Stops Contact Form 7 loading its files on every page, so pages without a "
+"form are lighter."
+msgstr ""
+"Contact Form 7 больше не загружает свои файлы на каждой странице, и страницы "
+"без формы становятся легче."
+
+#: includes/functions/disable-bloat-feature-registry.php:922
+msgid ""
+"The files then have to be added to your contact page by hand, or the form "
+"loses its styling and checks."
+msgstr ""
+"Тогда эти файлы нужно подключить на странице контактов вручную, иначе форма "
+"потеряет оформление и проверку полей."
+
+#: includes/functions/disable-bloat-feature-registry.php:925
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:232
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:525
+msgid "Hide \"UpdraftPlus\" on admin toolbar"
+msgstr "Скрыть «UpdraftPlus» на панели администратора"
+
+#: includes/functions/disable-bloat-feature-registry.php:926
+msgid ""
+"Removes the UpdraftPlus menu from the admin bar, while backups keep running "
+"as usual."
+msgstr ""
+"Убирает меню UpdraftPlus из панели администратора. Резервное копирование "
+"работает как обычно."
+
+#: includes/functions/disable-bloat-feature-registry.php:935
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:254
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:545
+msgid "Hide Advanced Custom Fields admin menu"
+msgstr "Скрыть меню администратора дополнительных настраиваемых полей"
+
+#: includes/functions/disable-bloat-feature-registry.php:936
+msgid ""
+"Hides the Custom Fields menu, so your clients cannot change field settings "
+"your site depends on."
+msgstr ""
+"Скрывает меню произвольных полей, чтобы клиенты не могли изменить настройки "
+"полей, от которых зависит сайт."
+
+#: includes/functions/disable-bloat-feature-registry.php:944
+msgid "Switch it off again when you need to edit your field groups."
+msgstr "Выключите эту опцию, когда нужно будет изменить группы полей."
+
+#: includes/functions/disable-bloat-feature-registry.php:947
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:276
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:564
+msgid "Remove WPML Meta Generator Tag"
+msgstr "Удаление метатега генератора WPML"
+
+#: includes/functions/disable-bloat-feature-registry.php:948
+msgid "Hides the WPML version number from your page source."
+msgstr "Скрывает номер версии WPML в исходном коде страниц."
+
+#: includes/functions/disable-bloat-feature-registry.php:957
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:298
+msgid "Disable WP Desk dashboard widget"
+msgstr "Отключение виджета приборной панели WP Desk"
+
+#: includes/functions/disable-bloat-feature-registry.php:958
+msgid ""
+"Removes the \"Grow your business with WP Desk\" advert from your WordPress "
+"dashboard."
+msgstr ""
+"Убирает рекламный блок «Grow your business with WP Desk» из консоли "
+"WordPress."
+
+#: includes/functions/disable-bloat-feature-registry.php:967
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:320
+msgid "\"Shipping Extensions\" menu entry"
+msgstr "пункт меню \"Расширения доставки\""
+
+#: includes/functions/disable-bloat-feature-registry.php:968
+msgid ""
+"Removes the \"Shipping Extensions\" advert entry from the WooCommerce menu."
+msgstr "Убирает рекламный пункт «Расширения доставки» из меню WooCommerce."
+
+#: includes/functions/disable-bloat-feature-registry.php:979
+#: includes/settings/class-disable-bloat-settings-ai.php:24
+msgid "Block AI crawlers"
+msgstr "Блокировка ИИ-краулеров"
+
+#: includes/functions/disable-bloat-feature-registry.php:980
+msgid ""
+"Choose which AI companies may read your site. Keep your content out of AI "
+"training and stay visible in AI search."
+msgstr ""
+"Выберите, какие ИИ-компании могут читать ваш сайт. Не отдавайте контент на "
+"обучение ИИ и оставайтесь видимыми в ИИ-поиске."
+
+#: includes/functions/disable-bloat-feature-registry.php:988
+#: includes/settings/class-disable-bloat-settings-ai.php:59
+msgid "Refuse blocked crawlers"
+msgstr "Отклонять заблокированных краулеров"
+
+#: includes/functions/disable-bloat-feature-registry.php:989
+msgid "Turns away blocked AI crawlers that ignore your robots.txt."
+msgstr ""
+"Отклоняет заблокированных ИИ-краулеров, которые игнорируют ваш robots.txt."
+
+#: includes/functions/disable-bloat-feature-registry.php:998
+msgid ""
+"Gives AI tools a list of your pages, posts and products, and keeps it up to "
+"date."
+msgstr ""
+"Даёт ИИ-инструментам список ваших страниц, записей и товаров и поддерживает "
+"его актуальность."
+
+#: includes/functions/disable-bloat-feature-registry.php:1160
+msgid "Which WooCommerce features do you use?"
+msgstr "Какими функциями WooCommerce вы пользуетесь?"
+
+#: includes/functions/disable-bloat-feature-registry.php:1161
+msgid ""
+"Tick everything you use. Anything you leave unticked can be switched off to "
+"make your store faster."
+msgstr ""
+"Отметьте всё, чем пользуетесь. Всё неотмеченное можно отключить, чтобы "
+"магазин работал быстрее."
+
+#: includes/functions/disable-bloat-feature-registry.php:1168
+msgid "Analytics and reports"
+msgstr "Аналитика и отчёты"
+
+#: includes/functions/disable-bloat-feature-registry.php:1169
+msgid "The WooCommerce Analytics menu and the sales charts on the Home screen."
+msgstr "Меню «Аналитика» WooCommerce и графики продаж на главном экране."
+
+#: includes/functions/disable-bloat-feature-registry.php:1173
+msgid "The WooCommerce mobile app"
+msgstr "Мобильное приложение WooCommerce"
+
+#: includes/functions/disable-bloat-feature-registry.php:1174
+msgid "You manage orders or check sales on your phone."
+msgstr "Вы обрабатываете заказы или смотрите продажи с телефона."
+
+#: includes/functions/disable-bloat-feature-registry.php:1178
+msgid "WooPayments"
+msgstr "WooPayments"
+
+#: includes/functions/disable-bloat-feature-registry.php:1179
+msgid "You take card payments through WooPayments."
+msgstr "Вы принимаете оплату картами через WooPayments."
+
+#: includes/functions/disable-bloat-feature-registry.php:1183
+msgid "The Marketing menu"
+msgstr "Меню «Маркетинг»"
+
+#: includes/functions/disable-bloat-feature-registry.php:1184
+msgid ""
+"You run campaigns from WooCommerce > Marketing. Coupons work either way."
+msgstr ""
+"Вы запускаете кампании в разделе WooCommerce > Маркетинг. Купоны работают в "
+"любом случае."
+
+#: includes/functions/disable-bloat-feature-registry.php:1188
+msgid "WooCommerce Shipping labels"
+msgstr "Этикетки WooCommerce Shipping"
+
+#: includes/functions/disable-bloat-feature-registry.php:1189
+msgid "You buy and print shipping labels from the order screen."
+msgstr "Вы покупаете и печатаете транспортные этикетки на экране заказа."
+
+#: includes/functions/disable-bloat-feature-registry.php:1193
+msgid "Order origin data"
+msgstr "Данные об источнике заказа"
+
+#: includes/functions/disable-bloat-feature-registry.php:1194
+msgid ""
+"You look at where customers came from (the \"Origin\" column on orders)."
+msgstr "Вы смотрите, откуда пришли покупатели (столбец «Источник» в заказах)."
+
+#: includes/functions/disable-bloat-feature-registry.php:1198
+msgid "WooCommerce blocks in my pages"
+msgstr "Блоки WooCommerce на моих страницах"
+
+#: includes/functions/disable-bloat-feature-registry.php:1199
+msgid ""
+"For example a mini cart in the header or a product grid block, outside cart "
+"and checkout."
+msgstr ""
+"Например, мини-корзина в шапке или блок с сеткой товаров за пределами "
+"корзины и оформления заказа."
+
+#: includes/functions/disable-bloat-feature-registry.php:1205
+msgid "Who logs in to this site?"
+msgstr "Кто входит в админку этого сайта?"
+
+#: includes/functions/disable-bloat-feature-registry.php:1206
+msgid "This decides how far to tidy up and rebrand the admin."
+msgstr ""
+"От этого зависит, насколько сильно упростить админку и убрать из неё "
+"символику WordPress."
+
+#: includes/functions/disable-bloat-feature-registry.php:1212
+msgid "Just me"
+msgstr "Только я"
+
+#: includes/functions/disable-bloat-feature-registry.php:1213
+msgid "I am the only person who uses the admin."
+msgstr "Админкой пользуюсь только я."
+
+#: includes/functions/disable-bloat-feature-registry.php:1217
+msgid "Me and my team"
+msgstr "Я и моя команда"
+
+#: includes/functions/disable-bloat-feature-registry.php:1218
+msgid "Staff or editors log in to handle orders or content."
+msgstr ""
+"Сотрудники или редакторы входят, чтобы работать с заказами или контентом."
+
+#: includes/functions/disable-bloat-feature-registry.php:1222
+msgid "I build this site for a client"
+msgstr "Я делаю этот сайт для клиента"
+
+#: includes/functions/disable-bloat-feature-registry.php:1223
+msgid "Hide WordPress branding and tools the client should not touch."
+msgstr ""
+"Скрыть символику WordPress и инструменты, которые клиенту лучше не трогать."
+
+#: includes/functions/disable-bloat-feature-registry.php:1229
+msgid "Which of these does your site use?"
+msgstr "Что из этого есть на вашем сайте?"
+
+#: includes/functions/disable-bloat-feature-registry.php:1230
+msgid ""
+"Tick what your visitors or your tools rely on. Unticked features can be "
+"switched off."
+msgstr ""
+"Отметьте то, что нужно вашим посетителям или вашим сервисам. Неотмеченные "
+"функции можно отключить."
+
+#: includes/functions/disable-bloat-feature-registry.php:1236
+msgid "A blog or news section"
+msgstr "Блог или раздел новостей"
+
+#: includes/functions/disable-bloat-feature-registry.php:1237
+msgid "You publish posts that people may follow by RSS feed."
+msgstr "Вы публикуете записи, на которые можно подписаться через RSS."
+
+#: includes/functions/disable-bloat-feature-registry.php:1241
+msgid "Comments or product reviews"
+msgstr "Комментарии или отзывы о товарах"
+
+#: includes/functions/disable-bloat-feature-registry.php:1242
+msgid "Visitors can leave comments on posts or reviews on products."
+msgstr "Посетители могут комментировать записи или оставлять отзывы о товарах."
+
+#: includes/functions/disable-bloat-feature-registry.php:1246
+msgid "Widgets in a sidebar or footer"
+msgstr "Виджеты в боковой панели или подвале"
+
+#: includes/functions/disable-bloat-feature-registry.php:1247
+msgid "For example product filters, a cart or a search box in a sidebar."
+msgstr "Например, фильтры товаров, корзина или поиск в боковой панели."
+
+#: includes/functions/disable-bloat-feature-registry.php:1251
+msgid "Embedded posts from other sites"
+msgstr "Встроенные публикации с других сайтов"
+
+#: includes/functions/disable-bloat-feature-registry.php:1252
+msgid ""
+"You paste links to other WordPress sites or social posts to show them in a "
+"page."
+msgstr ""
+"Вы вставляете ссылки на другие сайты WordPress или посты из соцсетей, чтобы "
+"показать их на странице."
+
+#: includes/functions/disable-bloat-feature-registry.php:1256
+msgid "Outside apps that log in to the site"
+msgstr "Внешние приложения, которые подключаются к сайту"
+
+#: includes/functions/disable-bloat-feature-registry.php:1257
+msgid "For example Jetpack, a blogging app, Zapier or a stock sync service."
+msgstr ""
+"Например, Jetpack, приложение для блогов, Zapier или сервис синхронизации "
+"остатков."
+
+#: includes/functions/disable-bloat-feature-registry.php:1263
+msgid "How do you edit your pages and posts?"
+msgstr "Как вы редактируете страницы и записи?"
+
+#: includes/functions/disable-bloat-feature-registry.php:1264
+msgid "Pick the one you use most."
+msgstr "Выберите то, чем пользуетесь чаще всего."
+
+#: includes/functions/disable-bloat-feature-registry.php:1270
+msgid "The WordPress block editor"
+msgstr "Редактор блоков WordPress"
+
+#: includes/functions/disable-bloat-feature-registry.php:1271
+msgid "You build pages from blocks (also called Gutenberg)."
+msgstr ""
+"Вы собираете страницы из блоков (этот редактор также называют Gutenberg)."
+
+#: includes/functions/disable-bloat-feature-registry.php:1275
+msgid "The classic editor"
+msgstr "Классический редактор"
+
+#: includes/functions/disable-bloat-feature-registry.php:1276
+msgid "You write in a single text box with a toolbar, like a word processor."
+msgstr ""
+"Вы пишете в одном текстовом поле с панелью инструментов, как в текстовом "
+"редакторе."
+
+#: includes/functions/disable-bloat-feature-registry.php:1280
+msgid "A page builder"
+msgstr "Конструктор страниц"
+
+#: includes/functions/disable-bloat-feature-registry.php:1281
+msgid "For example Elementor, Divi, Beaver Builder or Bricks."
+msgstr "Например, Elementor, Divi, Beaver Builder или Bricks."
+
+#: includes/functions/disable-bloat-feature-registry.php:1287
+msgid "How far should we go?"
+msgstr "Насколько глубоко оптимизировать?"
+
+#: includes/functions/disable-bloat-feature-registry.php:1288
+msgid ""
+"You can review every change before it is made, and switch anything back "
+"later."
+msgstr ""
+"Вы сможете просмотреть каждое изменение до применения, а позже вернуть всё "
+"обратно."
+
+#: includes/functions/disable-bloat-feature-registry.php:1294
+msgid "Safe"
+msgstr "Безопасно"
+
+#: includes/functions/disable-bloat-feature-registry.php:1295
+msgid "Only changes that cannot affect what you or your visitors use."
+msgstr ""
+"Только изменения, которые не затронут то, чем пользуетесь вы или ваши "
+"посетители."
+
+#: includes/functions/disable-bloat-feature-registry.php:1299
+msgid "Balanced"
+msgstr "Сбалансированно"
+
+#: includes/functions/disable-bloat-feature-registry.php:1300
+msgid "Recommended. A clear speed and clean-up gain that suits most sites."
+msgstr "Рекомендуется. Заметно быстрее и чище, подходит большинству сайтов."
+
+#: includes/functions/disable-bloat-feature-registry.php:1304
+msgid "Maximum"
+msgstr "Максимально"
+
+#: includes/functions/disable-bloat-feature-registry.php:1305
+msgid ""
+"Everything that fits your answers, including changes worth checking on your "
+"site afterwards."
+msgstr ""
+"Всё, что подходит под ваши ответы, включая изменения, после которых стоит "
+"проверить сайт."
+
+#. translators: link to plugin configuration screen
+#: includes/functions/disable-bloat-functions_free.php:119
+#, php-format
+msgid ""
+"The WooCommerce Admin module is turned off. The Stripe plugin needs the "
+"WooCommerce Admin module to be on when setting up API keys. To do this, "
+"please temporarily enable the WooCommerce Admin in the <a "
+"href=\"%s\">Disable Bloat plugin settings</a>. You can switch it back off "
+"after configuring Stripe API keys."
+msgstr ""
+"Модуль WooCommerce Admin выключен. При настройке API-ключей плагин Stripe "
+"требует, чтобы модуль WooCommerce Admin был включен. Для этого временно "
+"включите модуль WooCommerce Admin в <a href=\"%s\">настройках плагина "
+"Disable Bloat</a>. Вы можете отключить его после настройки API-ключей Stripe."
+
+#: includes/functions/disable-bloat-optin-notice.php:36
+msgid "Want Disable Bloat news by email?"
+msgstr "Хотите получать новости Disable Bloat по электронной почте?"
+
+#: includes/functions/disable-bloat-optin-notice.php:37
+msgid ""
+"You can also share basic site info, which helps us decide what to test. The "
+"next screen shows exactly what is shared, and nothing is sent unless you "
+"allow it there."
+msgstr ""
+"Вы также можете поделиться основными сведениями о сайте: это помогает нам "
+"решать, что тестировать. На следующем экране показано, что именно "
+"передаётся, и ничего не отправляется без вашего разрешения."
+
+#: includes/functions/disable-bloat-optin-notice.php:41
+msgid "See what is shared"
+msgstr "Посмотреть, что передаётся"
+
+#: includes/functions/disable-bloat-optin-notice.php:44
+msgid "No thanks"
+msgstr "Нет, спасибо"
+
+#: includes/functions/disable-bloat-optin-notice.php:66
+#: includes/functions/disable-bloat-review-notice.php:73
+#: includes/settings/class-disable-bloat-wizard.php:648
+#: includes/settings/class-disable-bloat-wizard.php:671
+#: includes/settings/class-disable-bloat-wizard.php:713
+msgid "Sorry, you are not allowed to do that."
+msgstr "К сожалению, у вас нет прав на это действие."
+
+#: includes/functions/disable-bloat-review-notice.php:40
+msgid "Enjoying Disable Bloat?"
+msgstr "Вам нравится Disable Bloat?"
+
+#: includes/functions/disable-bloat-review-notice.php:41
+msgid ""
+"A quick review on WordPress.org helps other site owners find it, and it "
+"really makes our day. Thank you!"
+msgstr ""
+"Короткий отзыв на WordPress.org помогает другим владельцам сайтов найти "
+"плагин, и нам это очень приятно. Спасибо!"
+
+#: includes/functions/disable-bloat-review-notice.php:45
+msgid "Leave a review"
+msgstr "Оставить отзыв"
+
+#: includes/functions/disable-bloat-review-notice.php:48
+msgid "Maybe later"
+msgstr "Может быть, позже"
+
+#: includes/functions/disable-bloat-review-notice.php:51
+msgid "I already did"
+msgstr "Я уже оставил отзыв"
+
+#. translators: %d: number of PRO-only options
+#: includes/settings/class-disable-bloat-pro-upsell.php:37
+#, php-format
+msgid "%d extra option for WooCommerce, WordPress and other plugins"
+msgid_plural "%d extra options for WooCommerce, WordPress and other plugins"
+msgstr[0] ""
+"%d дополнительная опция для WooCommerce, WordPress и других плагинов"
+msgstr[1] ""
+"%d дополнительные опции для WooCommerce, WordPress и других плагинов"
+msgstr[2] ""
+"%d дополнительных опций для WooCommerce, WordPress и других плагинов"
+
+#: includes/settings/class-disable-bloat-pro-upsell.php:46
+msgid "Extra options for WooCommerce, WordPress and other plugins"
+msgstr "Дополнительные опции для WooCommerce, WordPress и других плагинов"
+
+#: includes/settings/class-disable-bloat-pro-upsell.php:49
+msgid "Up to 10 fewer scripts and stylesheets per store page in our tests"
+msgstr ""
+"В наших тестах до 10 скриптов и стилей меньше на каждой странице магазина"
+
+#: includes/settings/class-disable-bloat-pro-upsell.php:50
+msgid "Switch everything on right here on this page, no code needed"
+msgstr "Всё включается прямо на этой странице, без всякого кода"
+
+#: includes/settings/class-disable-bloat-pro-upsell.php:89
+#: includes/settings/class-disable-bloat-settings-performance.php:122
+msgid "Disable Sidebar WordPress Widgets"
+msgstr "Отключение виджетов боковой панели WordPress"
+
+#: includes/settings/class-disable-bloat-pro-upsell.php:90
+msgid ""
+"Removes the built-in widgets you never use, so the widget screen is shorter "
+"and WordPress has less to load."
+msgstr ""
+"Убирает встроенные виджеты, которыми вы не пользуетесь. Экран виджетов "
+"становится короче, а WordPress загружает меньше."
+
+#: includes/settings/class-disable-bloat-pro-upsell.php:93
+#: includes/settings/class-disable-bloat-settings-admin.php:77
+msgid "Always show notices containing"
+msgstr "Всегда показывать уведомления, содержащие"
+
+#: includes/settings/class-disable-bloat-pro-upsell.php:94
+msgid ""
+"Lets you choose which notices from other plugins stay visible, so you still "
+"see the important ones."
+msgstr ""
+"Позволяет выбрать, какие уведомления других плагинов оставить, чтобы вы по-"
+"прежнему видели важные."
+
+#: includes/settings/class-disable-bloat-pro-upsell.php:110
+msgid "PRO option"
+msgstr "Опция PRO"
+
+#: includes/settings/class-disable-bloat-pro-upsell.php:111
+msgid "This option"
+msgstr "Эта опция"
+
+#: includes/settings/class-disable-bloat-pro-upsell.php:112
+msgid ""
+"This option is part of Disable Bloat PRO. Upgrade to switch it on from this "
+"page."
+msgstr ""
+"Эта опция входит в Disable Bloat PRO. Перейдите на PRO, чтобы включить её "
+"прямо на этой странице."
+
+#: includes/settings/class-disable-bloat-pro-upsell.php:113
+msgid "With PRO you get"
+msgstr "С PRO вы получаете"
+
+#: includes/settings/class-disable-bloat-pro-upsell.php:114
+#: includes/settings/class-disable-bloat-pro-upsell.php:156
+msgid "Upgrade to PRO"
+msgstr "Перейти на PRO"
+
+#: includes/settings/class-disable-bloat-pro-upsell.php:115
+#: includes/settings/class-disable-bloat-pro-upsell.php:157
+#: includes/settings/class-disable-bloat-wizard.php:479
+#: includes/settings/class-disable-bloat-wizard.php:617
+msgid "(opens in a new tab)"
+msgstr "(откроется в новой вкладке)"
+
+#: includes/settings/class-disable-bloat-pro-upsell.php:116
+msgid "Not now"
+msgstr "Не сейчас"
+
+#. translators: %s: name of a PRO-only option
+#: includes/settings/class-disable-bloat-pro-upsell.php:118
+#, php-format
+msgid "PRO option: %s. Show what it does"
+msgstr "Опция PRO: %s. Показать, что она делает"
+
+#. translators: %d: number of PRO-only options
+#: includes/settings/class-disable-bloat-pro-upsell.php:135
+#, php-format
+msgid "PRO adds %d more option to clean up and speed up your site"
+msgid_plural "PRO adds %d more options to clean up and speed up your site"
+msgstr[0] "PRO добавляет ещё %d опцию для очистки и ускорения сайта"
+msgstr[1] "PRO добавляет ещё %d опции для очистки и ускорения сайта"
+msgstr[2] "PRO добавляет ещё %d опций для очистки и ускорения сайта"
+
+#: includes/settings/class-disable-bloat-pro-upsell.php:144
+msgid "PRO adds more options to clean up and speed up your site"
+msgstr "PRO добавляет больше опций для очистки и ускорения сайта"
+
+#: includes/settings/class-disable-bloat-pro-upsell.php:147
+msgid ""
+"Options marked PRO are already on this page. Click one to see what it does "
+"for your store."
+msgstr ""
+"Опции с пометкой PRO уже есть на этой странице. Нажмите на любую, чтобы "
+"узнать, что она даст вашему магазину."
+
+#: includes/settings/class-disable-bloat-settings-admin.php:22
+#: includes/settings/class-disable-bloat-settings.php:49
+msgid "Admin panel optimization"
+msgstr "Панель администратора"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:30
+msgid "Clean admin interface"
+msgstr "Чистый интерфейс администратора"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:70
+msgid "Hide admin notices from other plugins and themes"
+msgstr "Скрыть уведомления в админке от других плагинов и тем"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:71
+msgid ""
+"Removes the banners, nags and promotions that other plugins and your theme "
+"add to the top of admin screens. Notices from WordPress itself (such as "
+"update and error messages), from WooCommerce and from Disable Bloat stay "
+"visible, and so do notices that contain one of the words below."
+msgstr ""
+"Удаляет баннеры, напоминания и рекламу, которые другие плагины и ваша тема "
+"добавляют в верхнюю часть экранов админки. Уведомления самого WordPress "
+"(например, об обновлениях и ошибках), WooCommerce и Disable Bloat остаются "
+"видимыми, как и уведомления, содержащие одно из слов ниже."
+
+#: includes/settings/class-disable-bloat-settings-admin.php:133
+msgid "WordPress login page"
+msgstr "Страница входа в вордпресс"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:210
+msgid ""
+"By default, the WordPress admin panel is cluttered with preinstalled "
+"elements that may distract you from your work. You can simplify your "
+"WordPress admin panel by hiding or turning them off."
+msgstr ""
+"По умолчанию панель администратора WordPress загромождена предустановленными "
+"элементами, которые могут отвлекать вас от работы. Вы можете упростить "
+"работу с панелью администратора WordPress, скрыв или отключив их."
+
+#: includes/settings/class-disable-bloat-settings-admin.php:217
+msgid ""
+"If you love a simple and flexible interface, use the options below to "
+"maximize your performance while browsing through the WordPress admin panel. "
+"By removing unnecessary elements, you will be 100% focused on your tasks."
+msgstr ""
+"Если вам нравится простой и гибкий интерфейс, используйте приведенные ниже "
+"параметры, чтобы максимально повысить производительность при просмотре "
+"панели администратора WordPress. Удалив ненужные элементы, вы полностью% "
+"fсосредоточитесь на своих задачах."
+
+#: includes/settings/class-disable-bloat-settings-admin.php:227
+msgid ""
+"The next time any user with the Role set as Subscriber, Contributor, Author, "
+"or Editor access the WordPress back-end, they will not be prompted to update "
+"the WordPress core. The notification will continue to display for admin "
+"users."
+msgstr ""
+"В следующий раз, когда любой пользователь с ролью, установленной как "
+"подписчик, участник, автор или редактор, получит доступ к серверной части "
+"WordPress, ему не будет предложено обновить ядро WordPress. Уведомление "
+"будет по-прежнему отображаться для пользователей с правами администратора."
+
+#. translators: %s: default keyword list
+#: includes/settings/class-disable-bloat-settings-admin.php:240
+#, php-format
+msgid ""
+"Comma-separated words. A notice from another plugin stays visible when its "
+"text contains one of them (not case-sensitive, and part of a word counts: "
+"<code>payment</code> also matches \"WooPayments\"), so important messages "
+"such as \"Settings saved\" or a failed payment are not hidden. Default: "
+"<code>%s</code>. Leave empty to hide all notices from other plugins."
+msgstr ""
+"Слова через запятую. Уведомление другого плагина остаётся видимым, если его "
+"текст содержит одно из них (без учёта регистра, часть слова тоже считается: "
+"<code>payment</code> также совпадает с «WooPayments»), поэтому важные "
+"сообщения, например «Settings saved» или о неудачном платеже, не скрываются. "
+"По умолчанию: <code>%s</code>. Оставьте поле пустым, чтобы скрыть все "
+"уведомления других плагинов."
+
+#: includes/settings/class-disable-bloat-settings-admin.php:251
+msgid "Disable WordPress editor Autosave feature"
+msgstr "Отключение функции автосохранения редактора WordPress"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:252
+msgid ""
+"WordPress saves everything you write on the editor after an interval of 60 "
+"seconds. It can use excessive server resources and may cause performance "
+"issues. Enabling this option will turn off the autosave feature."
+msgstr ""
+"WordPress сохраняет все, что вы пишете в редакторе, с интервалом в 60 "
+"секунд. Это может привести к перерасходу ресурсов сервера и проблемам с "
+"производительностью. Включение этой опции отключит функцию автосохранения."
+
+#: includes/settings/class-disable-bloat-settings-admin.php:265
+#: includes/settings/class-disable-bloat-settings-main.php:560
+#: includes/settings/class-disable-bloat-settings-performance.php:418
+msgid "Select / Deselect All"
+msgstr "Выбрать / Отменить выбор всего"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:274
+msgid "Site Health Status"
+msgstr "Состояние здоровья сайта"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:279
+msgid "At a Glance"
+msgstr "На виду"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:286
+msgid "Activity"
+msgstr "Активности"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:291
+msgid "Quick Draft"
+msgstr "Быстрый черновик"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:298
+msgid "WordPress Events and News"
+msgstr "Новости и мероприятия WordPress"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:303
+msgid "Welcome panel"
+msgstr "Добро пожаловать панель"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:308
+msgid ""
+"WordPress by default comes with a lot of Dashboard widgets installed. They "
+"often are not used at all, but can add backend load and front-end load. "
+"Choose which of the WordPress Dashboard Widgets should be disabled. The "
+"<strong>ones you choose will be disabled</strong>, and the <strong>ones that "
+"had not been selected</strong> will stay <strong>active</strong>."
+msgstr ""
+"WordPress по умолчанию поставляется с множеством установленных виджетов "
+"Dashboard. Часто они вообще не используются, но могут добавлять нагрузку на "
+"серверную и клиентскую часть. Выберите, какие из виджетов панели "
+"инструментов WordPress следует отключить. Те <strong>, которые вы выберете, "
+"будут отключены</strong> , а <strong>те, которые не были выбраны</strong> , "
+"останутся <strong>активными</strong> ."
+
+#: includes/settings/class-disable-bloat-settings-admin.php:320
+msgid "Remove the WordPress logo (“W”) from the admin bar"
+msgstr "Удаление логотипа WordPress (W) из панели администратора"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:322
+msgid ""
+"This option will hide the WordPress logo in the upper left corner. The logo "
+"won't be visible in your admin panel and in your site (on the admin bar "
+"visible on the front-end after logging in)."
+msgstr ""
+"Эта опция скроет логотип WordPress в верхнем левом углу. Логотип не будет "
+"отображаться в вашей панели администратора и на вашем сайте (на панели "
+"администратора, видимой во внешнем интерфейсе после входа в систему)."
+
+#: includes/settings/class-disable-bloat-settings-admin.php:333
+msgid "Remove admin footer text"
+msgstr "Удаление текста подвала админки"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:335
+msgid ""
+"This option hides the text at the bottom of the WordPress admin: <code>Thank "
+"you for creating with WordPress</code> on the bottom left, and the WordPress "
+"version on the bottom right."
+msgstr ""
+"Эта опция скрывает текст в нижней части панели администратора WordPress: "
+"« <code>Thank you for creating with WordPress</code> » в левом нижнем углу и "
+"версию WordPress в правом нижнем углу."
+
+#: includes/settings/class-disable-bloat-settings-admin.php:342
+msgid ""
+"There are situations when you may prefer to hide or change the standard "
+"WordPress branding on the Login Page."
+msgstr ""
+"Бывают ситуации, когда вы можете предпочесть скрыть или изменить стандартный "
+"брендинг WordPress на странице входа."
+
+#: includes/settings/class-disable-bloat-settings-admin.php:352
+msgid "Hide WordPress logo on the WordPress Login Page"
+msgstr "Скрыть логотип WordPress на странице входа в WordPress"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:354
+msgid "Hide standard WordPress Logo from Login Page"
+msgstr "Скрыть стандартный логотип WordPress со страницы входа"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:365
+msgid "Change the Logo Link on the WordPress Login Page"
+msgstr "Изменить ссылку с логотипом на странице входа в WordPress"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:367
+msgid ""
+"By default, the WordPress login page displays the WordPress logo which is "
+"linking to WordPress.org site. After activating this option, the logo on the "
+"login page will be linking to your site's homepage."
+msgstr ""
+"По умолчанию на странице входа в WordPress отображается логотип WordPress, "
+"который ведет на сайт WordPress.org. После активации этой опции логотип на "
+"странице входа будет ссылаться на главную страницу вашего сайта."
+
+#: includes/settings/class-disable-bloat-settings-admin.php:378
+msgid "Change the Logo title parameter on the WordPress Login Page"
+msgstr "Измените параметр заголовка логотипа на странице входа в WordPress"
+
+#: includes/settings/class-disable-bloat-settings-admin.php:380
+msgid ""
+"By default, the WordPress Logo displayed on the WordPress Login Page has a "
+"title parameter that says <code>Powered by WordPress</code>. After "
+"activating this option, it will match your Site Name."
+msgstr ""
+"По умолчанию логотип WordPress, отображаемый на странице входа в WordPress, "
+"имеет параметр заголовка с надписью <code>Powered by WordPress</code> . "
+"После активации этой опции оно будет соответствовать имени вашего сайта."
+
+#: includes/settings/class-disable-bloat-settings-admin.php:393
+msgid ""
+"This option will disable the language selector which allows users to switch "
+"languages from a dropdown on the login screen if more than one language is "
+"enabled on your WordPress installation."
+msgstr ""
+"Эта опция отключит селектор языка, который позволяет пользователям "
+"переключать языки из раскрывающегося списка на экране входа в систему, если "
+"в вашей установке WordPress включено более одного языка."
+
+#: includes/settings/class-disable-bloat-settings-ai.php:16
+#: includes/settings/class-disable-bloat-settings.php:54
+msgid "AI crawlers"
+msgstr "ИИ-краулеры"
+
+#: includes/settings/class-disable-bloat-settings-ai.php:30
+msgid "AI training"
+msgstr "Обучение ИИ"
+
+#: includes/settings/class-disable-bloat-settings-ai.php:31
+msgid ""
+"Collect your content to train AI models. Blocking Google-Extended does not "
+"affect Google Search."
+msgstr ""
+"Собирают ваш контент для обучения моделей ИИ. Блокировка Google-Extended не "
+"влияет на Google Поиск."
+
+#: includes/settings/class-disable-bloat-settings-ai.php:34
+msgid "AI search"
+msgstr "ИИ-поиск"
+
+#: includes/settings/class-disable-bloat-settings-ai.php:35
+msgid ""
+"Let AI search tools find your pages and link to them. Block these and you "
+"may disappear from their answers."
+msgstr ""
+"Позволяют ИИ-поиску находить ваши страницы и ссылаться на них. Если их "
+"заблокировать, вы можете пропасть из ответов."
+
+#: includes/settings/class-disable-bloat-settings-ai.php:38
+msgid "Visits for a user"
+msgstr "Визиты по запросу пользователя"
+
+#: includes/settings/class-disable-bloat-settings-ai.php:39
+msgid ""
+"Open a page when someone asks an AI assistant about it. Most of these ignore "
+"robots.txt."
+msgstr ""
+"Открывают страницу, когда кто-то спрашивает о ней ИИ-ассистента. Большинство "
+"игнорирует robots.txt."
+
+#: includes/settings/class-disable-bloat-settings-ai.php:58
+msgid "Crawlers that ignore robots.txt"
+msgstr "Краулеры, игнорирующие robots.txt"
+
+#: includes/settings/class-disable-bloat-settings-ai.php:60
+msgid ""
+"Blocked crawlers get a \"403 Forbidden\" answer instead of your page. A page "
+"cache or CDN can still hand them a stored copy."
+msgstr ""
+"Заблокированные краулеры получают ответ «403 Forbidden» вместо страницы. Кеш "
+"страниц или CDN всё же могут отдать им сохранённую копию."
+
+#: includes/settings/class-disable-bloat-settings-ai.php:72
+msgid "Create an llms.txt"
+msgstr "Создать llms.txt"
+
+#: includes/settings/class-disable-bloat-settings-ai.php:73
+msgid ""
+"Updates by itself when you publish. Private, password-protected and noindex "
+"content is left out."
+msgstr ""
+"Обновляется сам при публикации. Личный, защищённый паролем и noindex-контент "
+"не включается."
+
+#: includes/settings/class-disable-bloat-settings-ai.php:79
+msgid "Introduction"
+msgstr "Введение"
+
+#: includes/settings/class-disable-bloat-settings-ai.php:88
+msgid "Content to list"
+msgstr "Что включить в список"
+
+#: includes/settings/class-disable-bloat-settings-ai.php:110
+msgid ""
+"Choose which AI companies may read your site, and give AI tools a short "
+"guide to your best pages."
+msgstr ""
+"Выберите, какие ИИ-компании могут читать ваш сайт, и дайте ИИ-инструментам "
+"краткий путеводитель по лучшим страницам."
+
+#: includes/settings/class-disable-bloat-settings-ai.php:117
+msgid ""
+"Tick a crawler to block it through your robots.txt. Google, Bing and other "
+"search engines are never blocked."
+msgstr ""
+"Отметьте краулера, чтобы заблокировать его через robots.txt. Google, Bing и "
+"другие поисковые системы никогда не блокируются."
+
+#: includes/settings/class-disable-bloat-settings-ai.php:125
+msgid "Block AI training only"
+msgstr "Блокировать только обучение ИИ"
+
+#: includes/settings/class-disable-bloat-settings-ai.php:126
+msgid "Block all"
+msgstr "Блокировать всех"
+
+#: includes/settings/class-disable-bloat-settings-ai.php:127
+msgid "Allow all"
+msgstr "Разрешить всех"
+
+#: includes/settings/class-disable-bloat-settings-ai.php:135
+msgid ""
+"A plain text list of your pages that AI tools can read. Not every AI tool "
+"uses it yet."
+msgstr ""
+"Текстовый список ваших страниц, который могут читать ИИ-инструменты. Пока "
+"его используют не все."
+
+#: includes/settings/class-disable-bloat-settings-ai.php:164
+msgid "One or two sentences about what you do. Empty: your site tagline."
+msgstr ""
+"Одно-два предложения о том, чем вы занимаетесь. Если пусто: краткое описание "
+"сайта."
+
+#: includes/settings/class-disable-bloat-settings-ai.php:180
+msgid ""
+"Up to 200 items per type. Cart, checkout and account pages are left out."
+msgstr ""
+"До 200 элементов каждого типа. Страницы корзины, оформления заказа и "
+"аккаунта не включаются."
+
+#: includes/settings/class-disable-bloat-settings-block.php:22
+#: includes/settings/class-disable-bloat-settings.php:52
+msgid "Block Editor"
+msgstr "Редактор блоков"
+
+#: includes/settings/class-disable-bloat-settings-block.php:52
+msgid "Disable Gutenberg features"
+msgstr "Отключение функционала Gutenberg"
+
+#: includes/settings/class-disable-bloat-settings-block.php:156
+msgid ""
+"Using Block Editor can significantly slow down your page during editing "
+"posts and while browsing through your site. You can decide to either turn "
+"Gutenberg (WordPress built-in Block Editor) off completely or keep it on and "
+"only disable unnecessary features.<hr>"
+msgstr ""
+"Использование редактора блоков может значительно замедлить работу вашей "
+"страницы при редактировании сообщений и просмотре вашего сайта. Вы можете "
+"либо полностью отключить Гутенберг (встроенный редактор блоков WordPress), "
+"либо оставить его включенным и отключить только ненужные функции.<hr>"
+
+#: includes/settings/class-disable-bloat-settings-block.php:162
+msgid ""
+"By enabling this option, you will turn off Gutenberg Block Editor for all "
+"supported post types (including pages). All Gutenberg action and filter "
+"hooks will be deactivated, and Gutenberg frontend scripts won’t load on your "
+"site too."
+msgstr ""
+"Включив эту опцию, вы отключите редактор блоков Gutenberg для всех "
+"поддерживаемых типов записей (включая страницы). Все перехватчики действий и "
+"фильтров Gutenberg будут деактивированы, а внешние скрипты Gutenberg также "
+"не будут загружаться на ваш сайт."
+
+#: includes/settings/class-disable-bloat-settings-block.php:172
+msgid ""
+"By enabling this option, you will turn off Gutenberg Block Editor for all "
+"supported post types (including pages). All Gutenberg action and filter "
+"hooks will be deactivated, and Gutenberg frontend scripts won't load on your "
+"site too."
+msgstr ""
+"Включив эту опцию, вы отключите редактор блоков Gutenberg для всех "
+"поддерживаемых типов записей (включая страницы). Все перехватчики действий и "
+"фильтров Gutenberg будут деактивированы, а внешние скрипты Gutenberg также "
+"не будут загружаться на ваш сайт."
+
+#: includes/settings/class-disable-bloat-settings-block.php:179
+msgid ""
+"If you decide to keep Gutenberg on, you can at least maximize your "
+"experience by tweaking its features to match your needs."
+msgstr ""
+"Если вы решите оставить Гутенберг включенным, вы можете, по крайней мере, "
+"максимизировать свой опыт, настроив его функции в соответствии со своими "
+"потребностями."
+
+#: includes/settings/class-disable-bloat-settings-block.php:189
+msgid ""
+"Check this option to disable the new widget block editor page. By doing so, "
+"you'll restore the familiar \"classic\" WordPress widgets screen and "
+"deactivate the block editor's widget management functionality. This allows "
+"you to continue managing widgets in the traditional way, providing a more "
+"familiar and comfortable experience for users used to the classic widget "
+"interface."
+msgstr ""
+"Отметьте эту опцию, чтобы отключить новую страницу редактора блоков "
+"виджетов. Таким образом, вы вернете привычный \"классический\" экран "
+"виджетов WordPress и отключите функциональность управления виджетами в "
+"редакторе блоков. Это позволит вам продолжать управлять виджетами "
+"традиционным способом, обеспечивая более привычный и комфортный опыт для "
+"пользователей, привыкших к классическому интерфейсу виджетов."
+
+#: includes/settings/class-disable-bloat-settings-block.php:200
+msgid "Auto-close Welcome Guide"
+msgstr "Руководство по автоматическому закрытию"
+
+#: includes/settings/class-disable-bloat-settings-block.php:202
+msgid ""
+"Turn off the annoying pop-up Welcome Guide Modal. Users will still be able "
+"to open it manually via the context menu."
+msgstr ""
+"Отключение надоедливого всплывающего окна руководства по адаптации. "
+"Пользователи по-прежнему смогут открывать его вручную через контекстное меню."
+
+#: includes/settings/class-disable-bloat-settings-block.php:213
+msgid "Disable WordPress Block Directory"
+msgstr "Отключение каталог блоков WordPress"
+
+#: includes/settings/class-disable-bloat-settings-block.php:215
+msgid ""
+"As Blocks are in fact plugins, it's a potential security threat to use Block "
+"Directory. New Blocks are added to the Directory automatically, without "
+"human review."
+msgstr ""
+"Поскольку блоки на самом деле являются плагинами, использование Block "
+"Directory представляет собой потенциальную угрозу безопасности. Новые Блоки "
+"добавляются в Справочник автоматически, без проверки человеком."
+
+#: includes/settings/class-disable-bloat-settings-block.php:228
+msgid ""
+"Patterns is a feature in the Block editor that lets you save and reuse "
+"patterns of many blocks. It is similar to reusable blocks, but they are not "
+"global by default."
+msgstr ""
+"Шаблоны — это функция редактора блоков, позволяющая сохранять и повторно "
+"использовать шаблоны многих блоков. Это похоже на повторно используемые "
+"блоки, но по умолчанию они не являются глобальными."
+
+#: includes/settings/class-disable-bloat-settings-block.php:241
+msgid "Users will still be able to enter it manually via the context menu."
+msgstr ""
+"Пользователи по-прежнему смогут вводить его вручную через контекстное меню."
+
+#: includes/settings/class-disable-bloat-settings-block.php:254
+msgid ""
+"The Template Editor allows users to edit their theme's templates from within "
+"the Block Editor. Only applies to classic themes: block themes need the "
+"Template Editor to display your site, so this setting is ignored when a "
+"block theme is active."
+msgstr ""
+"Редактор шаблонов позволяет пользователям редактировать шаблоны темы прямо в "
+"редакторе блоков. Применяется только к классическим темам: блочным темам "
+"редактор шаблонов необходим для отображения сайта, поэтому при активной "
+"блочной теме эта настройка игнорируется."
+
+#: includes/settings/class-disable-bloat-settings-main.php:21
+msgid "Disable WooCommerce Bloat"
+msgstr "Отключение раздувания WooCommerce"
+
+#: includes/settings/class-disable-bloat-settings-main.php:51
+msgid "Disable WooCommerce Admin features"
+msgstr "Отключение функционала администратора WooCommerce"
+
+#: includes/settings/class-disable-bloat-settings-main.php:82
+msgid "WooCommerce promotions"
+msgstr "Акции WooCommerce"
+
+#: includes/settings/class-disable-bloat-settings-main.php:177
+msgid "Remove the top-level \"Payments\" menu item"
+msgstr "Удаление пункта верхнего уровня «Платежи» из меню"
+
+#: includes/settings/class-disable-bloat-settings-main.php:178
+msgid ""
+"Recent WooCommerce versions add a \"Payments\" item to the main admin menu "
+"that promotes WooPayments, sometimes with a notification badge. It only "
+"links to WooCommerce > Settings > Payments, which stays available. When "
+"WooPayments is set up, its own Payments menu is kept."
+msgstr ""
+"Последние версии WooCommerce добавляют в главное меню админки пункт "
+"«Платежи», рекламирующий WooPayments, иногда со значком уведомления. Он лишь "
+"ведёт на страницу WooCommerce > Настройки > Платежи, которая остаётся "
+"доступной. Если WooPayments настроен, его собственное меню «Платежи» "
+"сохраняется."
+
+#: includes/settings/class-disable-bloat-settings-main.php:184
+msgid "WooCommerce emails"
+msgstr "Электронные письма WooCommerce"
+
+#: includes/settings/class-disable-bloat-settings-main.php:220
+msgid "WooCommerce back-end scripts"
+msgstr "Бэкэнд-скрипты WooCommerce"
+
+#: includes/settings/class-disable-bloat-settings-main.php:301
+msgid "Disable WooCommerce usage tracking and remote logging"
+msgstr ""
+"Отключение отслеживания использования и удалённого журналирования WooCommerce"
+
+#: includes/settings/class-disable-bloat-settings-main.php:302
+msgid ""
+"Stops WooCommerce from sending usage data, admin click tracking (Tracks), "
+"the weekly tracker report and error logs to WooCommerce.com. Fewer remote "
+"requests from your admin, and nothing is lost for your store."
+msgstr ""
+"Запрещает WooCommerce отправлять на WooCommerce.com данные об использовании, "
+"отслеживание кликов в админке (Tracks), еженедельный отчёт трекера и журналы "
+"ошибок. Меньше удалённых запросов из админки, а ваш магазин ничего не теряет."
+
+#: includes/settings/class-disable-bloat-settings-main.php:311
+msgid "Hide the \"Live\" / \"Coming soon\" badge in the admin bar"
+msgstr "Скрыть значок «Live» / «Coming soon» в панели администратора"
+
+#: includes/settings/class-disable-bloat-settings-main.php:312
+msgid ""
+"Removes the store visibility badge WooCommerce adds next to your site name "
+"in the admin bar. Coming soon mode itself is not affected and can still be "
+"set in WooCommerce > Settings > Site visibility."
+msgstr ""
+"Удаляет значок видимости магазина, который WooCommerce добавляет рядом с "
+"названием сайта в панели администратора. Сам режим «Скоро открытие» не "
+"затрагивается, и его по-прежнему можно настроить в WooCommerce > Настройки > "
+"Видимость сайта."
+
+#: includes/settings/class-disable-bloat-settings-main.php:321
+msgid "Remove the \"Shipping Label\" promo box from the order edit screen"
+msgstr ""
+"Удаление рекламного блока «Shipping Label» с экрана редактирования заказа"
+
+#: includes/settings/class-disable-bloat-settings-main.php:322
+msgid ""
+"Removes the box promoting WooCommerce Shipping on the order edit screen. "
+"Keep it if you print labels with WooCommerce Shipping."
+msgstr ""
+"Удаляет блок с рекламой WooCommerce Shipping на экране редактирования "
+"заказа. Оставьте его, если вы печатаете этикетки с помощью WooCommerce "
+"Shipping."
+
+#: includes/settings/class-disable-bloat-settings-main.php:328
+msgid "Your Store's Front-end"
+msgstr "Внешний интерфейс магазина"
+
+#: includes/settings/class-disable-bloat-settings-main.php:409
+msgid "Disable Order Attribution tracking"
+msgstr "Отключение отслеживания атрибуции заказов"
+
+#: includes/settings/class-disable-bloat-settings-main.php:410
+msgid ""
+"WooCommerce loads two tracking scripts (sourcebuster.js and order-"
+"attribution.js) on every page of your site and sets sbjs_* cookies to record "
+"where each customer came from. Disabling it removes both scripts and the "
+"cookies. You lose the \"Origin\" column on orders, so keep it if you rely on "
+"that data."
+msgstr ""
+"WooCommerce загружает два скрипта отслеживания (sourcebuster.js и order-"
+"attribution.js) на каждой странице сайта и устанавливает cookie sbjs_*, "
+"чтобы записывать, откуда пришёл каждый покупатель. Отключение удаляет оба "
+"скрипта и cookie. Вы потеряете столбец «Источник» в заказах, поэтому "
+"оставьте эту функцию, если используете эти данные."
+
+#: includes/settings/class-disable-bloat-settings-main.php:420
+msgid "Stop WooCommerce adding blocks to your block theme"
+msgstr "Запретить WooCommerce добавлять блоки в вашу блочную тему"
+
+#: includes/settings/class-disable-bloat-settings-main.php:421
+msgid ""
+"On block themes, WooCommerce automatically inserts the Mini-Cart and "
+"Customer account blocks into your header (and Product details into product "
+"templates), together with their scripts. Enable this if you placed these "
+"blocks yourself or do not want them. Classic themes are not affected."
+msgstr ""
+"В блочных темах WooCommerce автоматически вставляет блоки «Мини-корзина» и "
+"«Аккаунт покупателя» в шапку (а «Сведения о товаре» — в шаблоны товаров) "
+"вместе с их скриптами. Включите эту опцию, если вы разместили эти блоки сами "
+"или они вам не нужны. Классические темы не затрагиваются."
+
+#: includes/settings/class-disable-bloat-settings-main.php:440
+msgid ""
+"Using options from this tab, you will be able to turn off general "
+"WooCommerce functionalities which are not required to run your store. These "
+"features cannot be disabled using standard WooCommerce configuration options."
+msgstr ""
+"Используя опции этой вкладки, вы сможете отключить общие функции "
+"WooCommerce, которые не требуются для работы вашего магазина. Эти функции не "
+"могут быть отключены с помощью стандартных опций конфигурации WooCommerce."
+
+#: includes/settings/class-disable-bloat-settings-main.php:447
+msgid ""
+"WooCommerce Admin is a built-in feature in WooCommerce. It is a javascript-"
+"driven dashboard. WooCommerce Admin's features continue to become "
+"increasingly blended into the merchant experience in WooCommerce. It can "
+"cause performance issues and slow down your website. Disabling the feature "
+"can help speed up your website and improve the user experience for your "
+"customers. Using the options below, you can effectively disable WooCommerce "
+"Admin, Analytics, Home screen and other features that are making your admin "
+"panel slower."
+msgstr ""
+"WooCommerce Admin - это встроенная функция в WooCommerce. Это приборная "
+"панель, работающая на javascript. Функции WooCommerce Admin все больше и "
+"больше вливаются в работу продавца в WooCommerce. Она может вызывать "
+"проблемы с производительностью и замедлять работу сайта. Отключение этой "
+"функции может помочь ускорить работу сайта и улучшить пользовательское "
+"восприятие для ваших клиентов. Используя приведенные ниже опции, можно "
+"эффективно отключить WooCommerce Admin, Analytics, Home screen и другие "
+"функции, которые замедляют работу панели администратора."
+
+#: includes/settings/class-disable-bloat-settings-main.php:457
+msgid "Disable WooCommerce Admin completely"
+msgstr "Полностью отключить WooCommerce Admin"
+
+#: includes/settings/class-disable-bloat-settings-main.php:458
+msgid "Choose which WooCommerce Admin features to disable"
+msgstr "Выберите, какие функции администратора WooCommerce следует отключить"
+
+#: includes/settings/class-disable-bloat-settings-main.php:459
+msgid "Keep WooCommerce Admin enabled (do nothing)"
+msgstr "Оставить WooCommerce Admin включенным (ничего не делать)"
+
+#: includes/settings/class-disable-bloat-settings-main.php:462
+msgid ""
+"You can either completely disable the whole WooCommerce Admin (Analytics "
+"menu, Notification bar, Home screen and more) or choose to keep it enabled, "
+"but disable its particular features. If you choose the third option, no "
+"changes will be applied."
+msgstr ""
+"Вы можете либо полностью отключить всю админку WooCommerce (меню "
+"\"Аналитика\", панель уведомлений, главный экран и т.д.), либо оставить ее "
+"включенной, но отключить отдельные ее функции. Если вы выберете третий "
+"вариант, то никакие изменения не будут применены."
+
+#: includes/settings/class-disable-bloat-settings-main.php:470
+msgid "Activity panels"
+msgstr "Панели активности"
+
+#: includes/settings/class-disable-bloat-settings-main.php:471
+msgid "Analytics"
+msgstr "Аналитика"
+
+#: includes/settings/class-disable-bloat-settings-main.php:472
+msgid "Analytics scheduled import"
+msgstr "Плановый импорт аналитики"
+
+#: includes/settings/class-disable-bloat-settings-main.php:473
+msgid "Coming soon newsletter template"
+msgstr "Шаблон рассылки для режима «Скоро открытие»"
+
+#: includes/settings/class-disable-bloat-settings-main.php:474
+msgid "Core profiler (setup wizard)"
+msgstr "Core profiler (мастер настройки)"
+
+#: includes/settings/class-disable-bloat-settings-main.php:475
+msgid "Coupons"
+msgstr "Купоны"
+
+#: includes/settings/class-disable-bloat-settings-main.php:476
+msgid "Customer Effort Score"
+msgstr "Оценка эффективности работы с клиентами"
+
+#: includes/settings/class-disable-bloat-settings-main.php:477
+msgid "Customize your store"
+msgstr "Настройка вашего магазина"
+
+#: includes/settings/class-disable-bloat-settings-main.php:478
+msgid "Experimental blocks"
+msgstr "Экспериментальные блоки"
+
+#: includes/settings/class-disable-bloat-settings-main.php:479
+msgid "Use new sample products CSV file"
+msgstr "Использование нового CSV-файла с образцами продуктов"
+
+#: includes/settings/class-disable-bloat-settings-main.php:480
+msgid "Interactivity API mini cart"
+msgstr "Мини-корзина на Interactivity API"
+
+#: includes/settings/class-disable-bloat-settings-main.php:481
+msgid "Homescreen"
+msgstr "Главный экран"
+
+#: includes/settings/class-disable-bloat-settings-main.php:482
+msgid "Import sample products"
+msgstr "Импортные образцы продукции"
+
+#: includes/settings/class-disable-bloat-settings-main.php:483
+msgid "Launch your store"
+msgstr "Запуск вашего магазина"
+
+#: includes/settings/class-disable-bloat-settings-main.php:484
+msgid "Marketing"
+msgstr "Маркетинг"
+
+#: includes/settings/class-disable-bloat-settings-main.php:485
+msgid "Minified JS"
+msgstr "Минифицированный JS"
+
+#: includes/settings/class-disable-bloat-settings-main.php:486
+msgid "Mobile App Banner"
+msgstr "Баннер для мобильного приложения"
+
+#: includes/settings/class-disable-bloat-settings-main.php:487
+msgid "Multichannel Marketing"
+msgstr "Многоканальный маркетинг"
+
+#: includes/settings/class-disable-bloat-settings-main.php:488
+msgid "Navigation"
+msgstr "Навигация"
+
+#: includes/settings/class-disable-bloat-settings-main.php:489
+msgid "New product editor"
+msgstr "Редактор новых товаров"
+
+#: includes/settings/class-disable-bloat-settings-main.php:490
+msgid "Onboarding"
+msgstr "Onboarding"
+
+#: includes/settings/class-disable-bloat-settings-main.php:491
+msgid "Onboarding tasks"
+msgstr "Задачи по введению в должность"
+
+#: includes/settings/class-disable-bloat-settings-main.php:492
+msgid "Order details redesign"
+msgstr "Новый дизайн сведений о заказе"
+
+#: includes/settings/class-disable-bloat-settings-main.php:493
+msgid "Pattern toolkit full composability"
+msgstr "Полная компонуемость Pattern toolkit"
+
+#: includes/settings/class-disable-bloat-settings-main.php:494
+msgid "Payment gateway suggestions"
+msgstr "Предложения по платежным шлюзам"
+
+#: includes/settings/class-disable-bloat-settings-main.php:495
+msgid "Printful"
+msgstr "Printful"
+
+#: includes/settings/class-disable-bloat-settings-main.php:496
+msgid "New product editor (block-based)"
+msgstr "Новый редактор товаров (на основе блоков)"
+
+#: includes/settings/class-disable-bloat-settings-main.php:497
+msgid "Product custom fields"
+msgstr "Произвольные поля товаров"
+
+#: includes/settings/class-disable-bloat-settings-main.php:498
+msgid "Product data views"
+msgstr "Представления данных товаров (Data Views)"
+
+#: includes/settings/class-disable-bloat-settings-main.php:499
+msgid "Product variation management"
+msgstr "Управление вариациями продукции"
+
+#: includes/settings/class-disable-bloat-settings-main.php:500
+msgid "Product variations classic redesign"
+msgstr "Новый дизайн классических вариаций товаров"
+
+#: includes/settings/class-disable-bloat-settings-main.php:501
+msgid "Products catalog API"
+msgstr "API каталога товаров"
+
+#: includes/settings/class-disable-bloat-settings-main.php:502
+msgid "Remote free extensions"
+msgstr "Удаленные бесплатные расширения"
+
+#: includes/settings/class-disable-bloat-settings-main.php:503
+msgid "Remote inbox notifications"
+msgstr "Удаленные уведомления о входящих сообщениях"
+
+#: includes/settings/class-disable-bloat-settings-main.php:504
+msgid "REST API v4"
+msgstr "REST API v4"
+
+#: includes/settings/class-disable-bloat-settings-main.php:505
+msgid "Settings"
+msgstr "Настройки"
+
+#: includes/settings/class-disable-bloat-settings-main.php:506
+msgid "New settings UI"
+msgstr "Новый интерфейс настроек"
+
+#: includes/settings/class-disable-bloat-settings-main.php:507
+msgid "Shipping label banner"
+msgstr "Баннер для отгрузочной этикетки"
+
+#: includes/settings/class-disable-bloat-settings-main.php:508
+msgid "Shipping setting tour"
+msgstr "Экскурсия по настройке отгрузки"
+
+#: includes/settings/class-disable-bloat-settings-main.php:509
+msgid "Shipping smart defaults"
+msgstr "Отгрузка интеллектуальных умолчаний"
+
+#: includes/settings/class-disable-bloat-settings-main.php:510
+msgid "Store alerts"
+msgstr "Оповещения в магазинах"
+
+#: includes/settings/class-disable-bloat-settings-main.php:511
+msgid "Subscriptions"
+msgstr "Подписки"
+
+#: includes/settings/class-disable-bloat-settings-main.php:512
+msgid "Transient notices"
+msgstr "Уведомления о переходе"
+
+#: includes/settings/class-disable-bloat-settings-main.php:513
+msgid "Use WP Horizon"
+msgstr "Использовать WP Horizon"
+
+#: includes/settings/class-disable-bloat-settings-main.php:514
+msgid "WooCommerce Payments promotion"
+msgstr "Продвижение WooCommerce Payments"
+
+#: includes/settings/class-disable-bloat-settings-main.php:515
+msgid "WooCommerce Payments welcome page"
+msgstr "Приветственная страница WooCommerce Payments"
+
+#: includes/settings/class-disable-bloat-settings-main.php:516
+msgid "Woo mobile welcome"
+msgstr "Woo mobile welcome"
+
+#: includes/settings/class-disable-bloat-settings-main.php:584
+msgid ""
+"Choose which of the WooCommerce Admin features should be disabled. The ones "
+"you choose will be <strong>disabled</strong>, and the ones that had not been "
+"selected will stay <strong>active</strong>.<br />This list comes from "
+"WooCommerce itself. Since WooCommerce 11, WooCommerce only lets plugins "
+"switch off a few of its admin features this way (often just Store alerts), "
+"so the list may be short. WooCommerce Analytics can be turned off under "
+"WooCommerce > Settings > Advanced > Features, and the Marketing hub with the "
+"Marketing Hub option below."
+msgstr ""
+"Выберите, какие функции администратора WooCommerce следует отключить. "
+"Выбранные будут <strong>отключены</strong>, а невыбранные останутся "
+"<strong>активными</strong>.<br />Этот список предоставляет сам WooCommerce. "
+"Начиная с WooCommerce 11, WooCommerce позволяет плагинам отключать таким "
+"образом лишь некоторые функции администратора (часто только оповещения "
+"магазина), поэтому список может быть коротким. Аналитику WooCommerce можно "
+"отключить в разделе WooCommerce > Настройки > Дополнительно > Функции, а "
+"маркетинговый центр — с помощью опции «Маркетинговый центр» ниже."
+
+#: includes/settings/class-disable-bloat-settings-main.php:595
+msgid "Disable Marketing"
+msgstr "Отключение маркетинга"
+
+#: includes/settings/class-disable-bloat-settings-main.php:596
+msgid ""
+"This option will completely disable WooCommerce Marketing Hub. Coupon menu "
+"entry will stay accessible the old way (WooCommerce -> Coupons)."
+msgstr ""
+"Эта опция полностью отключит WooCommerce Marketing Hub. Пункт меню купонов "
+"останется доступным по-старому (WooCommerce -> Купоны)."
+
+#: includes/settings/class-disable-bloat-settings-main.php:603
+msgid ""
+"WooCommerce is constantly trying to promote and advertise add-ons by adding "
+"nags to your admin panel. Now you can turn off or hide them."
+msgstr ""
+"WooCommerce постоянно пытается продвигать и рекламировать надстройки, "
+"добавляя клячи в вашу панель администратора. Теперь вы можете отключить или "
+"скрыть их."
+
+#: includes/settings/class-disable-bloat-settings-main.php:612
+msgid "Disable WooCommerce.com notice"
+msgstr "Отключение уведомления WooCommerce.com"
+
+#: includes/settings/class-disable-bloat-settings-main.php:613
+msgid ""
+"Disables notice from WooCommerce.com plugins: <code>Connect your store to "
+"WooCommerce.com to receive extensions updates and support</code>."
+msgstr ""
+"Отключает уведомление от плагинов WooCommerce.com: <code>Connect your store "
+"to WooCommerce.com to receive extensions updates and support</code> ."
+
+#: includes/settings/class-disable-bloat-settings-main.php:623
+msgid "Disable WooCommerce Marketplace Suggestions"
+msgstr "Отключение предложений каталога WooCommerce"
+
+#: includes/settings/class-disable-bloat-settings-main.php:624
+msgid ""
+"This option will disable Marketplace Suggestions and promotions. Suggestions "
+"are visible on the product edit page and on the Orders pages. It also turns "
+"off the \"Show suggestions\" setting in WooCommerce > Settings > Advanced > "
+"WooCommerce.com, which stops payment, shipping and extension recommendations "
+"and remote inbox notes from being fetched."
+msgstr ""
+"Эта опция отключит предложения каталога и рекламу. Предложения отображаются "
+"на странице редактирования товара и на страницах заказов. Также отключается "
+"настройка «Показывать предложения» в разделе WooCommerce > Настройки > "
+"Дополнительно > WooCommerce.com, что прекращает загрузку рекомендаций по "
+"платежам, доставке и расширениям, а также удалённых заметок для входящих."
+
+#: includes/settings/class-disable-bloat-settings-main.php:634
+msgid "Disable Extensions & My Subscriptions submenus"
+msgstr "Отключение подменю «Расширения» и «Мои подписки»"
+
+#: includes/settings/class-disable-bloat-settings-main.php:635
+msgid ""
+"Hide Extensions & My Subscriptions submenus in the WooCommerce menu in your "
+"admin panel menu. <strong>Reload the page after saving changes to see the "
+"results.</strong>"
+msgstr ""
+"Скрытие разделов расширений подписок в меню WooCommerce на панели "
+"администратора. <strong>Перезагрузите страницу после сохранения изменений, "
+"чтобы увидеть результаты</strong>"
+
+#: includes/settings/class-disable-bloat-settings-main.php:645
+msgid "Disable Recommended shipping solutions metabox"
+msgstr "Отключение метабокса рекомендуемых решений для доставки"
+
+#: includes/settings/class-disable-bloat-settings-main.php:646
+msgid ""
+"Recommended shipping solutions metabox is appearing on Shipping "
+"configurations pages in WooCommerce and is primarily used for advertisement."
+msgstr ""
+"Метабокс рекомендуемых решений для доставки появляется на страницах "
+"конфигурации доставки в WooCommerce и в основном используется для рекламы."
+
+#: includes/settings/class-disable-bloat-settings-main.php:656
+msgid "Disable Recommended payments solutions metabox"
+msgstr "Отключение метабокса рекомендуемых платёжных решений"
+
+#: includes/settings/class-disable-bloat-settings-main.php:657
+msgid ""
+"Recommended payments solutions metabox is appearing on Payments "
+"configurations pages in WooCommerce and is primarily used for advertisement."
+msgstr ""
+"Метабокс рекомендуемых платежных решений отображается на страницах "
+"конфигурации платежей в WooCommerce и в основном используется для рекламы."
+
+#: includes/settings/class-disable-bloat-settings-main.php:667
+msgid ""
+"Hide Discover other payment providers link on the Payments Settings screen\n"
+msgstr ""
+"Скрыть ссылку Discover other payments providers на экране Payments Settings "
+"(Настройки платежей)\n"
+
+#: includes/settings/class-disable-bloat-settings-main.php:669
+msgid ""
+"<i>Discover other payment providers</i> link is displayed below your payment "
+"gateways and directs the user to the external marketplace with paid "
+"extensions."
+msgstr ""
+"Ссылка <i>Откройте для себя другие платёжные сервисы</i> отображается под "
+"настроенными платёжными шлюзами и направляет на внешний каталог платных "
+"расширений."
+
+#: includes/settings/class-disable-bloat-settings-main.php:676
+msgid ""
+"The company behind WooCommerce actively promotes its add-ons, plugins, and "
+"extensions. They also affect the emails you receive from your webshop. This "
+"behavior can be seen as annoying or nagging by some users. Use the option "
+"below to stay balanced."
+msgstr ""
+"Компания, создавшая WooCommerce, активно продвигает свои дополнения, плагины "
+"и расширения. Они также влияют на электронные письма, которые вы получаете "
+"от своего интернет-магазина. Такое поведение может показаться некоторым "
+"пользователям раздражающим или назойливым. Чтобы сохранить равновесие, "
+"воспользуйтесь приведенной ниже опцией."
+
+#: includes/settings/class-disable-bloat-settings-main.php:687
+msgid "Remove the \"Get the app\" from WooCommerce emails footer"
+msgstr "Удаление ссылки «Получить приложение» из подвала писем WooCommerce"
+
+#: includes/settings/class-disable-bloat-settings-main.php:689
+msgid ""
+"WooCommerce is adding its own prompts to the footer of emails sent to the "
+"shop's admin. Enable this option to get rid of the annoying text in your "
+"emails."
+msgstr ""
+"Отключение подсказок WooCommerce, размещаемых в подвале писем, отправляемых "
+"администратору магазина."
+
+#: includes/settings/class-disable-bloat-settings-main.php:699
+msgid "Disable WooCommerce guide email notifications"
+msgstr "Отключение уведомлений о гиде WooCommerce по электронной почте"
+
+#: includes/settings/class-disable-bloat-settings-main.php:700
+msgid ""
+"WooCommerce sends email notifications with additional guidance to complete "
+"the Store Setup. Enable this option to block this behavior and stop sending "
+"these emails."
+msgstr ""
+"WooCommerce отправляет по электронной почте уведомления с дополнительными "
+"инструкциями для завершения настройки магазина. Включите эту опцию, чтобы "
+"заблокировать такое поведение и прекратить отправку этих писем."
+
+#: includes/settings/class-disable-bloat-settings-main.php:707
+msgid ""
+"Speed up your site by turning off unwanted scripts that are being loaded in "
+"the background in admin panel."
+msgstr ""
+"Ускорьте свой сайт, отключив нежелательные скрипты, которые загружаются в "
+"фоновом режиме в панели администратора."
+
+#: includes/settings/class-disable-bloat-settings-main.php:716
+msgid "Disable WooCommerce Status Meta Box"
+msgstr "Отключение метаблока статуса WooCommerce"
+
+#: includes/settings/class-disable-bloat-settings-main.php:717
+msgid ""
+"Enabling this option will remove WooCommerce Status Meta Box from WordPress "
+"Dashboard."
+msgstr ""
+"Включение этой опции удалит метабокс статуса WooCommerce с панели управления "
+"WordPress."
+
+#: includes/settings/class-disable-bloat-settings-main.php:727
+msgid "Disable WooCommerce Dashboard Setup Widget"
+msgstr "Отключение виджета настройки панели управления WooCommerce"
+
+#: includes/settings/class-disable-bloat-settings-main.php:728
+msgid ""
+"Enabling this option will remove WooCommerce Dashboard Setup Widget from "
+"WordPress Dashboard."
+msgstr ""
+"Включение этой опции удалит виджет настройки панели управления WooCommerce "
+"из панели управления WordPress."
+
+#: includes/settings/class-disable-bloat-settings-main.php:740
+msgid ""
+"This option allows you to disable the new WooCommerce product editor, which "
+"is currently in beta and disabled by default (opt-in)."
+msgstr ""
+"Эта опция позволяет отключить новый редактор продуктов WooCommerce, который "
+"в настоящее время находится в бета-версии и отключен по умолчанию (opt-in)."
+
+#: includes/settings/class-disable-bloat-settings-main.php:751
+msgid "Disable WooCommerce Blocks (back-end)"
+msgstr "Отключение блоков WooCommerce в админке"
+
+#: includes/settings/class-disable-bloat-settings-main.php:753
+msgid ""
+"Activating this option will disable WooCommerce Blocks scripts from loading "
+"in the admin panel. The WordPress Block Editor will load and run faster, but "
+"WooCommerce Blocks won't be available to add from the Block Editor level."
+msgstr ""
+"Активация этой опции отключит загрузку скриптов WooCommerce Blocks в панели "
+"администратора. Редактор блоков WordPress будет загружаться и работать "
+"быстрее, но блоки WooCommerce не будут доступны для добавления на уровне "
+"редактора блоков."
+
+#: includes/settings/class-disable-bloat-settings-main.php:760
+msgid ""
+"By default, quite a lot of scripts and styles are automatically loading "
+"while browsing the front-end of your shop. Use the options below to disable "
+"them."
+msgstr ""
+"По умолчанию довольно много скриптов и стилей автоматически загружаются при "
+"просмотре интерфейса вашего магазина. Используйте параметры ниже, чтобы "
+"отключить их."
+
+#: includes/settings/class-disable-bloat-settings-main.php:769
+msgid "Disable WooCommerce Widgets"
+msgstr "Отключение виджетов WooCommerce"
+
+#: includes/settings/class-disable-bloat-settings-main.php:770
+msgid ""
+"WooCommerce by default comes with a lot of widgets installed. They often are "
+"not used at all, but can add backend load and front-end load. Use this "
+"option to disable the WooCommerce widgets. <strong>Warning:</strong> Please "
+"make sure that you are not using any of WooCommerce Widgets anywhere in your "
+"site."
+msgstr ""
+"WooCommerce по умолчанию поставляется с большим количеством установленных "
+"виджетов. Часто они вообще не используются, но могут увеличивать нагрузку на "
+"бэкэнд и фронтэнд. Используйте эту опцию для отключения виджетов "
+"WooCommerce. <strong>Внимание:</strong> Убедитесь, что ни один из виджетов "
+"WooCommerce не используется на вашем сайте."
+
+#: includes/settings/class-disable-bloat-settings-main.php:780
+msgid "Disable WooCommerce scripts and styles"
+msgstr "Отключение скриптов и стилей WooCommerce"
+
+#: includes/settings/class-disable-bloat-settings-main.php:781
+msgid ""
+"Use this option to disable WooCommerce scripts (javascript) and styles (CSS) "
+"everywhere except on product, cart and checkout pages."
+msgstr ""
+"Используйте этот параметр, чтобы отключить сценарии WooCommerce (javascript) "
+"и стили (CSS) везде, кроме страниц товаров, корзины и оформления заказа."
+
+#: includes/settings/class-disable-bloat-settings-main.php:791
+msgid "Disable WooCommerce Cart Fragments"
+msgstr "Отключение фрагментов корзины WooCommerce"
+
+#: includes/settings/class-disable-bloat-settings-main.php:792
+msgid ""
+"The cart fragments feature is used to update the cart total without "
+"refreshing the page. <strong>Warning:</strong> Disabling it will speed up "
+"your store, but may result in wrong calculations in mini cart. Use with "
+"caution."
+msgstr ""
+"Функция фрагментов корзины используется для обновления общей суммы корзины "
+"без обновления страницы. <strong>Предупреждение:</strong> его отключение "
+"ускорит ваш магазин, но может привести к неправильным расчетам в мини-"
+"корзине. Используйте с осторожностью."
+
+#: includes/settings/class-disable-bloat-settings-main.php:803
+msgid "Disable WooCommerce Blocks (front-end)"
+msgstr "Отключение блоков WooCommerce во фронтенде"
+
+#: includes/settings/class-disable-bloat-settings-main.php:805
+msgid ""
+"WooCommerce Blocks module loads tons of CSS files (200 KB) in your site "
+"front-end. Activating this option will turn off loading the WooCommerce "
+"Blocks in your store and should improve page loading speed. If you are using "
+"any of the Blocks, they won't display correctly after enabling this option. "
+"The Cart and Checkout pages always keep their block styles, so your store "
+"can still take orders."
+msgstr ""
+"Модуль WooCommerce Blocks загружает множество CSS-файлов (200 КБ) во "
+"фронтенде сайта. Активация этой опции отключит загрузку блоков WooCommerce в "
+"магазине и должна улучшить скорость загрузки страниц. Если вы используете "
+"какие-либо блоки, после включения этой опции они не будут отображаться "
+"корректно. Страницы корзины и оформления заказа всегда сохраняют стили своих "
+"блоков, поэтому магазин по-прежнему может принимать заказы."
+
+#: includes/settings/class-disable-bloat-settings-main.php:816
+msgid "Disable unnecessary Stripe scripts"
+msgstr "Отключение ненужных скриптов Stripe"
+
+#: includes/settings/class-disable-bloat-settings-main.php:818
+msgid ""
+"Enabling this option will disable Stripe Payment Request Button on all "
+"product pages. The Stripe scripts won't be loaded on the product pages so "
+"the pages should be loading faster."
+msgstr ""
+"Включение этой опции отключит кнопку запроса платежа Stripe на всех "
+"страницах продукта. Скрипты Stripe не будут загружаться на страницы товаров, "
+"поэтому страницы должны загружаться быстрее."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:22
+#: includes/settings/class-disable-bloat-settings.php:50
+msgid "Site performance"
+msgstr "Производительность сайта"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:30
+msgid "Speed up your site"
+msgstr "Ускорьте свой сайт"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:181
+msgid "Disable speculative loading"
+msgstr "Отключение спекулятивной загрузки"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:182
+msgid ""
+"Since WordPress 6.8, browsers are told to prefetch pages when a visitor "
+"hovers over a link. On a store this can mean extra requests to cart, account "
+"and product pages that are never opened, adding server load and noise in "
+"your analytics. This option removes the speculation rules script."
+msgstr ""
+"Начиная с WordPress 6.8, браузеры получают указание предварительно загружать "
+"страницы, когда посетитель наводит курсор на ссылку. В магазине это может "
+"означать лишние запросы к страницам корзины, аккаунта и товаров, которые так "
+"и не открываются, что увеличивает нагрузку на сервер и создаёт шум в "
+"аналитике. Эта опция удаляет скрипт правил спекулятивной загрузки "
+"(speculation rules)."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:192
+msgid "Remove the image auto-sizes inline CSS"
+msgstr "Удаление встроенного CSS auto-sizes для изображений"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:193
+msgid ""
+"Since WordPress 6.7, every page gets an inline style for lazy-loaded images, "
+"and those images get sizes=\"auto\". Disable it if your theme or an image "
+"optimization plugin already handles image sizes."
+msgstr ""
+"Начиная с WordPress 6.7, на каждую страницу добавляется встроенный стиль для "
+"изображений с отложенной загрузкой, а сами изображения получают "
+"sizes=\"auto\". Отключите это, если ваша тема или плагин оптимизации "
+"изображений уже управляет размерами изображений."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:203
+msgid "Remove global styles and classic theme styles"
+msgstr "Удаление глобальных стилей и стилей классической темы"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:204
+msgid ""
+"Removes the global-styles and classic-theme-styles inline CSS that WordPress "
+"adds to every page. Only applies to classic (non-block) themes, block themes "
+"are left alone. Do not use it if your content uses block editor colors, font "
+"sizes or button styles."
+msgstr ""
+"Удаляет встроенный CSS global-styles и classic-theme-styles, который "
+"WordPress добавляет на каждую страницу. Применяется только к классическим "
+"(не блочным) темам, блочные темы не затрагиваются. Не используйте эту опцию, "
+"если в вашем контенте используются цвета, размеры шрифтов или стили кнопок "
+"редактора блоков."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:211
+msgid "Remove scripts from Header"
+msgstr "Удаление скриптов из шапки"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:329
+msgid ""
+"Page load time is very important for your visitors. To improve page load "
+"time, try to disable scripts, features, and unnecessary queries:"
+msgstr ""
+"Время загрузки страницы очень важно для ваших посетителей. Для увеличения "
+"времени загрузки страницы постарайтесь отключить скрипты, функции и ненужные "
+"запросы:"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:335
+msgid ""
+"Use the settings from this section to reduce page load time on the front-end "
+"of your WordPress site. Before disabling them, please make sure that you "
+"will not use any of these features - so they can be safely turned off."
+msgstr ""
+"Используйте настройки из этого раздела, чтобы сократить время загрузки "
+"страницы в интерфейсе вашего сайта WordPress. Перед их отключением "
+"убедитесь, что вы не будете использовать ни одну из этих функций, поэтому их "
+"можно безопасно отключить."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:345
+msgid "Disable Password Strength Meter"
+msgstr "Отключение проверки надёжности пароля"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:346
+msgid ""
+"Removes the WordPress and WooCommerce password strength meter scripts (over "
+"400 KB) from non-essential pages."
+msgstr ""
+"Удаляет сценарии измерения надежности пароля WordPress и WooCommerce (более "
+"400 КБ) с второстепенных страниц."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:356
+msgid "Load Comments script only when needed"
+msgstr "Загружать скрипт комментариев только при необходимости"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:357
+msgid ""
+"By default, WordPress Comments javascript files are loaded everywhere on "
+"your site. This option will load the Comments script only when needed (on "
+"single posts and pages with existing comments)."
+msgstr ""
+"По умолчанию файлы javascript комментариев WordPress загружаются везде на "
+"вашем сайте. Эта опция будет загружать скрипт комментариев только при "
+"необходимости (для отдельных сообщений и страниц с существующими "
+"комментариями)."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:367
+msgid "Prevent auto-linking URLs in comments"
+msgstr "Запретить автоматическое связывание URL-адресов в комментариях"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:368
+msgid ""
+"In a standard WordPress installation, adding clickable links to the comments "
+"is made on the fly while generating the page which may be time- and resource-"
+"consuming. This option will prevent auto-linking URLs in comments."
+msgstr ""
+"В стандартной установке WordPress добавление кликабельных ссылок к "
+"комментариям производится на лету при создании страницы, что может отнимать "
+"много времени и ресурсов. Этот параметр предотвратит автоматическую привязку "
+"URL-адресов в комментариях."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:378
+msgid "Disable WordPress Dashicons on the front-end"
+msgstr "Отключение значков панели WordPress во фронденде"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:379
+msgid ""
+"Dashicons add additional overhead to your site, slowing it down, especially "
+"on slower computers or mobile devices. Disabling dashicons can help reduce "
+"the total size of your page and improve your site's performance."
+msgstr ""
+"Значки панели увеличивают нагрузку на сайт, замедляя его работу, особенно на "
+"медленных компьютерах и мобильных устройствах. Отключение значков панели "
+"может помочь уменьшить общий размер страницы и повысить производительность "
+"сайта."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:392
+msgid ""
+"The jQuery Migrate was introduced in WordPress to provide backward "
+"compatibility for older jQuery code. However, in recent versions of "
+"WordPress, many of the compatibility issues have been resolved, so it is no "
+"longer necessary in most cases. Disabling jQuery Migrate can improve the "
+"performance of your WordPress website by reducing the amount of JavaScript "
+"code that needs to be loaded, and by reducing the number of warnings and "
+"error messages that are output to the browser console. Additionally, by "
+"disabling the plugin, you can avoid potential security vulnerabilities that "
+"may arise from using outdated and unsupported code."
+msgstr ""
+"Функция jQuery Migrate была введена в WordPress для обеспечения обратной "
+"совместимости старого кода jQuery. Однако в последних версиях WordPress "
+"многие проблемы совместимости были решены, поэтому в большинстве случаев "
+"необходимость в ней отпала. Отключение jQuery Migrate может повысить "
+"производительность сайта WordPress за счет уменьшения количества "
+"загружаемого JavaScript-кода, а также за счет уменьшения количества "
+"предупреждений и сообщений об ошибках, выводимых в консоль браузера. Кроме "
+"того, отключение плагина позволяет избежать потенциальных уязвимостей в "
+"системе безопасности, которые могут возникнуть в результате использования "
+"устаревшего и неподдерживаемого кода."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:403
+msgid "Remove DNS prefetch to s.w.org"
+msgstr "Отключение предварительной загрузки DNS для s.w.org"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:405
+msgid ""
+"DNS prefetching is an attempt to resolve domain names before a user tries to "
+"follow a link. Activating this option will remove DNS prefetch to s.w.org "
+"and may result in page load optimization."
+msgstr ""
+"Предварительная выборка DNS — это попытка разрешения доменных имен до того, "
+"как пользователь попытается перейти по ссылке. Активация этой опции удалит "
+"предварительную загрузку DNS для s.w.org и может привести к оптимизации "
+"загрузки страницы."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:427
+msgid "Archives"
+msgstr "Архивы"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:432
+msgid "Audio"
+msgstr "Аудио"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:437
+msgid "Block"
+msgstr "Блок"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:444
+msgid "Calendar"
+msgstr "Календарь"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:449
+msgid "Categories"
+msgstr "Рубрики"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:454
+msgid "Custom HTML"
+msgstr "HTML-код"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:461
+msgid "Gallery"
+msgstr "Галерея"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:466
+msgid "Image"
+msgstr "Изображение"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:471
+msgid "Meta"
+msgstr "Мета"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:478
+msgid "Navigation Menu"
+msgstr "Меню навигации"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:483
+msgid "Pages"
+msgstr "Страницы"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:488
+msgid "RSS"
+msgstr "RSS"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:495
+msgid "Recent Comments"
+msgstr "Свежие комментарии"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:500
+msgid "Recent Posts"
+msgstr "Свежие записи"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:505
+msgid "Search"
+msgstr "Поиск"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:512
+msgid "Tag Cloud"
+msgstr "Облако меток"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:517
+msgid "Text"
+msgstr "Текст"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:522
+msgid "Video"
+msgstr "Видео"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:527
+msgid ""
+"WordPress by default comes with a lot of sidebar widgets installed. They "
+"often are not used at all, but can add backend load and front-end load. "
+"Choose which sidebar widgets you would like to disable for this site. The "
+"<strong>ones you choose will be disabled</strong>, and the <strong>ones that "
+"had not been selected will stay active</strong>."
+msgstr ""
+"WordPress по умолчанию поставляется с большим количеством установленных "
+"виджетов боковой панели. Часто они вообще не используются, но могут "
+"увеличивать нагрузку на backend и frontend. Выберите виджеты боковой панели, "
+"которые вы хотите отключить для этого сайта. <strong>Выбранные вами виджеты "
+"будут отключены</strong>, а те, которые <strong>не были выбраны, останутся "
+"активными</strong>."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:539
+msgid "Remove WordPress & WooCommerce Meta Generator Tag"
+msgstr "Удаление тег генератора метаданных WordPress и WooCommerce"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:541
+msgid ""
+"Meta Generator Tag displays the WordPress & WooCommerce version number. "
+"Removing the meta generator tag protects you against attacks and may reduce "
+"your web page's size. Use this option to disable the Meta Tag generated by "
+"WordPress, WooCommerce, and many other plugins that hook up with the "
+"wp_generator action."
+msgstr ""
+"Тег Meta Generator отображает номер версии WordPress и WooCommerce. Удаление "
+"тега генератора метаданных защитит вас от атак и может уменьшить размер "
+"вашей веб-страницы. Используйте эту опцию, чтобы отключить метатег, "
+"созданный WordPress, WooCommerce и многими другими плагинами, которые "
+"связаны с действием wp_generator."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:552
+msgid "Remove emoji styles and scripts"
+msgstr "Удаление стилей и скриптов Emoji"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:554
+msgid ""
+"Remove the code bloat used to add support for emojis in older browsers. "
+"Emoticons and emojis will still work in browsers that have built-in support "
+"for them."
+msgstr ""
+"Удаление избыточного кода, обеспечивающего поддержку смайликов в старых "
+"браузерах. Смайлики и эмодзи по-прежнему будут работать в браузерах со "
+"встроенной их поддержкой."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:567
+msgid ""
+"Prevents the WordPress core feature known as wp-embed from loading on your "
+"website. The wp-embed feature allows you to embed videos, images, tweets, "
+"and other types of content from various platforms by pasting a URL into the "
+"WordPress editor. While this feature can be useful, it can also slow down "
+"your site's loading times, increase your server resources usage, and pose "
+"potential security risks."
+msgstr ""
+"Предотвращает загрузку на сайте функции ядра WordPress, известной как wp-"
+"embed. Функция wp-embed позволяет вставлять видео, изображения, твиты и "
+"другие виды контента с различных платформ путем вставки URL-адреса в "
+"редактор WordPress. Хотя эта функция может быть полезной, она также может "
+"замедлять загрузку сайта, увеличивать использование ресурсов сервера и "
+"создавать потенциальные риски для безопасности."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:574
+msgid ""
+"Remove unwanted scripts from the Header section of your site. The header "
+"section is used on all of your subpages and in most cases you do not need to "
+"load all the default scripts. Use the option below to turn them off."
+msgstr ""
+"Удаление ненужных скриптов из раздела Header. Раздел Header используется на "
+"всех подстраницах, и в большинстве случаев не нужно загружать все "
+"стандартные скрипты."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:584
+msgid "Remove RSS Feed Links"
+msgstr "Удаление ссылок RSS"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:586
+msgid ""
+"If you do not use RSS feeds, you can safely turn them off without losing any "
+"functionality. Links to RSS Feeds will be removed from the site header, but "
+"the process of generating RSS feeds will still be active."
+msgstr ""
+"Если вы не используете RSS-каналы, вы можете безопасно отключить их без "
+"потери функциональности. Ссылки на RSS-каналы будут удалены из шапки сайта, "
+"но процесс создания RSS-каналов останется активным."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:597
+msgid "Disable all RSS feeds"
+msgstr "Отключение всех RSS-каналов"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:599
+msgid ""
+"You can also completely disable the RSS generation process by activating "
+"this option. If it is a feature that you do not plan to use, you can disable "
+"RSS Feeds."
+msgstr ""
+"Вы также можете полностью отключить процесс генерации RSS, активировав эту "
+"опцию. Если вы не планируете использовать эту функцию, вы можете отключить "
+"RSS-каналы."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:610
+msgid "Remove the Generator Tag From RSS Feeds"
+msgstr "Удаление тега генератора из RSS"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:612
+msgid "This option will Remove the Generator Tag From RSS Feeds"
+msgstr "Эта опция удалит тег генератора из RSS-каналов"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:623
+msgid "Remove Link to the Windows Live Writer Manifest File"
+msgstr "Удаление ссылки на файл манифеста Windows Live Writer"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:625
+msgid ""
+"If are not using software called Windows Live Writer, you can safely turn "
+"off this feature that is added to your header by default."
+msgstr ""
+"Если вы не используете программное обеспечение под названием Windows Live "
+"Writer, вы можете безопасно отключить эту функцию, которая по умолчанию "
+"добавлена в ваш заголовок."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:636
+msgid "Remove RSD link"
+msgstr "Удаление ссылки RSD"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:638
+msgid ""
+"RSD link is a tag that is added to your Header by default. The RSD link is "
+"used by software blog clients. If you access your site admin panel from the "
+"browser then it is safe for you to remove the RSD Link."
+msgstr ""
+"Ссылка RSD — это тег, который по умолчанию добавляется в ваш заголовок. "
+"Ссылка RSD используется клиентами блогов программного обеспечения. Если вы "
+"получаете доступ к панели администратора вашего сайта из браузера, вы можете "
+"безопасно удалить ссылку RSD."
+
+#: includes/settings/class-disable-bloat-settings-performance.php:649
+msgid "Remove Shortlink From HTTP Header"
+msgstr "Удаление короткой ссылки из заголовка HTTP"
+
+#: includes/settings/class-disable-bloat-settings-performance.php:651
+msgid ""
+"Shortlink is the shorter version of the post or page URL. Shortlink (enabled "
+"in WordPress by default) creates a separate request on every page."
+msgstr ""
+"Короткая ссылка — это более короткая версия URL-адреса публикации или "
+"страницы. Короткая ссылка (включена в WordPress по умолчанию) создает "
+"отдельный запрос на каждой странице."
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:22
+#: includes/settings/class-disable-bloat-settings.php:55
+msgid "Plugin data"
+msgstr "Данные плагина"
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:30
+msgid "Plugin data cleanup"
+msgstr "Очистка данных плагина"
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:38
+msgid "Plugin data cleanup during uninstallation"
+msgstr "Очистка данных плагина при деинсталляции"
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:52
+msgid "Export settings to file"
+msgstr "Экспорт настроек в файл"
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:73
+msgid ""
+"Here you can manage your plugin settings. Import, export, or reset settings. "
+"Use it for backup or testing purposes."
+msgstr ""
+"Здесь вы можете управлять настройками плагина. Импорт, экспорт или сброс "
+"настроек. Используйте его для резервного копирования или тестирования."
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:79
+msgid ""
+"If you decide to uninstall the plugin using the standard WordPress <i>Delete "
+"plugin</i> option, you can automatically erase the plugin settings from the "
+"database."
+msgstr ""
+"Если вы решите удалить плагин с помощью стандартной опции WordPress "
+"<i>Delete plugin</i>, вы сможете автоматически стереть настройки плагина из "
+"базы данных."
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:89
+msgid "Clear plugin settings while deleting the plugin"
+msgstr "Очистите настройки плагина при удалении плагина"
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:90
+msgid "Clear plugin data from the database during the uninstallation."
+msgstr "Очистите данные плагина из базы данных во время удаления."
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:98
+msgid ""
+"With the Export feature, you can securely save your settings as a "
+"downloadable JSON file. Click the Export button, and your personalized "
+"settings will be ready for backup or future use. You can use the config file "
+"in other plugin installations."
+msgstr ""
+"С помощью функции экспорта можно надежно сохранить настройки в виде "
+"загружаемого JSON-файла. Нажмите кнопку \"Экспорт\", и ваши персональные "
+"настройки будут готовы для резервного копирования или дальнейшего "
+"использования. Конфигурационный файл можно использовать при установке других "
+"плагинов."
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:110
+msgid "Export and download plugin configuration"
+msgstr "Экспорт и загрузка конфигурации плагина"
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:121
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:245
+msgid "Invalid nonce. Please try again."
+msgstr "Неверный запрос. Пожалуйста, попробуйте еще раз."
+
+#. translators: number of imported options
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:174
+#, php-format
+msgid "The import was successful. %d options were imported."
+msgstr "Импорт прошел успешно. было импортировано %d опций."
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:176
+msgid ""
+"No valid options found for update. Please check your JSON file and make sure "
+"it was correctly exported."
+msgstr ""
+"Для обновления не найдено ни одной корректной опции. Проверьте свой JSON-"
+"файл и убедитесь, что он был экспортирован правильно."
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:179
+msgid ""
+"Invalid JSON file format. Please make sure that you are uploading a right "
+"file."
+msgstr ""
+"Неверный формат файла JSON. Убедитесь, что вы загружаете правильный файл."
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:182
+msgid "There is a problem with reading your file. Please try again."
+msgstr ""
+"Возникла проблема с чтением вашего файла. Пожалуйста, попробуйте еще раз."
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:190
+msgid "Invalid file format or size."
+msgstr "Неверный формат или размер файла."
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:203
+msgid ""
+"Before you can upload your import file, you will need to fix the following "
+"error:"
+msgstr ""
+"Прежде чем вы сможете загрузить файл импорта, необходимо исправить следующие "
+"ошибки:"
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:208
+msgid "Import configuration file"
+msgstr "Импорт файла конфигурации"
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:209
+msgid ""
+"Import the configuration file in JSON format. All settings from the file "
+"will be saved in the database."
+msgstr ""
+"Импортируйте файл конфигурации в формате JSON. Все настройки из файла будут "
+"сохранены в базе данных."
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:212
+msgid "Import Settings"
+msgstr "Импорт настроек"
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:214
+msgid ""
+"Import feature: browse, select your JSON file, and activate the import "
+"process by clicking a button below. Existing data will be overwritten."
+msgstr ""
+"Функция импорта: просмотрите, выберите ваш JSON файл и активируйте процесс "
+"импорта, щёлкнув кнопку ниже. Существующие данные будут перезаписаны."
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:217
+msgid "Choose a JSON file from your computer:"
+msgstr "Выберите JSON-файл с вашего компьютера:"
+
+#. translators: maximum upload size
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:221
+#, php-format
+msgid "Maximum size: %s"
+msgstr "Максимальный размер: %s"
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:227
+msgid "Upload file and import"
+msgstr "Загрузить файл и импортировать"
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:249
+msgid ""
+"Permission denied. Please contact your site administrator to run the export "
+"process."
+msgstr ""
+"Отказано в разрешении. Обратитесь к администратору сайта, чтобы запустить "
+"процесс экспорта."
+
+#: includes/settings/class-disable-bloat-settings-plugin-data.php:273
+msgid ""
+"No options to export. You are probably using a fresh install of Disable "
+"Bloat plugin. Please save the plugin settings to write the configuration to "
+"the database"
+msgstr ""
+"Нет вариантов для экспорта. Вероятно, вы используете новую установку плагина "
+"Disable Bloat. Сохраните настройки плагина, чтобы записать конфигурацию в "
+"базу данных."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:22
+#: includes/settings/class-disable-bloat-settings.php:53
+msgid "Third-party plugins bloat"
+msgstr "Сторонние плагины"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:30
+msgid "Jetpack"
+msgstr "Jetpack"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:80
+msgid "Elementor"
+msgstr "Elementor"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:116
+msgid "SkyVerge"
+msgstr "SkyVerge"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:138
+msgid "Yoast SEO"
+msgstr "Yoast SEO"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:202
+msgid "Contact Form 7"
+msgstr "Contact Form 7"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:224
+msgid "UpDraftPlus"
+msgstr "UpDraftPlus"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:246
+msgid "Advanced Custom Fields"
+msgstr "Advanced Custom Fields"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:268
+msgid "WPML"
+msgstr "WPML"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:290
+msgid "WP Desk"
+msgstr "WP Desk"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:312
+msgid "Flexible Shipping"
+msgstr "Доставка по городам"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:346
+msgid ""
+"The plugin integrates with third-party plugins. Using the options from this "
+"section, you can hide or turn off unwanted User Interface elements that "
+"these plugins add to your admin panel by default. Options for the supported "
+"plugin will be always presented on this screen - the plugin does not detect "
+"if you have a specific plugin installed."
+msgstr ""
+"Плагин интегрируется с плагинами сторонних производителей. Используя опции "
+"из этого раздела, можно скрыть или отключить ненужные элементы "
+"пользовательского интерфейса, которые эти плагины по умолчанию добавляют в "
+"вашу админ-панель. На этом экране всегда будут представлены опции для "
+"поддерживаемого плагина - плагин не определяет, установлен ли у вас "
+"конкретный плагин."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:352
+msgid ""
+"WordPress often encourages you to install Jetpack and connect your site to "
+"WordPress.com. If you do not want Jetpack, you can remove the installation "
+"notice. If you are using Jetpack, you can disable Jetpack promotions."
+msgstr ""
+"WordPress часто призывает вас установить JetPack и подключить ваш сайт с "
+"WordPress.com. Если вы не хотите JetPack, вы можете удалить уведомление об "
+"установке. Если вы используете JetPack, вы можете отключить акции JetPack."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:361
+msgid "Remove Jetpack installation notice"
+msgstr "Удаление уведомления об установке Jetpack"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:362
+msgid "This option will remove Jetpack installation notice."
+msgstr "Эта опция удалит уведомление об установке Jetpack."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:372
+msgid "Disable Jetpack Blaze feature"
+msgstr "Отключение функционала Jetpack Blaze"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:373
+msgid ""
+"Use this option to disable the Jetpack Blaze feature. Blaze is a paid "
+"feature that helps you promote your content across WordPress.com and Tumblr "
+"networks."
+msgstr ""
+"Используйте этот параметр, чтобы отключить функцию Jetpack Blaze. Blaze - "
+"это платная функция, которая помогает вам продвигать свой контент в сетях "
+"WordPress.com и Tumblr."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:383
+msgid "Disable Jetpack promotions"
+msgstr "Отключение предложений Jetpack"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:384
+msgid ""
+"This option will disable Jetpack-related notices that promote services like "
+"the backup services VaultPress or WordPress Apps. Works only if you have "
+"Jetpack installed."
+msgstr ""
+"Этот параметр отключит уведомления, связанные с Jetpack, которые рекламируют "
+"такие службы, как службы резервного копирования VaultPress или приложения "
+"WordPress. Работает только если у вас установлен Jetpack."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:391
+msgid ""
+"Elementor is a great tool, but it may also lead to cluttering your WordPress "
+"Dashboard. The options below will only be effective if you have Elementor "
+"installed and activated."
+msgstr ""
+"Elementor - отличный инструмент, но он также может привести к загромождению "
+"приборной панели WordPress. Приведенные ниже варианты будут эффективны "
+"только в том случае, если у вас установлен и активирован Elementor."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:400
+msgid "Disable Elementor Dashboard widget"
+msgstr "Отключение виджета панели управления Elementor"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:401
+msgid ""
+"This option will disable Elementor overview widget shown in WordPress "
+"Dashboard."
+msgstr ""
+"Эта опция отключит виджет обзора Elementor, отображаемый на приборной панели "
+"WordPress."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:411
+msgid "Disable Elementor Google Fonts package"
+msgstr "Отключение пакета Elementor Google Fonts"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:412
+msgid ""
+"Enable this option to prevent Elementor from loading Google Fonts on your "
+"website's frontend. This can help improve website speed and reduce external "
+"requests to Google's servers."
+msgstr ""
+"Включите эту опцию, чтобы запретить Elementor загружать шрифты Google на "
+"фронтенде вашего сайта. Это поможет повысить скорость работы сайта и "
+"уменьшить количество внешних запросов к серверам Google."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:419
+msgid ""
+"SkyVerge plugins are adding their own top-level admin menu item with their "
+"Dashboard. You may not want to use it."
+msgstr ""
+"Плагины SkyVerge добавляют свой собственный пункт меню администратора "
+"верхнего уровня на свою панель управления. Возможно, вы не захотите его "
+"использовать."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:428
+msgid "Disable SkyVerge Dashboard"
+msgstr "Отключение панели управления SkyVerge"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:429
+msgid ""
+"This option will disable SkyVerge Dashboard. Works only if you are using "
+"SkyVerge plugins."
+msgstr ""
+"Этот параметр отключит панель инструментов SkyVerge. Работает, только если "
+"вы используете плагины SkyVerge."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:436
+msgid ""
+"Yoast is a very handy plugin, but it may add to your admin panel some "
+"elements that would not be your first choice."
+msgstr ""
+"Yoast — очень удобный плагин, но он может добавить в вашу панель "
+"администратора некоторые элементы, которые вы бы не выбрали в первую очередь."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:447
+msgid "Disable Ads, Premium nags, Premium menu"
+msgstr "Отключение рекламы, премиум-предложений и премиум-меню"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:449
+msgid ""
+"If you do not want Yoast to scream about the premium version at all times, "
+"use this option. This option will disable Ads, Premium nags, Premium menu."
+msgstr ""
+"Если вы не хотите, чтобы Yoast постоянно кричал о премиум-версии, "
+"используйте эту опцию. Эта опция отключит рекламу, Премиум-приколы, Премиум-"
+"меню."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:462
+msgid "This option will hide Yoast SEO item from WordPress Admin bar."
+msgstr "Эта опция скроет элемент Yoast SEO из панели администратора WordPress."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:473
+msgid "Remove Yoast HTML Comments from the Front-end"
+msgstr "Удаление HTML-комментариев Yoast во фронтенде"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:475
+msgid ""
+"Yoast SEO does include some HTML commented-out code on your site's front. It "
+"may lead to weaker page performance."
+msgstr ""
+"Yoast SEO включает в себя HTML-код с комментариями на лицевой стороне вашего "
+"сайта. Это может привести к снижению производительности страницы."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:488
+msgid ""
+"This option will Remove the Yoast SEO widget from your WordPress Dashboard."
+msgstr "Эта опция удалит виджет Yoast SEO с панели управления WordPress."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:495
+msgid ""
+"We all love Contact Form 7 for flexibility, but loading tons of CSS and "
+"javascript on every subpage of your WordPress frontend may be frustrating "
+"for you and for your visitors. Why don't disable it globally and load it "
+"manually only where it is needed?"
+msgstr ""
+"Мы все любим контактную форму 7 за гибкость, но загрузка множества CSS и "
+"javascript на каждую подстраницу вашего внешнего интерфейса WordPress может "
+"разочаровать вас и ваших посетителей. Почему бы не отключить его глобально и "
+"не загружать вручную только там, где это необходимо?"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:505
+msgid "Disable Contact Form 7 JavaScript and CSS"
+msgstr "Отключение JavaScript и CSS плагина Contact Form 7"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:507
+msgid ""
+"This option will disable Contact Form 7 JavaScript and CSS files from "
+"loading on every page. Works only if you are using Contact Form 7. Please "
+"remember to add the scripts manually to your contact page."
+msgstr ""
+"Эта опция отключит загрузку файлов JavaScript и CSS контактной формы 7 на "
+"каждой странице. Работает, только если вы используете контактную форму 7. "
+"Пожалуйста, не забудьте добавить скрипты вручную на вашу контактную страницу."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:527
+msgid ""
+"This option will hide \"UpdraftPlus\" on admin toolbar. Works only if you "
+"are using “UpdraftPlus”."
+msgstr ""
+"Эта опция скроет “UpdraftPlus“ на панели инструментов администратора. "
+"Работает только в том случае, если вы используете “UpdraftPlus“."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:547
+msgid ""
+"This option will hide Advanced Custom Fields admin interface. Custom Fields "
+"admin menu item won't be available."
+msgstr ""
+"Эта опция скроет интерфейс администратора Advanced Custom Fields. Пункт меню "
+"администратора «Пользовательские поля» будет недоступен."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:554
+msgid ""
+"Some users of the WPML plugin have reported that it can cause bloat on their "
+"website, meaning that it can slow down the website's performance due to the "
+"increased amount of data and code that the plugin adds to the site. This can "
+"result in a slower page load time and decreased user experience. To reduce "
+"the effects of WPML bloat, you may want to disable certain features of the "
+"plugin:"
+msgstr ""
+"Некоторые пользователи плагина WPML сообщают, что он может вызывать "
+"раздувание сайта, то есть замедлять работу сайта из-за увеличения объема "
+"данных и кода, которые плагин добавляет на сайт. Это может привести к "
+"замедлению времени загрузки страницы и снижению удобства работы с сайтом. "
+"Чтобы уменьшить влияние раздутости WPML, можно отключить некоторые функции "
+"плагина:"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:566
+msgid "This option will remove WPML Meta Generator Tag from WordPress Header."
+msgstr "Эта опция удалит тег метагенератора WPML из заголовка WordPress."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:573
+msgid ""
+"WP Desk plugins, such as Flexible Checkout Fields, Flexible Invoices, "
+"Shopmagic, and Flexible Product Fields add a \"Grow your business with WP "
+"Desk\" widget to the WordPress dashboard. Disabling an unwanted dashboard "
+"widget can help to improve the user experience by decluttering the dashboard "
+"and making it easier to navigate:"
+msgstr ""
+"Плагины WP Desk, такие как Flexible Checkout Fields, Flexible Invoices, "
+"Shopmagic и Flexible Product Fields, добавляют виджет \"Развивайте свой "
+"бизнес с WP Desk\" на приборную панель WordPress. Отключение ненужного "
+"виджета на приборной панели может помочь улучшить работу пользователей, "
+"упростив навигацию по приборной панели:"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:582
+msgid "Disable \"Grow your business with WP Desk\" dashboard widget"
+msgstr ""
+"Отключение виджета приборной панели \"Развивайте свой бизнес с WP Desk\""
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:583
+msgid ""
+"Check this option to disable \"Grow your business with WP Desk\" dashboard "
+"widget which comes with WP Desk plugins"
+msgstr ""
+"Отметьте эту опцию, чтобы отключить виджет приборной панели \"Развивайте "
+"свой бизнес с WP Desk\", который поставляется с плагинами WP Desk"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:590
+msgid ""
+"Octolize plugins, such as Flexible Shipping, add a new WooCommerce menu "
+"entry."
+msgstr ""
+"Плагины Octolize, такие как Flexible Shipping, добавляют новый пункт меню "
+"WooCommerce."
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:599
+msgid "Remove the \"Shipping Extensions\" WooCommerce menu entry"
+msgstr "Удаление пункта меню WooCommerce «Расширения доставки»"
+
+#: includes/settings/class-disable-bloat-settings-thirdparty.php:600
+msgid ""
+"Tick this option to remove the annoying \"Shipping Extensions\" submenu from "
+"top-level WooCommerce menu. Enabling this option simplifies your menu by "
+"removing the unnecessary submenu, offering a simpler navigation experience"
+msgstr ""
+"Отметьте эту опцию, чтобы удалить раздражающее подменю \"Расширения "
+"доставки\" из меню верхнего уровня WooCommerce. Включение этой опции "
+"упрощает ваше меню, удаляя ненужные подменю, предлагая более простой опыт "
+"навигации"
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:22
+#: includes/settings/class-disable-bloat-settings.php:51
+msgid "WordPress Core"
+msgstr "Ядро WordPress"
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:30
+msgid "Updates"
+msgstr "Обновления"
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:80
+msgid "Speed and security"
+msgstr "Скорость и безопасность"
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:147
+msgid "Disable the built-in WordPress AI features"
+msgstr "Отключение встроенных функций ИИ WordPress"
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:148
+msgid ""
+"WordPress 7.0 added an AI client and AI provider connectors (Settings > "
+"Connectors). This option switches them off, for WordPress core and for "
+"plugins that use the core AI client. Other connectors, such as Akismet, keep "
+"working. Has no effect on older WordPress versions."
+msgstr ""
+"В WordPress 7.0 появились ИИ-клиент и коннекторы ИИ-провайдеров (Настройки > "
+"Коннекторы). Эта опция отключает их для ядра WordPress и для плагинов, "
+"использующих ИИ-клиент ядра. Другие коннекторы, например Akismet, продолжают "
+"работать. На более старых версиях WordPress не действует."
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:154
+msgid "WordPress API"
+msgstr "WordPress API"
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:217
+msgid ""
+"WordPress by default comes with a lot of powerful features. In fact, you "
+"will probably never use some of them. Disabling them will not only improve "
+"performance but will also give your site a higher security level. Disabling "
+"them can prevent attacks and make your WordPress site and admin panel faster."
+msgstr ""
+"WordPress по умолчанию поставляется с большим количеством мощных функций. На "
+"самом деле, некоторые из них вы, скорее всего, никогда не будете "
+"использовать. Их отключение не только повысит производительность, но и "
+"обеспечит более высокий уровень безопасности вашего сайта. Их отключение "
+"может предотвратить атаки и сделать ваш сайт WordPress и панель "
+"администратора более быстрыми."
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:223
+msgid ""
+"Keeping your website updated is important. But some people prefer to do it "
+"manually. In these cases, using a built-in update system is not recommended, "
+"as it is highly resource-consuming.\t"
+msgstr ""
+"Обновление вашего веб-сайта важно. Но некоторые люди предпочитают делать это "
+"вручную. В этих случаях не рекомендуется использовать встроенную систему "
+"обновлений, так как она требует больших ресурсов.\t"
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:233
+msgid "Disable themes auto-updates"
+msgstr "Отключение автообновления тем"
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:234
+msgid ""
+"This option will disable the automatic updates feature for themes. You will "
+"still be able to update the themes by manually clicking the <code>Update</"
+"code> button on the Themes screen, but themes will never be updated "
+"automatically."
+msgstr ""
+"Эта опция отключит функцию автоматического обновления для тем. Вы по-"
+"прежнему сможете обновлять темы, вручную нажав кнопку « <code>Update</"
+"code> » на экране тем, но темы никогда не будут обновляться автоматически."
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:244
+msgid "Disable plugins auto-updates"
+msgstr "Отключение автообновления плагинов"
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:245
+msgid ""
+"This option will disable the automatic updates feature for plugins. You will "
+"still be able to update the plugins by manually clicking the <code>Update</"
+"code> button on the Plugins list, but plugins will never be updated "
+"automatically."
+msgstr ""
+"Эта опция отключит функцию автоматического обновления для плагинов. Вы по-"
+"прежнему сможете обновлять плагины вручную, нажав кнопку « <code>Update</"
+"code> » в списке плагинов, но плагины никогда не будут обновляться "
+"автоматически."
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:256
+msgid "Disable all WordPress core updates"
+msgstr "Отключение всех обновлений ядра WordPress"
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:258
+msgid ""
+"This allows you to disable all WordPress core updates, including automatic "
+"updates. WordPress will not check for core updates and will not notify the "
+"users about the update availability."
+msgstr ""
+"Это позволяет отключить все обновления ядра WordPress, включая "
+"автоматические обновления. WordPress не будет проверять наличие обновлений "
+"ядра и не будет уведомлять пользователей о доступности обновлений."
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:265
+msgid ""
+"If you leave some of the core WordPress features active, they may result in "
+"a bloated database, lower security level, and lack of website speed "
+"optimization. Use the options below to disable some of the core features "
+"that are enabled in the default WordPress installation."
+msgstr ""
+"Если вы оставите некоторые из основных функций WordPress активными, это "
+"может привести к раздуванию базы данных, снижению уровня безопасности и "
+"отсутствию оптимизации скорости веб-сайта. Используйте приведенные ниже "
+"параметры, чтобы отключить некоторые основные функции, которые включены в "
+"стандартной установке WordPress."
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:275
+msgid "Disable File Editor"
+msgstr "Отключение редактора файлов"
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:277
+msgid ""
+"This option will disable the file editing tool in your WordPress admin "
+"panel. This disables the plugin and theme editors. Since editing plugin and "
+"theme files can be safely done manually over FTP and are not recommended to "
+"be done in the admin panel, you can safely disable this feature."
+msgstr ""
+"Эта опция отключит инструмент редактирования файлов в вашей панели "
+"администратора WordPress. Это отключает плагин и редакторы тем. Поскольку "
+"редактирование файлов плагинов и тем можно безопасно выполнять вручную через "
+"FTP и не рекомендуется делать это в панели администратора, вы можете "
+"безопасно отключить эту функцию."
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:288
+msgid "Disable post revisions"
+msgstr "Отключение редакции записей"
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:290
+msgid ""
+"By default, WordPress uses post revisions to save each post revision in your "
+"database. It cannot be turned off using standard WordPress settings. You may "
+"want to disable revisions to reduce the WordPress database size."
+msgstr ""
+"По умолчанию WordPress использует редакции записей для сохранения каждой "
+"версии записи в базе данных. Его нельзя отключить стандартными настройками "
+"WordPress. Отключите ревизии, чтобы уменьшить размер базы данных сайта."
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:301
+msgid "Disable Application Passwords"
+msgstr "Отключение паролей приложений"
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:303
+msgid ""
+"Application Passwords feature allows external applications to request some "
+"permissions on your website. Not every website needs APIs, and granting "
+"permission for an external application can lead to security issues. "
+"Activating this option will turn the Application Passwords feature off."
+msgstr ""
+"Функция паролей приложений позволяет внешним приложениям запрашивать "
+"некоторые разрешения на вашем веб-сайте. Не каждому веб-сайту нужны API, и "
+"предоставление разрешения для внешнего приложения может привести к проблемам "
+"с безопасностью. Активация этой опции отключит функцию паролей приложений."
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:316
+msgid ""
+"Exposing your scripts' versions to the public may not be a good idea and may "
+"be a potential security threat. This option will remove the script/style "
+"version parameter for your site front-end."
+msgstr ""
+"Публикация версий ваших скриптов может быть плохой идеей и может "
+"представлять потенциальную угрозу безопасности. Эта опция удалит параметр "
+"версии скрипта/стиля для внешнего интерфейса вашего сайта."
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:323
+msgid ""
+"WordPress API refers to a set of functions and tools that allow developers "
+"to interact with the WordPress platform and its data. You may not need them "
+"at all and prefer to turn them off. The WordPress API includes a variety of "
+"different APIs:"
+msgstr ""
+"WordPress API - это набор функций и инструментов, позволяющих разработчикам "
+"взаимодействовать с платформой WordPress и ее данными. Возможно, они вам "
+"совсем не нужны и вы предпочтете их отключить. WordPress API включает в себя "
+"целый ряд различных API:"
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:333
+msgid "Disable XML-RPC API"
+msgstr "Отключение XML-RPC API"
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:335
+msgid ""
+"This option will disable the XML-RPC API functionality. XML-RPC is a "
+"specification that enables the communication between WordPress and other "
+"systems. If you disable XML-RPC, you will not be able to receive pingbacks "
+"and trackbacks."
+msgstr ""
+"Этот параметр отключит функциональность XML-RPC API. XML-RPC — это "
+"спецификация, которая обеспечивает связь между WordPress и другими "
+"системами. Если вы отключите XML-RPC, вы не сможете получать пингбеки и "
+"трекбеки."
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:346
+msgid "Disable WordPress Heartbeat API"
+msgstr "Отключение WordPress Heartbeat API"
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:348
+msgid ""
+"The WordPress Heartbeat API is a feature that provides real-time "
+"communication between the server and the browser when you are logged into "
+"your admin panel. Unfortunately, the AJAX requests from the API can pile up "
+"and generate high CPU usage, leading to server performance issues."
+msgstr ""
+"WordPress Heartbeat API — это функция, которая обеспечивает связь в реальном "
+"времени между сервером и браузером, когда вы вошли в свою панель "
+"администратора. К сожалению, запросы AJAX от API могут накапливаться и "
+"вызывать высокую загрузку ЦП, что приводит к проблемам с производительностью "
+"сервера."
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:359
+msgid "Disable WordPress REST API"
+msgstr "Отключение WordPress REST API"
+
+#: includes/settings/class-disable-bloat-settings-wpcore.php:361
+msgid ""
+"Prevent access to the API endpoints that allow external applications to "
+"interact with a website. This can be done for security reasons, to prevent "
+"unauthorized access or protect sensitive data, or for performance reasons: "
+"to reduce server load. The REST API stays available to logged-in users (the "
+"block editor and WooCommerce admin need it) and for the WooCommerce Cart and "
+"Checkout blocks. <br /><strong>Note:</strong> Disabling the REST API can "
+"impact functionality of certain themes and plugins that rely on it, such as "
+"contact forms submitted by visitors."
+msgstr ""
+"Запрещает доступ к конечным точкам API, которые позволяют внешним "
+"приложениям взаимодействовать с сайтом. Это можно сделать из соображений "
+"безопасности — чтобы предотвратить несанкционированный доступ или защитить "
+"конфиденциальные данные, — или ради производительности: чтобы снизить "
+"нагрузку на сервер. REST API остаётся доступным для вошедших пользователей "
+"(он нужен редактору блоков и админке WooCommerce), а также для блоков "
+"корзины и оформления заказа WooCommerce. <br /><strong>Примечание:</strong> "
+"отключение REST API может повлиять на работу некоторых тем и плагинов, "
+"которые от него зависят, например контактных форм, отправляемых посетителями."
+
+#: includes/settings/class-disable-bloat-settings.php:38
+msgid "Dismiss"
+msgstr "Скрыть"
+
+#: includes/settings/class-disable-bloat-settings.php:39
+msgid "Copy"
+msgstr "Копировать"
+
+#: includes/settings/class-disable-bloat-settings.php:40
+msgid "Copied"
+msgstr "Скопировано"
+
+#: includes/settings/class-disable-bloat-settings.php:48
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#: includes/settings/class-disable-bloat-settings.php:167
+msgid ""
+"You need to <strong>activate WooCommerce</strong> to make the options below "
+"effective."
+msgstr ""
+"Для того чтобы приведенные ниже опции заработали, необходимо "
+"<strong>активировать WooCommerce</strong>."
+
+#: includes/settings/class-disable-bloat-wizard.php:135
+msgid "Setup wizard"
+msgstr "Мастер настройки"
+
+#. translators: 1: current step number, 2: total number of steps
+#: includes/settings/class-disable-bloat-wizard.php:213
+#, php-format
+msgid "Step %1$s of %2$s"
+msgstr "Шаг %1$s из %2$s"
+
+#: includes/settings/class-disable-bloat-wizard.php:214
+msgid "Putting your suggestions together…"
+msgstr "Подбираем рекомендации…"
+
+#: includes/settings/class-disable-bloat-wizard.php:215
+msgid ""
+"We could not load your suggestions. Check your connection and try again."
+msgstr ""
+"Не удалось загрузить рекомендации. Проверьте подключение к интернету и "
+"попробуйте ещё раз."
+
+#: includes/settings/class-disable-bloat-wizard.php:216
+msgid "Try again"
+msgstr "Попробовать ещё раз"
+
+#: includes/settings/class-disable-bloat-wizard.php:217
+msgid "Applying…"
+msgstr "Применяем…"
+
+#: includes/settings/class-disable-bloat-wizard.php:237
+msgid "Disable Bloat setup"
+msgstr "Настройка Disable Bloat"
+
+#: includes/settings/class-disable-bloat-wizard.php:262
+msgid "Skip, I'll configure it myself"
+msgstr "Пропустить и настроить вручную"
+
+#: includes/settings/class-disable-bloat-wizard.php:281
+msgid ""
+"The setup wizard needs JavaScript, which seems to be turned off in your "
+"browser. You can still choose every option yourself on the settings page."
+msgstr ""
+"Для мастера настройки нужен JavaScript, а в вашем браузере он, похоже, "
+"отключён. Вы можете выбрать все опции сами на странице настроек."
+
+#: includes/settings/class-disable-bloat-wizard.php:282
+msgid "Go to the settings"
+msgstr "Перейти к настройкам"
+
+#: includes/settings/class-disable-bloat-wizard.php:296
+msgid "Let's make your site leaner"
+msgstr "Давайте облегчим ваш сайт"
+
+#: includes/settings/class-disable-bloat-wizard.php:297
+msgid ""
+"Answer a few quick questions about your site and we will suggest which "
+"extras to switch off. It takes about a minute."
+msgstr ""
+"Ответьте на несколько коротких вопросов о сайте, и мы подскажем, какие "
+"лишние функции можно отключить. Это займёт около минуты."
+
+#: includes/settings/class-disable-bloat-wizard.php:299
+msgid "You see every suggestion before anything changes."
+msgstr "Вы увидите каждую рекомендацию до того, как что-либо изменится."
+
+#: includes/settings/class-disable-bloat-wizard.php:300
+msgid "Nothing is deleted. You can switch any option back on later."
+msgstr "Ничего не удаляется. Любое изменение можно потом отменить."
+
+#: includes/settings/class-disable-bloat-wizard.php:302
+msgid "Your answers from last time are already filled in."
+msgstr "Ваши прошлые ответы уже подставлены."
+
+#: includes/settings/class-disable-bloat-wizard.php:306
+msgid "Get started"
+msgstr "Начать"
+
+#: includes/settings/class-disable-bloat-wizard.php:317
+msgid "Here is what we suggest"
+msgstr "Вот что мы предлагаем"
+
+#: includes/settings/class-disable-bloat-wizard.php:318
+msgid ""
+"Untick anything you want to keep as it is. You can change all of this later "
+"on the settings tabs."
+msgstr ""
+"Снимите отметку со всего, что хотите оставить как есть. Всё это можно "
+"изменить позже на вкладках настроек."
+
+#: includes/settings/class-disable-bloat-wizard.php:321
+#: includes/settings/class-disable-bloat-wizard.php:376
+msgid "Back"
+msgstr "Назад"
+
+#: includes/settings/class-disable-bloat-wizard.php:322
+msgid "Apply"
+msgstr "Применить"
+
+#: includes/settings/class-disable-bloat-wizard.php:352
+msgid "Choose all that apply, or none."
+msgstr "Выберите все подходящие варианты или ни одного."
+
+#: includes/settings/class-disable-bloat-wizard.php:377
+msgid "Continue"
+msgstr "Продолжить"
+
+#: includes/settings/class-disable-bloat-wizard.php:419
+msgid "Other"
+msgstr "Другое"
+
+#: includes/settings/class-disable-bloat-wizard.php:426
+msgid "There is nothing we would change for these answers."
+msgstr "При таких ответах менять ничего не нужно."
+
+#: includes/settings/class-disable-bloat-wizard.php:427
+msgid ""
+"Your site can stay as it is. Go back to change your answers, or finish and "
+"look through the settings tabs yourself."
+msgstr ""
+"Сайт может остаться как есть. Вернитесь назад, чтобы изменить ответы, или "
+"завершите настройку и просмотрите вкладки настроек сами."
+
+#. translators: %s: number of suggested settings that can be switched on now
+#: includes/settings/class-disable-bloat-wizard.php:437
+#, php-format
+msgid "%s optimization ready to apply"
+msgid_plural "%s optimizations ready to apply"
+msgstr[0] "%s оптимизация готова к применению"
+msgstr[1] "%s оптимизации готовы к применению"
+msgstr[2] "%s оптимизаций готовы к применению"
+
+#: includes/settings/class-disable-bloat-wizard.php:439
+msgid "Everything we suggest is already switched on."
+msgstr "Всё, что мы предлагаем, уже включено."
+
+#. translators: %s: number of suggested settings that need the PRO version
+#: includes/settings/class-disable-bloat-wizard.php:444
+#, php-format
+msgid "%s more with PRO"
+msgid_plural "%s more with PRO"
+msgstr[0] "Ещё %s в PRO"
+msgstr[1] "Ещё %s в PRO"
+msgstr[2] "Ещё %s в PRO"
+
+#. translators: %s: number of suggested settings that are already switched on
+#: includes/settings/class-disable-bloat-wizard.php:460
+#, php-format
+msgid "%s suggestion is already switched on"
+msgid_plural "%s suggestions are already switched on"
+msgstr[0] "%s рекомендация уже включена"
+msgstr[1] "%s рекомендации уже включены"
+msgstr[2] "%s рекомендаций уже включены"
+
+#. translators: %s: number of suggested settings that need the PRO version
+#: includes/settings/class-disable-bloat-wizard.php:474
+#, php-format
+msgid ""
+"%s of these suggestions is part of Disable Bloat PRO. Everything else works "
+"without it."
+msgid_plural ""
+"%s of these suggestions are part of Disable Bloat PRO. Everything else works "
+"without it."
+msgstr[0] ""
+"%s из этих рекомендаций входит в Disable Bloat PRO. Всё остальное работает "
+"без него."
+msgstr[1] ""
+"%s из этих рекомендаций входят в Disable Bloat PRO. Всё остальное работает "
+"без него."
+msgstr[2] ""
+"%s из этих рекомендаций входят в Disable Bloat PRO. Всё остальное работает "
+"без него."
+
+#: includes/settings/class-disable-bloat-wizard.php:478
+msgid "See what PRO includes"
+msgstr "Что входит в PRO"
+
+#: includes/settings/class-disable-bloat-wizard.php:538
+msgid "Already on"
+msgstr "Уже включено"
+
+#: includes/settings/class-disable-bloat-wizard.php:540
+#: includes/settings/class-disable-bloat-wizard.php:608
+msgid "PRO"
+msgstr "PRO"
+
+#: includes/settings/class-disable-bloat-wizard.php:541
+msgid "Available in Disable Bloat PRO, not applied now."
+msgstr "Доступно в Disable Bloat PRO, сейчас не применяется."
+
+#: includes/settings/class-disable-bloat-wizard.php:560
+msgid "Finish"
+msgstr "Завершить"
+
+#: includes/settings/class-disable-bloat-wizard.php:560
+msgid "Finish without changes"
+msgstr "Завершить без изменений"
+
+#. translators: %s: number of settings that will be switched on
+#: includes/settings/class-disable-bloat-wizard.php:564
+#, php-format
+msgid "Apply %s optimization"
+msgid_plural "Apply %s optimizations"
+msgstr[0] "Применить %s оптимизацию"
+msgstr[1] "Применить %s оптимизации"
+msgstr[2] "Применить %s оптимизаций"
+
+#: includes/settings/class-disable-bloat-wizard.php:588
+msgid "Your site is set up"
+msgstr "Сайт настроен"
+
+#. translators: %s: number of settings that were switched on
+#: includes/settings/class-disable-bloat-wizard.php:593
+#, php-format
+msgid "We switched on %s optimization."
+msgid_plural "We switched on %s optimizations."
+msgstr[0] "Мы включили %s оптимизацию."
+msgstr[1] "Мы включили %s оптимизации."
+msgstr[2] "Мы включили %s оптимизаций."
+
+#: includes/settings/class-disable-bloat-wizard.php:595
+msgid "No changes were needed this time."
+msgstr "На этот раз изменения не потребовались."
+
+#: includes/settings/class-disable-bloat-wizard.php:598
+msgid ""
+"You can change any setting at any time on the settings tabs, or run this "
+"wizard again."
+msgstr ""
+"Любую настройку можно в любое время изменить на вкладках настроек или снова "
+"запустить этот мастер."
+
+#: includes/settings/class-disable-bloat-wizard.php:602
+msgid "Go to settings"
+msgstr "Перейти к настройкам"
+
+#. translators: %s: number of extra suggested settings available in PRO
+#: includes/settings/class-disable-bloat-wizard.php:611
+#, php-format
+msgid "%s more optimization fits your site"
+msgid_plural "%s more optimizations fit your site"
+msgstr[0] "Вашему сайту подходит ещё %s оптимизация"
+msgstr[1] "Вашему сайту подходят ещё %s оптимизации"
+msgstr[2] "Вашему сайту подходят ещё %s оптимизаций"
+
+#: includes/settings/class-disable-bloat-wizard.php:614
+msgid ""
+"Based on your answers, Disable Bloat PRO can take things further. Have a "
+"look whenever it suits you."
+msgstr ""
+"Судя по вашим ответам, Disable Bloat PRO может сделать ещё больше. "
+"Загляните, когда будет удобно."
+
+#: includes/settings/class-disable-bloat-wizard.php:616
+msgid "Learn about PRO"
+msgstr "Подробнее о PRO"
+
+#: includes/settings/class-disable-bloat-wizard.php:645
+msgid "Your session has expired. Reload the page and try again."
+msgstr "Сеанс истёк. Перезагрузите страницу и попробуйте ещё раз."
+
+#~ msgid "https://disablebloat.com/"
+#~ msgstr "https://disablebloat.com/"
+
+#, php-format
+#~ msgid ""
+#~ "Get <a href=\"%s\" target=\"_blank\">Disable Bloat for WordPress & "
+#~ "WooCommerce PRO</a> to unlock the <span class=\"wcbloat-pro-label\">PRO</"
+#~ "span> options."
+#~ msgstr ""
+#~ "Получите <a href=\"%s\" target=\"_blank\">Disable Bloat for WordPress "
+#~ "&amp; WooCommerce PRO</a>, чтобы разблокировать опции <span "
+#~ "class=\"wcbloat-pro-label\">PRO</span>."
+
+#~ msgid "Done"
+#~ msgstr "Готово"
+
+#~ msgid ""
+#~ "Export the plugin settings for this site as a JSON file. This allows you "
+#~ "to easily import the configuration into another site."
+#~ msgstr ""
+#~ "Экспорт настроек плагина для данного сайта в виде JSON-файла. Это "
+#~ "позволяет легко импортировать настройки на другой сайт."
+
+#~ msgid "Export Settings"
+#~ msgstr "Экспорт настроек"
+
+#~ msgid "<span class=\"wcbloat-pro-label\">PRO</span>"
+#~ msgstr "<span class=\"wcbloat-pro-label\">PRO</span>"
+
+#~ msgid " disabled=\"disabled\""
+#~ msgstr " disabled=\"disabled\""
+
+#~ msgid "checked"
+#~ msgstr "проверено"
